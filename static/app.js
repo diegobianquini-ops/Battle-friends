@@ -24,6 +24,10 @@
     lastReactAt: 0,
     regAvatar: { gender: "male", base: 1, eyes: 1, mouth: 1, hair: 1, outfit: 1 },
     editAvatar: { gender: "male", base: 1, eyes: 1, mouth: 1, hair: 1, outfit: 1 },
+    createLocalMode: false,
+    createChallengeMode: false,
+    availableCategories: [],
+    selectedCategoryIds: new Set(),
   };
 
   const AVATAR_TABS = [
@@ -529,10 +533,23 @@
     return svg;
   }
 
+  function makePlayerAvatarEl(player, sizeClass = "funko-sm") {
+    if (player?.is_local) {
+      const el = makeAvatarEl(player.username);
+      if (sizeClass === "funko-md") {
+        el.style.width = "52px";
+        el.style.height = "52px";
+        el.style.fontSize = "1.15rem";
+      }
+      return el;
+    }
+    return makeFunkoAvatarEl(player?.avatar_config, sizeClass);
+  }
+
   function makeDuelSide(player, roleText, isSpinner = false) {
     const col = document.createElement("div");
     col.className = "duel-side";
-    col.appendChild(makeFunkoAvatarEl(player?.avatar_config, "funko-md"));
+    col.appendChild(makePlayerAvatarEl(player, "funko-md"));
     const nm = document.createElement("div");
     nm.className = "duel-name";
     nm.textContent = player?.username || "-";
@@ -575,6 +592,7 @@
   function renderQuestionView(stage, r) {
     const meId = state.user.id;
     const isHost = meId === r.host_id;
+    const canActAsResponder = meId === r.responder_id || (r.local_mode && isHost);
     const responder = playerById(r.responder_id);
     const q = r.current_question;
 
@@ -642,6 +660,9 @@
       banner.className = "banner success";
       const streakTxt = (responder?.streak || 0) >= 2 ? ` • Em chamas (${responder.streak}x)!` : "";
       banner.textContent = `${responder?.username} ACERTOU! (+1 ponto)${streakTxt}`;
+    } else if (r.local_mode) {
+      banner.className = "banner warn";
+      banner.textContent = `Passe o celular para ${responder?.username} responder!`;
     } else if (meId === r.responder_id) {
       banner.className = "banner warn";
       banner.textContent = "SUA VEZ! Escolha a alternativa correta:";
@@ -651,14 +672,14 @@
     }
     stage.appendChild(banner);
 
-    const mePlayer = playerById(meId);
-    if (r.state === "ANSWERING" && meId === r.responder_id) {
+    const activeResponder = playerById(r.responder_id);
+    if (r.state === "ANSWERING" && canActAsResponder) {
       const pBar = document.createElement("div");
       pBar.className = "powerup-bar";
       const btn50 = document.createElement("button");
       btn50.type = "button";
       btn50.className = "btn-5050";
-      const alreadyUsed = Boolean(mePlayer?.used_fifty_fifty) || (r.eliminated_options || []).length > 0;
+      const alreadyUsed = Boolean(activeResponder?.used_fifty_fifty) || (r.eliminated_options || []).length > 0;
       btn50.disabled = alreadyUsed;
       btn50.textContent = alreadyUsed ? "50/50 já usado" : "Poder 50/50 (1x na partida)";
       btn50.onclick = () => sendWS({ action: "fifty_fifty" });
@@ -684,7 +705,7 @@
       btn.textContent = `${letter}) ${text}`;
       const isElim = eliminated.has(letter);
       if (isElim) btn.classList.add("eliminated");
-      btn.disabled = r.state !== "ANSWERING" || meId !== r.responder_id || isElim;
+      btn.disabled = r.state !== "ANSWERING" || !canActAsResponder || isElim;
       if (r.state === "RESULT_CORRECT" && q.correct_option === letter) {
         btn.classList.add("correct");
       }
@@ -692,7 +713,7 @@
       stage.appendChild(btn);
     });
 
-    // Audience Bet Box ("Acerta ou Paga Prenda?")
+    // Audience Bet Box ("Acerta ou Paga Prenda?") — multiplayer only
     const bets = r.audience_bets || {};
     const hitNames = [];
     const missNames = [];
@@ -703,7 +724,7 @@
       else if (ch === "miss") missNames.push(p.username);
     });
 
-    if (r.state === "ANSWERING" && meId !== r.responder_id) {
+    if (!r.local_mode && r.state === "ANSWERING" && meId !== r.responder_id) {
       const myBet = bets[String(meId)];
       const betBox = document.createElement("div");
       betBox.className = "bet-box";
@@ -760,7 +781,7 @@
 
       const left = document.createElement("div");
       left.className = "user-pill";
-      left.appendChild(makeFunkoAvatarEl(p.avatar_config, "funko-sm"));
+      left.appendChild(makePlayerAvatarEl(p, "funko-sm"));
 
       const info = document.createElement("div");
       const nameEl = document.createElement("div");
@@ -827,7 +848,8 @@
     const activeMatch = r.state !== "LOBBY";
     document.body.classList.toggle("mode-game", activeMatch);
     document.body.classList.toggle("mode-lobby", !activeMatch);
-    $("reaction-bar").classList.toggle("hidden", !activeMatch);
+    $("reaction-bar").classList.toggle("hidden", !activeMatch || r.local_mode);
+    $("copy-link-btn").classList.toggle("hidden", Boolean(r.local_mode));
     stage.classList.toggle("stage-question", r.state === "ANSWERING" || r.state === "RESULT_CORRECT");
     stage.classList.toggle("stage-dare", r.state === "DARE_INPUT" || r.state === "DARE_DISPLAY");
 
@@ -898,17 +920,20 @@
       const { wrap } = makeWheelStage(r.categories || [], responder, spinner);
       stage.appendChild(wrap);
 
-      if (meId === r.spinner_id) {
+      const canSpin = meId === r.spinner_id || (r.local_mode && isHost);
+      if (canSpin) {
         const b = document.createElement("div");
         b.className = "banner warn";
-        b.textContent = "SUA VEZ DE GIRAR A ROLETA!";
+        b.textContent = r.local_mode
+          ? `Passe o celular para ${spinner?.username} girar a roleta!`
+          : "SUA VEZ DE GIRAR A ROLETA!";
         const btn = document.createElement("button");
         btn.className = "btn-arcade-accent";
         const ic = document.createElement("img");
         ic.src = "/static/assets/icon-roulette.png";
         ic.alt = "";
         ic.className = "ui-icon ui-icon-sm";
-        btn.append(ic, document.createTextNode("Girar Roleta de Categorias"));
+        btn.append(ic, document.createTextNode((r.categories || []).length <= 1 ? "Sortear Pergunta" : "Girar Roleta de Categorias"));
         btn.onclick = () => sendWS({ action: "spin" });
         stage.append(b, btn);
       } else {
@@ -925,7 +950,8 @@
       const remainingTotalSec = ((r.question_deadline_ts || 0) * 1000 - nowServer) / 1000;
       const shouldSpin =
         state.animatedRound !== r.round_number &&
-        (r.categories || []).length > 0 &&
+        (r.categories || []).length > 1 &&
+        (r.spin_duration || 0) > 0 &&
         remainingTotalSec > (r.question_duration || 25) - 0.5;
 
       if (shouldSpin) {
@@ -1031,6 +1057,15 @@
 
     if (r.state === "DARE_DISPLAY") {
       stage.innerHTML = "";
+      const q = r.current_question;
+      if (r.local_mode && q?.correct_option) {
+        const errB = document.createElement("div");
+        errB.className = "banner danger";
+        errB.textContent = r.timed_out
+          ? `TEMPO ESGOTADO! ${responder?.username} não respondeu a tempo. Gabarito: ${q.correct_option}`
+          : `${responder?.username} ERROU! Gabarito: ${q.correct_option}`;
+        stage.appendChild(errB);
+      }
       const hero = document.createElement("div");
       hero.className = "dare-hero";
       const ic = document.createElement("img");
@@ -1041,10 +1076,14 @@
       h.textContent = `PRENDA PARA ${responder?.username?.toUpperCase() || ""}`;
       const sub = document.createElement("p");
       sub.className = "muted";
-      sub.textContent = `Escolhida por ${spinner?.username || ""}:`;
+      sub.textContent = r.local_mode
+        ? `${spinner?.username || "Oponente"} fala a prenda na hora!`
+        : `Escolhida por ${spinner?.username || ""}:`;
       const box = document.createElement("div");
       box.className = "dare-box";
-      box.textContent = r.current_dare || "";
+      box.textContent = r.local_mode
+        ? `${spinner?.username || "Oponente"}, diga a prenda para ${responder?.username || "o jogador"} cumprir agora!`
+        : (r.current_dare || "");
       hero.append(ic, h, sub, box);
       stage.appendChild(hero);
 
@@ -1080,7 +1119,7 @@
         row.className = "player-row";
         const left = document.createElement("div");
         left.className = "user-pill";
-        left.appendChild(makeFunkoAvatarEl(p?.avatar_config, "funko-md"));
+        left.appendChild(makePlayerAvatarEl(p, "funko-md"));
         const nameStrong = document.createElement("strong");
         nameStrong.textContent = `${idx + 1}º lugar — ${p?.username || "?"}`;
         left.appendChild(nameStrong);
@@ -1221,14 +1260,111 @@
     showView("auth");
   };
 
+  function addLocalPlayerInput(initial = "") {
+    const list = $("local-players-list");
+    if (list.children.length >= 11) return showToast("Máximo de 12 jogadores (incluindo você)");
+    const row = document.createElement("div");
+    row.className = "local-player-row";
+    const inp = document.createElement("input");
+    inp.type = "text";
+    inp.maxLength = 24;
+    inp.placeholder = `Nome do jogador ${list.children.length + 2}`;
+    inp.value = initial;
+    const rm = document.createElement("button");
+    rm.type = "button";
+    rm.className = "danger sm";
+    rm.textContent = "X";
+    rm.onclick = () => {
+      if (list.children.length > 1) row.remove();
+    };
+    row.append(inp, rm);
+    list.appendChild(row);
+  }
+
+  function renderChallengeChips() {
+    const wrap = $("challenge-cats-list");
+    wrap.innerHTML = "";
+    state.availableCategories.forEach((c) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "cat-chip" + (state.selectedCategoryIds.has(c.id) ? " selected" : "");
+      btn.textContent = c.name;
+      btn.onclick = () => {
+        if (state.selectedCategoryIds.has(c.id)) state.selectedCategoryIds.delete(c.id);
+        else state.selectedCategoryIds.add(c.id);
+        renderChallengeChips();
+      };
+      wrap.appendChild(btn);
+    });
+  }
+
+  async function loadPublicCategories() {
+    try {
+      state.availableCategories = await api("/api/categories");
+      renderChallengeChips();
+    } catch {}
+  }
+
+  $("mode-online-btn").onclick = () => {
+    state.createLocalMode = false;
+    $("mode-online-btn").classList.add("active");
+    $("mode-local-btn").classList.remove("active");
+    $("max-players-wrap").classList.remove("hidden");
+    $("local-players-wrap").classList.add("hidden");
+  };
+  $("mode-local-btn").onclick = () => {
+    state.createLocalMode = true;
+    $("mode-local-btn").classList.add("active");
+    $("mode-online-btn").classList.remove("active");
+    $("max-players-wrap").classList.add("hidden");
+    $("local-players-wrap").classList.remove("hidden");
+    $("local-host-row").textContent = `1º jogador: ${state.user?.username || "Você"} (com seu Avatar Funko POP)`;
+    if ($("local-players-list").children.length === 0) addLocalPlayerInput();
+  };
+  $("add-local-player-btn").onclick = () => addLocalPlayerInput();
+
+  $("type-normal-btn").onclick = () => {
+    state.createChallengeMode = false;
+    $("type-normal-btn").classList.add("active");
+    $("type-challenge-btn").classList.remove("active");
+    $("challenge-cats-wrap").classList.add("hidden");
+  };
+  $("type-challenge-btn").onclick = () => {
+    state.createChallengeMode = true;
+    $("type-challenge-btn").classList.add("active");
+    $("type-normal-btn").classList.remove("active");
+    $("challenge-cats-wrap").classList.remove("hidden");
+    if (!state.availableCategories.length) loadPublicCategories();
+    else renderChallengeChips();
+  };
+
   $("create-room-btn").onclick = async () => {
     QuizMusic.unlock();
     try {
       const target = parseInt($("target-score").value, 10) || 5;
       const maxPlayers = parseInt($("max-players").value, 10) || 12;
+      const categoryIds = state.createChallengeMode ? Array.from(state.selectedCategoryIds) : [];
+      if (state.createChallengeMode && categoryIds.length === 0) {
+        return showToast("Selecione pelo menos 1 categoria para a Sala Desafio");
+      }
+      const localPlayers = state.createLocalMode
+        ? Array.from($("local-players-list").querySelectorAll("input"))
+            .map((i) => i.value.trim())
+            .filter(Boolean)
+        : [];
+      if (state.createLocalMode && localPlayers.length < 1) {
+        return showToast("Informe o nome de pelo menos mais 1 jogador");
+      }
       const res = await api("/api/rooms", {
         method: "POST",
-        body: JSON.stringify({ target_score: target, max_players: maxPlayers }),
+        body: JSON.stringify({
+          target_score: target,
+          max_players: maxPlayers,
+          challenge_mode: state.createChallengeMode,
+          category_ids: categoryIds,
+          local_mode: state.createLocalMode,
+          local_players: localPlayers,
+        }),
       });
       connectRoom(res.code);
     } catch (err) {
@@ -1272,6 +1408,7 @@
 
   function afterLogin() {
     renderUserBar();
+    loadPublicCategories();
     const roomParam = new URLSearchParams(location.search).get("room");
     if (roomParam) {
       $("join-code").value = roomParam.toUpperCase();

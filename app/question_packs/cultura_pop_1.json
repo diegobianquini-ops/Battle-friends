@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual reality show brasileiro da TV Globo divide os participantes entre os grupos \"Pipoca\" e \"Camarote\" dentro de uma casa vigiada por câmeras?",
+    "option_a": "No Limite",
+    "option_b": "Big Brother Brasil",
+    "option_c": "A Fazenda",
+    "option_d": "De Férias com o Ex",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual reality show brasileiro da Record TV confina celebridades em uma propriedade rural em Itapecerica da Serra?",
+    "option_a": "A Fazenda",
+    "option_b": "Power Couple Brasil",
+    "option_c": "Big Brother Brasil",
+    "option_d": "Ilha Record",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual reality show culinário brasileiro contou com Érick Jacquin, Paola Carosella e Henrique Fogaça em sua bancada clássica de jurados?",
+    "option_a": "Cozinha Sob Pressão",
+    "option_b": "MasterChef Brasil",
+    "option_c": "Bake Off Brasil",
+    "option_d": "Mestre do Sabor",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual apresentador brasileiro ficou famoso pelo bordão \"Quem quer dinheiro?\" e por jogar aviõezinhos de papel para a plateia?",
+    "option_a": "Silvio Santos",
+    "option_b": "Gugu Liberato",
+    "option_c": "Raul Gil",
+    "option_d": "Fausto Silva",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso programa de perguntas e respostas comandado por Silvio Santos no SBT oferecia um prêmio máximo de 1 milhão de reais em barras de ouro?",
+    "option_a": "Roda a Roda",
+    "option_b": "Show do Milhão",
+    "option_c": "Qual É a Música?",
+    "option_d": "Passa ou Repassa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual programa da TV Globo apresentado por Xuxa Meneghel tinha as assistentes de palco chamadas \"Paquitas\"?",
+    "option_a": "Planeta Xuxa",
+    "option_b": "Angel Mix",
+    "option_c": "TV Colosso",
+    "option_d": "Xou da Xuxa",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual programa humorístico brasileiro da TV Globo, exibido entre 1992 e 2010, parodiava novelas e telejornais com nomes como Bussunda e Cláudio Manoel?",
+    "option_a": "Zorra Total",
+    "option_b": "Pânico na TV",
+    "option_c": "Casseta & Planeta, Urgente!",
+    "option_d": "TV Pirata",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual programa brasileiro dos anos 1990 mostrava uma emissora de TV comandada por cachorros fantoches, liderados pela editora-chefe Priscila?",
+    "option_a": "TV Colosso",
+    "option_b": "Catalendas",
+    "option_c": "Sítio do Picapau Amarelo",
+    "option_d": "Bambuluá",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual prêmio eletrônico virou meme nacional por ser o pedido mais recorrente das crianças que ligavam para o programa \"Bom Dia & Cia\"?",
+    "option_a": "Mega Drive",
+    "option_b": "Nintendo 64",
+    "option_c": "PlayStation",
+    "option_d": "Xbox 360",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual apresentador brasileiro protagonizou o meme \"Tá pegando fogo, bicho!\" durante uma demonstração ao vivo de uma churrasqueira elétrica?",
+    "option_a": "Luciano Huck",
+    "option_b": "Fausto Silva",
+    "option_c": "Ratinho",
+    "option_d": "Gugu Liberato",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual atriz brasileira interpretou a icônica vilã Carminha na novela \"Avenida Brasil\" (2012)?",
+    "option_a": "Débora Falabella",
+    "option_b": "Glória Pires",
+    "option_c": "Adriana Esteves",
+    "option_d": "Patrícia Pillar",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual personagem humorístico criado e interpretado por Paulo Gustavo protagonizou a franquia de filmes \"Minha Mãe É uma Peça\"?",
+    "option_a": "Tia Dete",
+    "option_b": "Senhora dos Absurdos",
+    "option_c": "Valéria Vasques",
+    "option_d": "Dona Hermínia",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual apresentadora e atriz brasileira começou a carreira ainda criança no \"Programa Raul Gil\" e ficou famosa apresentando o \"Bom Dia & Cia\"?",
+    "option_a": "Eliana",
+    "option_b": "Priscilla Alcântara",
+    "option_c": "Larissa Manoela",
+    "option_d": "Maisa Silva",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso programa de humor mexicano protagonizado por Roberto Gómez Bolaños se passa em uma vila e tem o \"Barril\" como símbolo?",
+    "option_a": "Chespirito",
+    "option_b": "Chapolin Colorado",
+    "option_c": "Chaves",
+    "option_d": "Kiko e Sua Turma",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual série de comédia americana acompanha seis amigos em Nova York: Rachel, Monica, Phoebe, Joey, Chandler e Ross?",
+    "option_a": "The Big Bang Theory",
+    "option_b": "How I Met Your Mother",
+    "option_c": "Seinfeld",
+    "option_d": "Friends",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual super-herói mexicano atrapalhado, criado por Roberto Gómez Bolaños, usa uniforme vermelho com coração amarelo e a Marreta Biônica?",
+    "option_a": "Chaves",
+    "option_b": "Chapolin Colorado",
+    "option_c": "El Santo",
+    "option_d": "Kiko",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Em 2012, qual mulher do interior de São Paulo ficou famosa nacionalmente após fingir uma gravidez de quadrigêmeos na televisão?",
+    "option_a": "Grávida de Campinas",
+    "option_b": "Grávida de Sorocaba",
+    "option_c": "Grávida de Osasco",
+    "option_d": "Grávida de Taubaté",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual grupo de animadores fantasiados de personagens como Fofão e Homem-Aranha virou fenômeno viral dançando pelas ruas do Brasil?",
+    "option_a": "Carreta Furacão",
+    "option_b": "Bloco do Balão",
+    "option_c": "Trenzinhos da Alegria",
+    "option_d": "Turma do Fofão",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual música viral brasileira de 2019 foi composta e cantada pelo maranhense Manoel Gomes?",
+    "option_a": "Rei do Gado",
+    "option_b": "Cabeleleila Leila",
+    "option_c": "Caneta Azul",
+    "option_d": "Bora, Bill",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual influenciador baiano ficou mundialmente famoso em 2022 gravando vídeos de futebol em um campo de terra com o bordão \"Receba!\"?",
+    "option_a": "Luva de Pedreiro",
+    "option_b": "Casimiro Miguel",
+    "option_c": "Toguro",
+    "option_d": "Boca de 09",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora brasileira ficou conhecida pelo apelido de \"Rainha dos Memes\" após hits como \"Conga, Conga, Conga\" e participações em clipes de Katy Perry?",
+    "option_a": "Gretchen",
+    "option_b": "Joelma",
+    "option_c": "Inês Brasil",
+    "option_d": "Tulla Luana",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual personalidade da internet brasileira ficou famosa pelo bordão \"Alô, alô, graças a Deus!\" após tentar entrar no Big Brother Brasil?",
+    "option_a": "Gretchen",
+    "option_b": "Narcisa Tamborindeguy",
+    "option_c": "Blogueirinha",
+    "option_d": "Inês Brasil",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual humorista brasileiro criou o personagem \"Cabeleleila Leila\" em um vídeo viral parodiando comerciais de salão de beleza?",
+    "option_a": "Marcelo Adnet",
+    "option_b": "Fábio Porchat",
+    "option_c": "Paulo Vieira",
+    "option_d": "Eduardo Sterblitch",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora sertaneja gravou com Luan Santana em 2019 a versão em português de \"Shallow\", gerando o famoso meme \"Juntos e shallow now\"?",
+    "option_a": "Marília Mendonça",
+    "option_b": "Simone Mendes",
+    "option_c": "Maiara",
+    "option_d": "Paula Fernandes",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual frase dita pela atriz Glória Pires durante a transmissão do Oscar de 2016 na TV Globo se tornou um dos memes mais usados do Brasil?",
+    "option_a": "\"Prefiro não comentar\"",
+    "option_b": "\"Isso é muito relativo\"",
+    "option_c": "\"Não sou capaz de opinar\"",
+    "option_d": "\"Acho que merece respeito\"",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso meme brasileiro de 2014 mostra duas jovens dançando na cozinha até um eletrodoméstico despencar ao som do grito \"Eita, Giovana!\"?",
+    "option_a": "O forninho caiu",
+    "option_b": "A geladeira tombou",
+    "option_c": "O micro-ondas quebrou",
+    "option_d": "O armário despencou",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual pergunta virou meme nacional em 2015 após uma briga entre duas adolescentes filmada na saída de uma escola em Goiânia?",
+    "option_a": "\"Para com isso, Larissa!\"",
+    "option_b": "\"Já acabou, Jéssica?\"",
+    "option_c": "\"Vai encarar, Amanda?\"",
+    "option_d": "\"Chega de drama, Bruna!\"",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso vídeo viral brasileiro de 2012 mostra os irmãos Jefferson e Suellen cantando desafinados o refrão \"Para nossa...\"?",
+    "option_a": "Para nossa família",
+    "option_b": "Para nossa vitória",
+    "option_c": "Para nossa alegria",
+    "option_d": "Para nossa surpresa",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual bordão se popularizou nas redes sociais brasileiras em 2022 em referência a um narrador de futebol de várzea no Ceará chamado Bill?",
+    "option_a": "\"Faz o Pix, Bill!\"",
+    "option_b": "\"Dale, Bill!\"",
+    "option_c": "\"Olha o Bill!\"",
+    "option_d": "\"Bora, Bill!\"",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual socialite carioca ficou famosa na cultura pop brasileira por gritar o bordão \"Ai, que loucura!\" e \"Ai, que badalo!\"?",
+    "option_a": "Val Marchiori",
+    "option_b": "Andrea Nóbrega",
+    "option_c": "Brunete Fraccaroli",
+    "option_d": "Narcisa Tamborindeguy",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora e drag queen brasileira lançou os sucessos \"K.O.\" e \"Amor de Que\", tornando-se um dos maiores ícones pop do país?",
+    "option_a": "Pabllo Vittar",
+    "option_b": "Lia Clark",
+    "option_c": "Gloria Groove",
+    "option_d": "Aretuza Lovi",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora britânica lançou o álbum \"Brat\" em 2024, dando origem ao fenômeno cultural e visual verde-limão chamado \"Brat Summer\"?",
+    "option_a": "Rita Ora",
+    "option_b": "Dua Lipa",
+    "option_c": "Charli XCX",
+    "option_d": "Ellie Goulding",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantor canadense ganhou destaque visual com óculos escuros e terno vermelho na era \"After Hours\", impulsionada pelo hit \"Blinding Lights\"?",
+    "option_a": "The Weeknd",
+    "option_b": "Shawn Mendes",
+    "option_c": "Drake",
+    "option_d": "Justin Bieber",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora causou choque na cultura pop ao vestir um traje feito de carne crua no MTV Video Music Awards (VMA) de 2010?",
+    "option_a": "Katy Perry",
+    "option_b": "Madonna",
+    "option_c": "Miley Cyrus",
+    "option_d": "Lady Gaga",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora americana ficou conhecida pelos figurinos coloridos e pelo álbum \"Teenage Dream\" (2010), com sucessos como \"Firework\" e \"California Gurls\"?",
+    "option_a": "Katy Perry",
+    "option_b": "Pink",
+    "option_c": "Kesha",
+    "option_d": "Kelly Clarkson",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual astro canadense foi descoberto ainda adolescente no YouTube em 2008 antes de estourar mundialmente com o hit \"Baby\"?",
+    "option_a": "Troye Sivan",
+    "option_b": "Justin Bieber",
+    "option_c": "Austin Mahone",
+    "option_d": "Shawn Mendes",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora teve a carreira impulsionada pelo movimento \"#FreeBritney\", que pedia o fim de sua tutela judicial de 13 anos?",
+    "option_a": "Lindsay Lohan",
+    "option_b": "Britney Spears",
+    "option_c": "Jessica Simpson",
+    "option_d": "Christina Aguilera",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora nascida em Barbados fundou a marca Fenty Beauty e revelou sua segunda gravidez no show do intervalo do Super Bowl de 2023?",
+    "option_a": "Rihanna",
+    "option_b": "Cardi B",
+    "option_c": "SZA",
+    "option_d": "Doja Cat",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual gênero musical sul-coreano conquistou a cultura pop global com coreografias sincronizadas, produções visuais elaboradas e \"lightsticks\" nos shows?",
+    "option_a": "K-pop",
+    "option_b": "City Pop",
+    "option_c": "J-pop",
+    "option_d": "C-pop",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual integrante do grupo sul-coreano BTS cantou na abertura da Copa do Mundo de 2022 e lançou o sucesso solo \"Seven\"?",
+    "option_a": "Jungkook",
+    "option_b": "Jimin",
+    "option_c": "V",
+    "option_d": "Suga",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual estrela pop americana venceu os quatro principais prêmios do Grammy aos 18 anos e ficou famosa no início da carreira pelo cabelo verde-neon?",
+    "option_a": "Dua Lipa",
+    "option_b": "Olivia Rodrigo",
+    "option_c": "Sabrina Carpenter",
+    "option_d": "Billie Eilish",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual série adolescente da Nickelodeon lançou a carreira de Ariana Grande no papel da personagem Cat Valentine?",
+    "option_a": "Drake & Josh",
+    "option_b": "Brilhante Victoria (Victorious)",
+    "option_c": "Zoey 101",
+    "option_d": "iCarly",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famosa premiação musical americana entrega um troféu dourado em formato de gramofone?",
+    "option_a": "Grammy Awards",
+    "option_b": "American Music Awards",
+    "option_c": "Billboard Music Awards",
+    "option_d": "Brit Awards",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual premiação anual da MTV entrega uma estatueta em forma de astronauta na Lua (\"Moonman\" / \"Moon Person\")?",
+    "option_a": "MTV Movie & TV Awards",
+    "option_b": "MTV Video Music Awards (VMA)",
+    "option_c": "Prêmio Multishow",
+    "option_d": "Europe Music Awards (EMA)",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso festival de música criado no Brasil por Roberto Medina realizou sua primeira edição em 1985 no Rio de Janeiro?",
+    "option_a": "Rock in Rio",
+    "option_b": "Lollapalooza Brasil",
+    "option_c": "Hollywood Rock",
+    "option_d": "The Town",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual grupo brasileiro de humor nascido no YouTube em 2012, com nomes como Fábio Porchat e Gregório Duvivier, ficou famoso por esquetes virais?",
+    "option_a": "Os Barbixas",
+    "option_b": "Galo Frito",
+    "option_c": "Parafernalha",
+    "option_d": "Porta dos Fundos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso programa de mensagens instantâneas da Microsoft nos anos 2000 permitia enviar \"chamar atenção\" tremendo a tela do amigo?",
+    "option_a": "Yahoo! Messenger",
+    "option_b": "Skype",
+    "option_c": "MSN Messenger",
+    "option_d": "ICQ",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual plataforma de vídeos curtos chinesa se tornou a principal lançadora de dancinhas, tendências e áudios virais na década de 2020?",
+    "option_a": "Vimeo",
+    "option_b": "TikTok",
+    "option_c": "Kwai",
+    "option_d": "Snapchat",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual rede social de microblogging criada em 2006 tinha um pássaro azul como logotipo antes de ser renomeada para X?",
+    "option_a": "Threads",
+    "option_b": "Reddit",
+    "option_c": "Tumblr",
+    "option_d": "Twitter",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual plataforma de transmissões ao vivo tem um logotipo roxo e é a mais associada a streamers de games e lives na internet?",
+    "option_a": "Twitch",
+    "option_b": "Kick",
+    "option_c": "Nimo TV",
+    "option_d": "Mixer",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual site de vídeos fundado em 2005 teve como primeiro vídeo enviado o clipe curto \"Me at the zoo\"?",
+    "option_a": "Dailymotion",
+    "option_b": "Vimeo",
+    "option_c": "Metacafe",
+    "option_d": "YouTube",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual aplicativo de compartilhamento de fotos lançado em 2010 popularizou filtros quadrados antes de ser comprado pelo Facebook?",
+    "option_a": "VSCO",
+    "option_b": "Pinterest",
+    "option_c": "Instagram",
+    "option_d": "Flickr",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual plataforma de streaming de música sueca lança anualmente para seus usuários a retrospectiva personalizada chamada \"Wrapped\"?",
+    "option_a": "Tidal",
+    "option_b": "Deezer",
+    "option_c": "Apple Music",
+    "option_d": "Spotify",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual podcast brasileiro apresentado por Igão e Mítico se tornou um dos maiores canais de entrevistas da internet no país?",
+    "option_a": "PodDelas",
+    "option_b": "Inteligência Ltda.",
+    "option_c": "Podpah",
+    "option_d": "Flow Podcast",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso youtuber brasileiro começou falando sobre cultura pop no canal \"Não Faz Sentido!\" e fundou a produtora Parafernalha?",
+    "option_a": "PC Siqueira",
+    "option_b": "Felipe Neto",
+    "option_c": "Whindersson Nunes",
+    "option_d": "Lucas Lira",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual influenciadora e ex-BBB brasileira fundou a marca de maquiagens \"Boca Rosa Beauty\"?",
+    "option_a": "Bianca Andrade",
+    "option_b": "Virginia Fonseca",
+    "option_c": "Camila Loures",
+    "option_d": "Mari Maria",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual celebridade americana estrelou ao lado da família o longevo reality show \"Keeping Up with the Kardashians\"?",
+    "option_a": "Paris Hilton",
+    "option_b": "Blake Lively",
+    "option_c": "Kim Kardashian",
+    "option_d": "Nicole Richie",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso criador de conteúdo americano é mundialmente conhecido por desafios milionários e produções gigantescas no YouTube sob o nome MrBeast?",
+    "option_a": "Markiplier",
+    "option_b": "Logan Paul",
+    "option_c": "Ninja",
+    "option_d": "Jimmy Donaldson",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famosa foto tirada pela apresentadora Ellen DeGeneres no Oscar de 2014 reuniu estrelas como Brad Pitt, Meryl Streep e Bradley Cooper?",
+    "option_a": "A selfie do Oscar",
+    "option_b": "A foto da escadaria",
+    "option_c": "O brinde de Hollywood",
+    "option_d": "O retrato dourado",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual ator deu um tapa no comediante Chris Rock no palco da cerimônia do Oscar de 2022?",
+    "option_a": "Eddie Murphy",
+    "option_b": "Will Smith",
+    "option_c": "Jamie Foxx",
+    "option_d": "Denzel Washington",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual boneco criado pela Mattel em 1961 como namorado oficial da Barbie inspirou o termo viral \"Kenergy\" na cultura pop?",
+    "option_a": "Action Man",
+    "option_b": "Ken",
+    "option_c": "Max Steel",
+    "option_d": "G.I. Joe",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual evento anual de moda em Nova York reúne celebridades com visuais temáticos extravagantes nas escadarias do Metropolitan Museum?",
+    "option_a": "Victoria's Secret Fashion Show",
+    "option_b": "Semana de Moda de Paris",
+    "option_c": "Met Gala",
+    "option_d": "CFDA Fashion Awards",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual linha icônica de tênis criada pela Nike para Michael Jordan em 1985 se tornou um dos maiores símbolos da moda streetwear?",
+    "option_a": "Air Max 90",
+    "option_b": "Stan Smith",
+    "option_c": "Air Jordan",
+    "option_d": "Yeezy Boost",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual marca francesa de roupas esportivas e casuais tem um crocodilo verde bordado como logotipo clássico?",
+    "option_a": "Lacoste",
+    "option_b": "Fred Perry",
+    "option_c": "Ralph Lauren",
+    "option_d": "Tommy Hilfiger",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual grife italiana de luxo tem como logotipo clássico duas letras \"G\" entrelaçadas?",
+    "option_a": "Fendi",
+    "option_b": "Versace",
+    "option_c": "Prada",
+    "option_d": "Gucci",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famosa marca brasileira de chinelos de borracha conquistou passarelas internacionais e virou item fashion mundial a partir dos anos 1990?",
+    "option_a": "Ipanema",
+    "option_b": "Havaianas",
+    "option_c": "Rider",
+    "option_d": "Kenner",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual empresa dinamarquesa fabrica mundialmente famosas peças plásticas coloridas de montar que inspiraram filmes e parques temáticos?",
+    "option_a": "Hasbro",
+    "option_b": "Mattel",
+    "option_c": "Playmobil",
+    "option_d": "LEGO",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famosa convenção brasileira de cultura pop, quadrinhos e entretenimento acontece anualmente em São Paulo desde 2014?",
+    "option_a": "Anime Friends",
+    "option_b": "Bienal do Livro",
+    "option_c": "CCXP (Comic Con Experience)",
+    "option_d": "Brasil Game Show",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual reality show de competição entre drag queens é apresentado mundialmente por RuPaul?",
+    "option_a": "RuPaul's Drag Race",
+    "option_b": "Dragula",
+    "option_c": "Pose",
+    "option_d": "Queen of the Universe",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora e ícone cultural brasileiro ficou conhecida internacionalmente em Hollywood nos anos 1940 usando turbantes com frutas tropicais?",
+    "option_a": "Clara Nunes",
+    "option_b": "Carmen Miranda",
+    "option_c": "Elis Regina",
+    "option_d": "Elza Soares",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora americana alcançou fama global no início dos anos 2000 com o visual skatista e os hits \"Complicated\" e \"Sk8er Boi\"?",
+    "option_a": "Pink",
+    "option_b": "Gwen Stefani",
+    "option_c": "Avril Lavigne",
+    "option_d": "Paramore",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora pop americana estourou mundialmente em 2024 com o hit \"Espresso\" e o álbum \"Short n' Sweet\"?",
+    "option_a": "Tate McRae",
+    "option_b": "Chappell Roan",
+    "option_c": "Sabrina Carpenter",
+    "option_d": "Gracie Abrams",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora americana estreou no topo das paradas em 2021 com o hit \"Drivers License\" e o álbum \"Sour\"?",
+    "option_a": "Madison Beer",
+    "option_b": "Olivia Rodrigo",
+    "option_c": "Lorde",
+    "option_d": "Billie Eilish",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantor porto-riquenho se tornou um dos maiores astros globais da música urbana latina com o álbum \"Un Verano Sin Ti\"?",
+    "option_a": "Daddy Yankee",
+    "option_b": "Bad Bunny",
+    "option_c": "J Balvin",
+    "option_d": "Maluma",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual cantora baiana é conhecida nacionalmente pelo apelido \"Veveta\" e comanda trios elétricos icônicos no Carnaval de Salvador?",
+    "option_a": "Daniela Mercury",
+    "option_b": "Margareth Menezes",
+    "option_c": "Ivete Sangalo",
+    "option_d": "Claudia Leitte",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual personagem dos quadrinhos criados por Mauricio de Sousa é conhecida pelo vestido vermelho e pelo coelhinho azul de pelúcia Sansão?",
+    "option_a": "Marina",
+    "option_b": "Magali",
+    "option_c": "Milena",
+    "option_d": "Mônica",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual personagem da Turma da Mônica é famosa pelo apetite insaciável, por adorar melancia e por usar vestido amarelo?",
+    "option_a": "Marina",
+    "option_b": "Magali",
+    "option_c": "Denise",
+    "option_d": "Mônica",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual fenômeno literário e cinematográfico de J.K. Rowling acompanha um jovem bruxo na Escola de Magia e Bruxaria de Hogwarts?",
+    "option_a": "Animais Fantásticos",
+    "option_b": "Percy Jackson",
+    "option_c": "Harry Potter",
+    "option_d": "As Crônicas de Nárnia",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual série de livros distópicos de Suzanne Collins tem Katniss Everdeen como protagonista nos distritos de Panem?",
+    "option_a": "Divergente",
+    "option_b": "Maze Runner",
+    "option_c": "A Seleção",
+    "option_d": "Jogos Vorazes",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual saga de livros e filmes de Stephenie Meyer popularizou o romance entre Bella Swan e o vampiro Edward Cullen?",
+    "option_a": "Crepúsculo",
+    "option_b": "Instrumentos Mortais",
+    "option_c": "Shadowhunters",
+    "option_d": "Diários de um Vampiro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual super-herói da Marvel tem como identidade secreta o fotógrafo e estudante Peter Parker?",
+    "option_a": "Homem-Aranha",
+    "option_b": "Homem-Formiga",
+    "option_c": "Doutor Estranho",
+    "option_d": "Demolidor",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual super-herói da DC Comics é conhecido como \"O Homem Mais Rápido do Mundo\" e tem Barry Allen como sua identidade clássica?",
+    "option_a": "Ciborgue",
+    "option_b": "Lanterna Verde",
+    "option_c": "Aquaman",
+    "option_d": "Flash",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso jogo de corrida da Nintendo coloca Mario, Luigi, Peach e Bowser disputando pistas com cascos de tartaruga e cascas de banana?",
+    "option_a": "Super Smash Bros.",
+    "option_b": "Mario Kart",
+    "option_c": "Crash Team Racing",
+    "option_d": "Mario Party",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual encanador italiano de macacão e boné vermelho criado pela Nintendo é o personagem mais famoso da história dos videogames?",
+    "option_a": "Mario",
+    "option_b": "Sonic",
+    "option_c": "Crash Bandicoot",
+    "option_d": "Luigi",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual personagem amarelo redondo dos fliperamas dos anos 1980 percorre um labirinto comendo pastilhas enquanto foge de fantasmas coloridos?",
+    "option_a": "Donkey Kong",
+    "option_b": "Kirby",
+    "option_c": "Pac-Man",
+    "option_d": "Q*bert",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual famoso jogo mobile lançado pela Rovio em 2009 coloca pássaros coloridos em um estilingue para derrubar porcos verdes?",
+    "option_a": "Candy Crush Saga",
+    "option_b": "Angry Birds",
+    "option_c": "Fruit Ninja",
+    "option_d": "Cut the Rope",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual jogo mobile de battle royale da Garena se tornou um fenômeno cultural no Brasil com campeonatos lotados e parcerias com Anitta e Alok?",
+    "option_a": "Call of Duty: Mobile",
+    "option_b": "Brawl Stars",
+    "option_c": "PUBG Mobile",
+    "option_d": "Free Fire",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual série de jogos de simulação de vida da Electronic Arts permite criar personagens virtuais que falam o idioma fictício \"Simlish\"?",
+    "option_a": "Second Life",
+    "option_b": "Animal Crossing",
+    "option_c": "The Sims",
+    "option_d": "Stardew Valley",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual franquia de jogos de ação em mundo aberto da Rockstar Games se passa em cidades fictícias como Los Santos e Vice City?",
+    "option_a": "Red Dead Redemption",
+    "option_b": "Grand Theft Auto (GTA)",
+    "option_c": "Watch Dogs",
+    "option_d": "Saints Row",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual gato laranja preguiçoso das tirinhas criadas por Jim Davis adora lasanha e odeia segundas-feiras?",
+    "option_a": "Gato Félix",
+    "option_b": "Garfield",
+    "option_c": "Tom",
+    "option_d": "Manda-Chuva",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual músico sul-coreano viralizou no planeta inteiro em 2012 com a música e a coreografia de cavalgada de \"Gangnam Style\"?",
+    "option_a": "Jungkook",
+    "option_b": "G-Dragon",
+    "option_c": "Rain",
+    "option_d": "Psy",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual desafio viral de 2014 fazia celebridades e anônimos jogarem um balde de água gelada na cabeça para arrecadar fundos contra a ELA?",
+    "option_a": "Harlem Shake",
+    "option_b": "Desafio do Balde de Gelo (Ice Bucket Challenge)",
+    "option_c": "Mannequin Challenge",
+    "option_d": "Planking",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual fotografia de 2015 dividiu a internet mundial entre pessoas que enxergavam a peça de roupa como azul e preta ou branca e dourada?",
+    "option_a": "O chapéu camaleão",
+    "option_b": "A jaqueta da Adidas",
+    "option_c": "O vestido (The Dress)",
+    "option_d": "O tênis rosa e cinza",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual raça de cachorro japonesa ficou mundialmente famosa ao estampar o meme clássico \"Doge\"?",
+    "option_a": "Pug",
+    "option_b": "Akita Inu",
+    "option_c": "Spitz Alemão",
+    "option_d": "Shiba Inu",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual meme clássico de internet consiste em enganar alguém com um link disfarçado que leva ao clipe de \"Never Gonna Give You Up\", de Rick Astley?",
+    "option_a": "Rickrolling",
+    "option_b": "Clickbaiting",
+    "option_c": "Trolling",
+    "option_d": "Catfishing",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual meme de 2011 mostra um gato cinza com corpo de biscoito Pop-Tart voando pelo espaço deixando um rastro de arco-íris?",
+    "option_a": "Longcat",
+    "option_b": "Keyboard Cat",
+    "option_c": "Nyan Cat",
+    "option_d": "Grumpy Cat",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual série espanhola da Netflix popularizou globalmente os macacões vermelhos e as máscaras de Salvador Dalí?",
+    "option_a": "Vis a Vis",
+    "option_b": "La Casa de Papel",
+    "option_c": "O Poço",
+    "option_d": "Elite",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual série sul-coreana da Netflix lançada em 2021 popularizou os macacões cor-de-rosa e o jogo mortal \"Batatinha Frita 1, 2, 3\"?",
+    "option_a": "All of Us Are Dead",
+    "option_b": "Alice in Borderland",
+    "option_c": "Round 6 (Squid Game)",
+    "option_d": "Sweet Home",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual série da Netflix ambientada nos anos 1980 trouxe a música \"Running Up That Hill\", de Kate Bush, de volta ao topo das paradas em 2022?",
+    "option_a": "Stranger Things",
+    "option_b": "The Umbrella Academy",
+    "option_c": "Dark",
+    "option_d": "Wandinha",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 1,
+    "prompt": "Qual desenho animado da Nickelodeon se passa na cidade submarina da Fenda do Biquíni?",
+    "option_a": "Hora de Aventura",
+    "option_b": "Os Padrinhos Mágicos",
+    "option_c": "Bob Esponja Calça Quadrada",
+    "option_d": "Rugrats",
+    "correct_option": "C"
+  }
+]

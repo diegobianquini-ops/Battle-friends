@@ -754,6 +754,59 @@ button.link-btn {
   color: #fce7f3;
 }
 
+.mode-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.mode-btn {
+  min-height: 42px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 0.88rem;
+  border: 2px solid transparent;
+}
+.mode-btn.active {
+  background: rgba(56, 189, 248, 0.2);
+  border-color: var(--primary);
+  color: #e0f2fe;
+}
+
+.cat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.cat-chip {
+  width: auto;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(11, 17, 32, 0.85);
+  color: var(--muted);
+  border: 1.5px solid rgba(147, 197, 253, 0.25);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.cat-chip.selected {
+  background: rgba(245, 158, 11, 0.24);
+  border-color: var(--accent);
+  color: #fef3c7;
+}
+
+.local-player-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.local-player-row input {
+  margin-bottom: 0;
+}
+
 .avatar-builder {
   display: flex;
   flex-direction: column;

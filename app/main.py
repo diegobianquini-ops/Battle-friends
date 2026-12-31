@@ -52,13 +52,36 @@ def admin_page() -> FileResponse:
 class CreateRoomPayload(BaseModel):
     target_score: int = 5
     max_players: int = 12
+    challenge_mode: bool = False
+    category_ids: list[int] = []
+    local_mode: bool = False
+    local_players: list[str] = []
+
+
+@app.get("/api/categories")
+def public_categories(_: dict[str, Any] = Depends(get_current_user)) -> list[dict[str, Any]]:
+    return list_active_categories()
 
 
 @app.post("/api/rooms", status_code=201)
 def create_room(payload: CreateRoomPayload, user: dict[str, Any] = Depends(get_current_user)) -> dict[str, Any]:
+    all_cats = list_active_categories()
+    chosen_ids: list[int] | None = None
+    if payload.challenge_mode:
+        valid_ids = {c["id"] for c in all_cats}
+        chosen_ids = [int(cid) for cid in payload.category_ids if int(cid) in valid_ids]
+        if not chosen_ids:
+            raise HTTPException(status_code=400, detail="Escolha pelo menos 1 categoria para a Sala Desafio")
     try:
-        room = rooms.create_room(host_user=user, target_score=payload.target_score, max_players=payload.max_players)
-        room.categories = list_active_categories()
+        room = rooms.create_room(
+            host_user=user,
+            target_score=payload.target_score,
+            max_players=payload.max_players,
+            category_ids=chosen_ids,
+            local_mode=payload.local_mode,
+            local_player_names=payload.local_players,
+        )
+        room.categories = [c for c in all_cats if not chosen_ids or c["id"] in chosen_ids]
     except GameError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
     return {"code": room.code, "target_score": room.target_score, "max_players": room.max_players}
@@ -78,12 +101,12 @@ def _cancel_room_timer(code: str) -> None:
         task.cancel()
 
 
-def _schedule_question_timeout(code: str, round_number: int) -> None:
+def _schedule_question_timeout(code: str, round_number: int, delay_seconds: float) -> None:
     _cancel_room_timer(code)
 
     async def _timer() -> None:
         try:
-            await asyncio.sleep(SPIN_ANIMATION_SECONDS + QUESTION_TIME_SECONDS)
+            await asyncio.sleep(delay_seconds)
             room = rooms.get(code)
             if room and room.timeout_question(round_number):
                 await _broadcast_snapshot(code)
@@ -141,7 +164,8 @@ async def room_ws(websocket: WebSocket, code: str) -> None:
             try:
                 if action == "start":
                     _cancel_room_timer(norm_code)
-                    room.categories = list_active_categories()
+                    all_cats = list_active_categories()
+                    room.categories = [c for c in all_cats if not room.category_ids or c["id"] in room.category_ids]
                     room.start_match(actor_id=user["id"])
                     await _broadcast_snapshot(norm_code)
                     room.begin_turn()
@@ -149,7 +173,8 @@ async def room_ws(websocket: WebSocket, code: str) -> None:
                 elif action == "spin":
                     cats = list_active_categories()
                     room.spin_category(user["id"], cats, pick_question_from_db)
-                    _schedule_question_timeout(norm_code, room.round_number)
+                    delay = QUESTION_TIME_SECONDS + (0.0 if len(room.categories) <= 1 else SPIN_ANIMATION_SECONDS)
+                    _schedule_question_timeout(norm_code, room.round_number, delay)
                     await _broadcast_snapshot(norm_code)
                 elif action == "answer":
                     _cancel_room_timer(norm_code)

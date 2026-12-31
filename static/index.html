@@ -94,16 +94,42 @@
           <img src="/static/assets/icon-roulette.png" alt="" class="ui-icon" />
           Criar nova sala
         </h2>
+
+        <label>Modo de jogo</label>
+        <div class="mode-toggle" style="margin-bottom:12px;">
+          <button id="mode-online-btn" type="button" class="mode-btn active">Vários Celulares</button>
+          <button id="mode-local-btn" type="button" class="mode-btn">1 Celular (Na mão)</button>
+        </div>
+
+        <label>Temas da partida</label>
+        <div class="mode-toggle" style="margin-bottom:12px;">
+          <button id="type-normal-btn" type="button" class="mode-btn active">Sala Normal (Todos)</button>
+          <button id="type-challenge-btn" type="button" class="mode-btn">Sala Desafio (Escolher)</button>
+        </div>
+
+        <div id="challenge-cats-wrap" class="hidden" style="margin-bottom:12px;">
+          <label>Escolha 1 ou mais categorias:</label>
+          <div id="challenge-cats-list" class="cat-chips"></div>
+        </div>
+
         <div class="grid-2">
           <div>
             <label for="target-score">Pontos para vencer (2 a 20)</label>
             <input id="target-score" type="number" min="2" max="20" value="5" />
           </div>
-          <div>
+          <div id="max-players-wrap">
             <label for="max-players">Jogadores (2 a 12)</label>
             <input id="max-players" type="number" min="2" max="12" value="12" />
           </div>
         </div>
+
+        <div id="local-players-wrap" class="hidden" style="margin-bottom:12px;">
+          <label>Jogadores nesta tela (2 a 12)</label>
+          <div id="local-host-row" class="muted" style="margin-bottom:8px;"></div>
+          <div id="local-players-list"></div>
+          <button id="add-local-player-btn" type="button" class="secondary sm" style="margin-top:4px;">+ Adicionar jogador</button>
+        </div>
+
         <button id="create-room-btn" type="button" class="btn-arcade-accent">Criar Sala</button>
       </div>
 

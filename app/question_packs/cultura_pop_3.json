@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual artista venceu o primeiro Grammy da história na categoria \"Álbum do Ano\" em 1959, com a trilha \"The Music from Peter Gunn\"?",
+    "option_a": "Ella Fitzgerald",
+    "option_b": "Frank Sinatra",
+    "option_c": "Henry Mancini",
+    "option_d": "Nat King Cole",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual música venceu o prêmio de \"Clipe do Ano\" na primeira edição do MTV Video Music Awards (VMA), em 1984?",
+    "option_a": "\"Thriller\", de Michael Jackson",
+    "option_b": "\"You Might Think\", do The Cars",
+    "option_c": "\"Girls Just Want to Have Fun\", de Cyndi Lauper",
+    "option_d": "\"Every Breath You Take\", do The Police",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Como era chamado originalmente o troféu em formato de astronauta do MTV Video Music Awards antes de a emissora adotar o termo neutro \"Moon Person\" em 2017?",
+    "option_a": "Astroboy",
+    "option_b": "Starwalker",
+    "option_c": "Moonman",
+    "option_d": "Spaceman",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual cantora americana se tornou a primeira mulher a receber o prêmio honorário \"Video Vanguard Award\" no VMA, em 1986?",
+    "option_a": "Whitney Houston",
+    "option_b": "Cyndi Lauper",
+    "option_c": "Janet Jackson",
+    "option_d": "Madonna",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual maestro húngaro-britânico deteve por 26 anos o recorde absoluto de mais vitórias no Grammy (31 prêmios) até ser superado por Beyoncé em 2023?",
+    "option_a": "Georg Solti",
+    "option_b": "Herbert von Karajan",
+    "option_c": "Leonard Bernstein",
+    "option_d": "John Williams",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual artista igualou em 2000 o recorde de Michael Jackson ao vencer 8 prêmios Grammy em uma única cerimônia, com o álbum \"Supernatural\"?",
+    "option_a": "Steely Dan",
+    "option_b": "Eminem",
+    "option_c": "Moby",
+    "option_d": "Santana (Carlos Santana)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual cantora britânica igualou em 2012 o recorde feminino de 6 prêmios Grammy em uma mesma noite, empatando com a marca de Beyoncé em 2010?",
+    "option_a": "Adele",
+    "option_b": "Lady Gaga",
+    "option_c": "Taylor Swift",
+    "option_d": "Amy Winehouse",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual formato tinha a cápsula fechada carregada por modelos na qual Lady Gaga chegou ao tapete vermelho do Grammy Awards de 2011?",
+    "option_a": "Ovo",
+    "option_b": "Esfera espacial",
+    "option_c": "Diamante",
+    "option_d": "Concha",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual música do grupo sul-coreano BTS tornou-se em dezembro de 2020 a primeira canção cantada predominantemente em coreano a estrear no 1º lugar da Billboard Hot 100?",
+    "option_a": "Boy With Luv",
+    "option_b": "Life Goes On",
+    "option_c": "Butter",
+    "option_d": "Dynamite",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual cantora canadense venceu o Festival Eurovisão da Canção (Eurovision) em 1988 representando a Suíça?",
+    "option_a": "Shania Twain",
+    "option_b": "Céline Dion",
+    "option_c": "Alanis Morissette",
+    "option_d": "Avril Lavigne",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual cantor e compositor se tornou em 2018 o homem mais jovem e o primeiro homem negro a completar o cobiçado status EGOT?",
+    "option_a": "Lin-Manuel Miranda",
+    "option_b": "Pharrell Williams",
+    "option_c": "John Legend",
+    "option_d": "Jamie Foxx",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual música-tema de abertura do \"Big Brother Brasil\", cantada por Paulo Ricardo, é uma versão em português da canção holandesa \"Leef\"?",
+    "option_a": "Liberdade",
+    "option_b": "Olhar 43",
+    "option_c": "Vida Real",
+    "option_d": "Rádio Pirata",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em que cidade europeia foi realizada a primeira edição internacional do festival Rock in Rio, em 2004?",
+    "option_a": "Madri",
+    "option_b": "Lisboa",
+    "option_c": "Paris",
+    "option_d": "Londres",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em que ano foi realizada a primeira edição do Rock in Rio no Rio de Janeiro?",
+    "option_a": "1991",
+    "option_b": "1982",
+    "option_c": "1985",
+    "option_d": "1987",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em qual pavilhão de exposições da cidade de São Paulo é realizada tradicionalmente a CCXP (Comic Con Experience)?",
+    "option_a": "São Paulo Expo",
+    "option_b": "Expo Center Norte",
+    "option_c": "Pavilhão do Anhembi",
+    "option_d": "Pavilhão da Bienal",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual foi o primeiro vídeo da história do YouTube a alcançar a marca de 1 bilhão de visualizações, em dezembro de 2012?",
+    "option_a": "\"Baby\", de Justin Bieber",
+    "option_b": "\"Gangnam Style\", de Psy",
+    "option_c": "\"Waka Waka\", de Shakira",
+    "option_d": "\"Charlie Bit My Finger\"",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual videoclipe destronou \"Gangnam Style\" em julho de 2017 como o vídeo mais assistido do YouTube antes de ser superado semanas depois por \"Despacito\"?",
+    "option_a": "\"Shape of You\", de Ed Sheeran",
+    "option_b": "\"Roar\", de Katy Perry",
+    "option_c": "\"See You Again\", de Wiz Khalifa e Charlie Puth",
+    "option_d": "\"Uptown Funk\", de Mark Ronson e Bruno Mars",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual vídeo se tornou em janeiro de 2022 o primeiro da história do YouTube a ultrapassar 10 bilhões de visualizações?",
+    "option_a": "Baby Shark Dance",
+    "option_b": "Johny Johny Yes Papa",
+    "option_c": "Despacito",
+    "option_d": "Shape of You",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual era o nome completo de batismo da boneca Barbie dentro da mitologia oficial criada pela Mattel?",
+    "option_a": "Barbara Elizabeth Carson",
+    "option_b": "Barbara Margaret Johnson",
+    "option_c": "Barbara Millicent Roberts",
+    "option_d": "Barbara Ann Handler",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual é o nome completo oficial do personagem Ken, parceiro da Barbie criado pela Mattel em 1961?",
+    "option_a": "Kenneth Sean Carson",
+    "option_b": "Kenneth William Roberts",
+    "option_c": "Kenneth Robert Handler",
+    "option_d": "Kenneth Michael Spencer",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual atriz e humorista dividiu a apresentação da primeira edição do \"Big Brother Brasil\" (BBB 1) ao lado de Pedro Bial em 2002?",
+    "option_a": "Marisa Orth",
+    "option_b": "Adriane Galisteu",
+    "option_c": "Fernanda Lima",
+    "option_d": "Regina Casé",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em que ano estreou na televisão brasileira (então na TV Paulista) o \"Programa Silvio Santos\"?",
+    "option_a": "1968",
+    "option_b": "1981",
+    "option_c": "1971",
+    "option_d": "1963",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Na novela \"Roque Santeiro\" (1985), qual atriz interpretou a icônica personagem Viúva Porcina?",
+    "option_a": "Betty Faria",
+    "option_b": "Susana Vieira",
+    "option_c": "Maitê Proença",
+    "option_d": "Regina Duarte",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual personagem interpretada por Giovanna Antonelli na novela \"O Clone\" (2001) popularizou em todo o país anéis ligados a pulseiras e lenços de dança do ventre?",
+    "option_a": "Latiffa",
+    "option_b": "Maysa",
+    "option_c": "Khadija",
+    "option_d": "Jade",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em qual programa infantil do SBT apresentado por Sérgio Mallandro no final dos anos 1980 nasceu o quadro \"A Porta dos Desesperados\"?",
+    "option_a": "Show Maravilha",
+    "option_b": "Casa Mágica",
+    "option_c": "Oradukapeta",
+    "option_d": "Bozo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual era o nome verdadeiro do ator e manipulador de bonecos que deu vida ao personagem Louro José no \"Mais Você\" de 1999 a 2020?",
+    "option_a": "Tom Veiga",
+    "option_b": "Guilherme Karam",
+    "option_c": "Paulo Henrique",
+    "option_d": "César Macedo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Quantos anos tinha o personagem Nino no seriado \"Castelo Rá-Tim-Bum\", apesar de ter aparência de criança?",
+    "option_a": "100 anos",
+    "option_b": "300 anos",
+    "option_c": "500 anos",
+    "option_d": "1.000 anos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual era a raça da cachorra Priscila, editora-chefe do telejornal no programa brasileiro \"TV Colosso\"?",
+    "option_a": "Basset Hound",
+    "option_b": "Old English Sheepdog",
+    "option_c": "Poodle Gigante",
+    "option_d": "Golden Retriever",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual apresentadora do programa \"Hoje em Dia\", da Record TV, desconfiou da barriga da \"Grávida de Taubaté\" já durante a entrevista ao vivo em 2012?",
+    "option_a": "Chris Flores",
+    "option_b": "Ana Hickmann",
+    "option_c": "Ticiane Pinheiro",
+    "option_d": "Renata Alves",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famosa série de humor da TV Globo criada por Miguel Falabella e Maria Carmem Barbosa acompanhava os moradores decadentes do Edifício Arouche?",
+    "option_a": "Os Normais",
+    "option_b": "Toma Lá, Dá Cá",
+    "option_c": "TV Pirata",
+    "option_d": "Sai de Baixo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual emissora exibiu o talk show \"Jô Soares Onze e Meia\" entre 1988 e 1999 antes da ida do apresentador para a TV Globo?",
+    "option_a": "Rede Manchete",
+    "option_b": "Band",
+    "option_c": "Record",
+    "option_d": "SBT",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famosa novela brasileira de 1993 escrita por Ivani Ribeiro teve o personagem Tonho da Lua esculpindo mulheres na areia?",
+    "option_a": "A Viagem",
+    "option_b": "Mulheres de Areia",
+    "option_c": "Tieta",
+    "option_d": "O Rei do Gado",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual cantora brasileira gravou a voz da personagem Elsa e a versão em português de \"Let It Go\" (\"Livre Estou\") em \"Frozen\" (2013)?",
+    "option_a": "Taryn Szpilman",
+    "option_b": "Kacau Gomes",
+    "option_c": "Jullie",
+    "option_d": "Sylvia Salustti",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual atriz e cantora mexicana deu vida à personagem Mia Colucci na novela teen \"Rebelde\"?",
+    "option_a": "Maite Perroni",
+    "option_b": "Belinda",
+    "option_c": "Anahí",
+    "option_d": "Dulce María",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual programa infantil exibido pela TV Cultura entre 1992 e 2002 começava com um jovem apresentador e o boneco X explicando curiosidades e receitas?",
+    "option_a": "Bambalalão",
+    "option_b": "Glub Glub",
+    "option_c": "Catalendas",
+    "option_d": "X-Tudo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual programa humorístico da TV Globo estreou em 1988 satirizando a própria televisão com nomes como Débora Bloch, Diogo Vilela e Ney Latorraca?",
+    "option_a": "TV Pirata",
+    "option_b": "Viva o Gordo",
+    "option_c": "Sai de Baixo",
+    "option_d": "Chico Anysio Show",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual era o nome do canal do YouTube criado por Kéfera Buchmann em 2010 que a tornou uma das maiores influenciadoras da primeira geração da plataforma no Brasil?",
+    "option_a": "Parafernalha",
+    "option_b": "Galo Frito",
+    "option_c": "5inco Minutos",
+    "option_d": "Desce a Letra",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual streamer brasileiro bateu em janeiro de 2022 o recorde nacional de espectadores simultâneos na Twitch ao reagir ao documentário de Neymar?",
+    "option_a": "Gaules",
+    "option_b": "Nobru",
+    "option_c": "Casimiro Miguel",
+    "option_d": "Alanzoka",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famoso bloco de perguntas e respostas do \"Programa Silvio Santos\" testava celebridades dentro de cabines com fones de ouvido para adivinhar canções?",
+    "option_a": "Topa Tudo por Dinheiro",
+    "option_b": "Qual É a Música?",
+    "option_c": "Namoro na TV",
+    "option_d": "Show de Calouros",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual dupla de apresentadores infantis estreou à frente da terceira fase do programa \"Bom Dia & Cia\" em 2005, consagrando o bordão do PlayStation?",
+    "option_a": "Yudi Tamashiro e Priscilla Alcântara",
+    "option_b": "Jackeline Petkovic e Xaropinho",
+    "option_c": "Maisa Silva e Matheus Ueta",
+    "option_d": "Eliana e Chiquinho",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em que ano a rede social Orkut foi oficialmente encerrada pelo Google?",
+    "option_a": "2016",
+    "option_b": "2014",
+    "option_c": "2012",
+    "option_d": "2015",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual era o nome do engenheiro de software turco que criou e batizou a rede social Orkut enquanto trabalhava no Google?",
+    "option_a": "Sergey Brin",
+    "option_b": "Ahmet Yılmaz",
+    "option_c": "Orkut Büyükkökten",
+    "option_d": "Jawed Karim",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual era o limite máximo original de caracteres por publicação no Twitter quando a rede foi lançada em 2006?",
+    "option_a": "160 caracteres",
+    "option_b": "280 caracteres",
+    "option_c": "140 caracteres",
+    "option_d": "120 caracteres",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em que ano a rede social Twitter mudou oficialmente seu nome e logotipo para \"X\"?",
+    "option_a": "2023",
+    "option_b": "2021",
+    "option_c": "2022",
+    "option_d": "2024",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual plataforma de blogs criada em 2007 por David Karp foi um dos principais berços da estética indie e de grandes fandoms nos anos 2010?",
+    "option_a": "Tumblr",
+    "option_b": "WordPress",
+    "option_c": "LiveJournal",
+    "option_d": "Medium",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual rede social lançada em 2003 foi dominante nos EUA antes do Facebook e revelou bandas como Arctic Monkeys e artistas como Lily Allen?",
+    "option_a": "Friendster",
+    "option_b": "Myspace",
+    "option_c": "Hi5",
+    "option_d": "Bebo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual site de perguntas e respostas anônimas criado na Letônia em 2010 virou febre entre adolescentes brasileiros no início da década?",
+    "option_a": "Sarahah",
+    "option_b": "Formspring",
+    "option_c": "Ask.fm",
+    "option_d": "NGL",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual jogo social de fazendinha publicado no Brasil pela Mentez se tornou o aplicativo mais popular dentro do Orkut por volta de 2009?",
+    "option_a": "FarmVille",
+    "option_b": "Colheita Feliz",
+    "option_c": "MiniFazenda",
+    "option_d": "Café Mania",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual jogo social de simulação de restaurante desenvolvido pela empresa Vostu foi um dos grandes sucessos brasileiros do Orkut?",
+    "option_a": "CityVille",
+    "option_b": "MegaCity",
+    "option_c": "MiniFazenda",
+    "option_d": "Café Mania",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual era o nome verdadeiro da famosa gata que estrelou o meme \"Grumpy Cat\", falecida em 2019?",
+    "option_a": "Tardar Sauce",
+    "option_b": "Tartar Cream",
+    "option_c": "Tabitha Cat",
+    "option_d": "Grumpy Bell",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual era o nome da cadela da raça Shiba Inu que inspirou o meme \"Doge\" e faleceu em maio de 2024 aos 18 anos?",
+    "option_a": "Balltze",
+    "option_b": "Kabosu",
+    "option_c": "Hachiko",
+    "option_d": "Cheems",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do chef turco que viralizou mundialmente em 2017 como o meme \"Salt Bae\" ao jogar sal pelo antebraço sobre um corte de carne?",
+    "option_a": "Mehmet Yalçınkaya",
+    "option_b": "Arda Türkmen",
+    "option_c": "Nusret Gökçe",
+    "option_d": "Burak Özdemir",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual fotografia publicada no Instagram em janeiro de 2019 bateu o recorde mundial de curtidas na época ao desbancar uma foto de Kylie Jenner?",
+    "option_a": "A foto de um gato sorrindo",
+    "option_b": "A foto de uma xícara de café",
+    "option_c": "A foto de um ovo de galinha",
+    "option_d": "A selfie do Oscar",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual publicação no Instagram superou a famosa \"foto do ovo\" em dezembro de 2022 para se tornar a mais curtida da história da plataforma?",
+    "option_a": "Lionel Messi segurando a taça da Copa do Mundo",
+    "option_b": "Cristiano Ronaldo e Messi jogando xadrez",
+    "option_c": "Selena Gomez anunciando seu noivado",
+    "option_d": "Taylor Swift anunciando a The Eras Tour",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual ilustrador americano criou em 2011 a animação do gato cinza com corpo de biscoito Pop-Tart que deu origem ao meme \"Nyan Cat\"?",
+    "option_a": "KC Green",
+    "option_b": "Christopher Torres",
+    "option_c": "Matt Furie",
+    "option_d": "Carlos Ramirez",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual sintetizador japonês de voz cantada deu origem à estrela pop virtual de cabelos turquesa Hatsune Miku?",
+    "option_a": "Auto-Tune",
+    "option_b": "Synthesizer V",
+    "option_c": "UTAU",
+    "option_d": "Vocaloid",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do aplicativo chinês operado pela ByteDance dentro da China que equivale ao TikTok no mercado local?",
+    "option_a": "Weibo",
+    "option_b": "Xiaohongshu",
+    "option_c": "Bilibili",
+    "option_d": "Douyin",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual plataforma de criação e jogos online fundada por David Baszucki e Erik Cassel em 2006 tornou-se um fenômeno pop bilionário entre jovens?",
+    "option_a": "Second Life",
+    "option_b": "Roblox",
+    "option_c": "Habbo Hotel",
+    "option_d": "Club Penguin",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual antigo mundo virtual pixelado criado na Finlândia em 2000 teve enorme popularidade no Brasil com quartos temáticos e \"moedas\"?",
+    "option_a": "Club Penguin",
+    "option_b": "IMVU",
+    "option_c": "Neopets",
+    "option_d": "Habbo Hotel",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual jogo online da Disney em que usuários controlavam pinguins coloridos foi encerrado originalmente em 2017?",
+    "option_a": "Toontown Online",
+    "option_b": "Poptropica",
+    "option_c": "Webkinz",
+    "option_d": "Club Penguin",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual edição anual do Met Gala teve como tema \"Camp: Notes on Fashion\", inspirado no célebre ensaio de Susan Sontag?",
+    "option_a": "2018",
+    "option_b": "2019",
+    "option_c": "2017",
+    "option_d": "2021",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual designer japonesa fundou em 1969 em Tóquio a influente grife de vanguarda \"Comme des Garçons\"?",
+    "option_a": "Rei Kawakubo",
+    "option_b": "Issey Miyake",
+    "option_c": "Yohji Yamamoto",
+    "option_d": "Kenzo Takada",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual designer francês registrou como marca visual inconfundível as solas laqueadas de vermelho vivo de seus sapatos de salto alto desde os anos 1990?",
+    "option_a": "Jimmy Choo",
+    "option_b": "Roger Vivier",
+    "option_c": "Manolo Blahnik",
+    "option_d": "Christian Louboutin",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual estilista espanhol fundou em 1917 a casa de alta-costura que hoje leva seu sobrenome e ganhou fama pop contemporânea por peças oversized e tênis \"Triple S\"?",
+    "option_a": "Loewe",
+    "option_b": "Paco Rabanne",
+    "option_c": "Manolo Blahnik",
+    "option_d": "Cristóbal Balenciaga",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famosa personagem japonesa da Sanrio, criada por Yuko Shimizu em 1974, é descrita oficialmente pela empresa não como uma gata, mas como uma garotinha britânica chamada Kitty White?",
+    "option_a": "Kuromi",
+    "option_b": "Hello Kitty",
+    "option_c": "Cinnamoroll",
+    "option_d": "My Melody",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual clássico videogame doméstico lançado em 1977 popularizou mundialmente o uso de cartuchos intercambiáveis nas salas de estar?",
+    "option_a": "Nintendo Entertainment System (NES)",
+    "option_b": "Intellivision",
+    "option_c": "Magnavox Odyssey",
+    "option_d": "Atari 2600",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famoso brinquedo tridimensional de quebra-cabeça foi inventado pelo professor húngaro Ernő Rubik em 1974 e virou febre nos anos 1980?",
+    "option_a": "Cubo Mágico (Cubo de Rubik)",
+    "option_b": "Torre de Hanói",
+    "option_c": "Tangram",
+    "option_d": "Tamagotchi",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em qual país foi criado o clássico jogo de quebra-cabeça \"Tetris\", desenvolvido pelo engenheiro Alexey Pajitnov em 1984?",
+    "option_a": "Alemanha",
+    "option_b": "União Soviética (Rússia)",
+    "option_c": "Japão",
+    "option_d": "Estados Unidos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famoso festival de música realizado em agosto de 1969 em uma fazenda no estado de Nova York reuniu cerca de 400 mil pessoas e tornou-se símbolo da contracultura?",
+    "option_a": "Altamont",
+    "option_b": "Woodstock",
+    "option_c": "Coachella",
+    "option_d": "Monterey Pop",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em que cidade da Califórnia é realizado anualmente o tradicional Festival de Música e Artes de Coachella desde 1999?",
+    "option_a": "Palm Springs",
+    "option_b": "Indio",
+    "option_c": "San Diego",
+    "option_d": "Los Angeles",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famoso evento de moda anual exibido na TV entre 1995 e 2018 dava asas icônicas às modelos conhecidas como \"Angels\"?",
+    "option_a": "Milan Fashion Week",
+    "option_b": "Elite Model Look",
+    "option_c": "Met Gala",
+    "option_d": "Victoria's Secret Fashion Show",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual cantor britânico completou o status EGOT em janeiro de 2024 ao vencer o Emmy por seu especial de despedida no Dodger Stadium?",
+    "option_a": "Paul McCartney",
+    "option_b": "Elton John",
+    "option_c": "Ed Sheeran",
+    "option_d": "Sting",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual grupo feminino britânico estreou em 1996 com o single \"Wannabe\", difundindo globalmente o lema pop \"Girl Power\"?",
+    "option_a": "Destiny's Child",
+    "option_b": "TLC",
+    "option_c": "All Saints",
+    "option_d": "Spice Girls",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual canção natalina lançada por Mariah Carey em 1994 alcançou o 1º lugar da Billboard Hot 100 pela primeira vez apenas em 2019, 25 anos depois?",
+    "option_a": "All I Want for Christmas Is You",
+    "option_b": "Mistletoe",
+    "option_c": "Last Christmas",
+    "option_d": "Santa Tell Me",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual álbum de 2011 da cantora Adele manteve o topo da parada americana por mais semanas do que qualquer álbum feminino na era moderna?",
+    "option_a": "30",
+    "option_b": "21",
+    "option_c": "25",
+    "option_d": "19",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual atriz e cantora mexicana deu voz à música \"Libre Soy\" na versão latino-americana de \"Frozen\", antes de Tini Stoessel gravar a versão para os créditos?",
+    "option_a": "Danna Paola",
+    "option_b": "Thalía",
+    "option_c": "Carmen Sarahí",
+    "option_d": "Paulina Rubio",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famosa revista de cultura pop, música e política foi fundada em São Francisco em 1967 por Jann Wenner e Ralph J. Gleason?",
+    "option_a": "Rolling Stone",
+    "option_b": "Spin",
+    "option_c": "Billboard",
+    "option_d": "NME",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famosa lista anual publicada pela revista \"Time\" desde 1927 (originalmente \"Homem do Ano\") elege a figura de maior impacto cultural ou histórico do período?",
+    "option_a": "Top 100 Influenciadores",
+    "option_b": "Ícone Global",
+    "option_c": "Estrela do Século",
+    "option_d": "Pessoa do Ano (Person of the Year)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famosa revista de moda foi fundada em Nova York em 1892 como semanário social antes de se tornar referência mundial sob o comando de Anna Wintour?",
+    "option_a": "Vogue",
+    "option_b": "Elle",
+    "option_c": "Vanity Fair",
+    "option_d": "Harper's Bazaar",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual celebridade americana foi protagonista do reality show \"The Simple Life\" (2003) ao lado de Nicole Richie, ajudando a definir a estética Y2K?",
+    "option_a": "Pamela Anderson",
+    "option_b": "Lindsay Lohan",
+    "option_c": "Kim Kardashian",
+    "option_d": "Paris Hilton",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famosa tirinha de jornal criada por Bill Watterson entre 1985 e 1995 acompanha um garoto imaginativo de seis anos e seu tigre de pelúcia?",
+    "option_a": "Garfield",
+    "option_b": "Hagar, o Horrível",
+    "option_c": "Peanuts",
+    "option_d": "Calvin e Haroldo (Calvin and Hobbes)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual série britânica de livros ilustrados criada por Martin Handford em 1987 desafia o leitor a encontrar um personagem de camisa listrada vermelha e branca em meio a multidões?",
+    "option_a": "Astérix e Obélix",
+    "option_b": "O Pequeno Nicolau",
+    "option_c": "Onde Está Wally?",
+    "option_d": "As Aventuras de Tintim",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual artista plástico americano da Pop Art ficou mundialmente famoso nos anos 1960 pelas serigrafias coloridas de Marilyn Monroe e das latas de sopa Campbell's?",
+    "option_a": "Keith Haring",
+    "option_b": "Jean-Michel Basquiat",
+    "option_c": "Andy Warhol",
+    "option_d": "Roy Lichtenstein",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual artista co-criou o Homem-Aranha e o Doutor Estranho ao lado de Stan Lee na década de 1960?",
+    "option_a": "Don Heck",
+    "option_b": "Steve Ditko",
+    "option_c": "John Romita Sr.",
+    "option_d": "Jack Kirby",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual artista da Pop Art americana ficou conhecido por criar quadros inspirados diretamente em vinhetas de quadrinhos com balões de fala e retículas Ben-Day?",
+    "option_a": "Andy Warhol",
+    "option_b": "Robert Rauschenberg",
+    "option_c": "Jasper Johns",
+    "option_d": "Roy Lichtenstein",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em qual programa de variedades da TV americana estrearam, em 1987, os curtas animados originais da família \"Os Simpsons\"?",
+    "option_a": "Saturday Night Live",
+    "option_b": "Late Night with David Letterman",
+    "option_c": "The Tracey Ullman Show",
+    "option_d": "The Tonight Show",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual cartunista brasileiro criou o famoso rato cínico \"Níquel Náusea\" em 1985?",
+    "option_a": "Glauco",
+    "option_b": "Adão Iturrusgarai",
+    "option_c": "Fernando Gonsales",
+    "option_d": "Angeli",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual cartunista brasileira criou nos anos 1980 a famosa tira cômica \"Os Piratas do Tietê\"?",
+    "option_a": "Henfil",
+    "option_b": "Jaguar",
+    "option_c": "Laerte Coutinho",
+    "option_d": "Ziraldo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual era o pseudônimo masculino adotado por J.K. Rowling ao lançar em 2013 o romance policial \"O Chamado do Cuco\"?",
+    "option_a": "Robert Galbraith",
+    "option_b": "Thomas Cormoran",
+    "option_c": "Richard Bachman",
+    "option_d": "Johnathan Black",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Em que ano estreou nos cinemas o primeiro filme da franquia \"Harry Potter\", intitulado \"Harry Potter e a Pedra Filosofal\"?",
+    "option_a": "1999",
+    "option_b": "2002",
+    "option_c": "2001",
+    "option_d": "2000",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual livro da saga \"Jogos Vorazes\", de Suzanne Collins, foi adaptado em duas partes nos cinemas em 2014 e 2015?",
+    "option_a": "Em Chamas (Catching Fire)",
+    "option_b": "A Cantiga dos Pássaros e das Serpentes",
+    "option_c": "A Esperança (Mockingjay)",
+    "option_d": "Jogos Vorazes",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual saga literária distópica de Veronica Roth divide a sociedade de uma Chicago futurista em cinco facções, como Audácia e Erudição?",
+    "option_a": "Legend",
+    "option_b": "Feios",
+    "option_c": "Maze Runner",
+    "option_d": "Divergente",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual livro clássico de 1943 escrito por Antoine de Saint-Exupéry popularizou na cultura pop a frase \"Tu te tornas eternamente responsável por aquilo que cativas\"?",
+    "option_a": "O Alquimista",
+    "option_b": "O Pequeno Príncipe",
+    "option_c": "Alice no País das Maravilhas",
+    "option_d": "A História Sem Fim",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual cãozinho da raça beagle das tirinhas \"Peanuts\", criadas por Charles M. Schulz, costuma dormir sobre o telhado de sua casinha vermelha?",
+    "option_a": "Odie",
+    "option_b": "Bidu",
+    "option_c": "Pluto",
+    "option_d": "Snoopy",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual personagem dos quadrinhos da Turma da Mônica foi o primeiro criado por Mauricio de Sousa em 1959, antes mesmo da Mônica?",
+    "option_a": "Horácio",
+    "option_b": "Piteco",
+    "option_c": "Bidu (e Franjinha)",
+    "option_d": "Cebolinha",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famoso advogado de defesa dos videogames da Capcom usa terno azul e grita \"Objection!\" nos tribunais?",
+    "option_a": "Phoenix Wright",
+    "option_b": "Miles Edgeworth",
+    "option_c": "Professor Layton",
+    "option_d": "Apollo Justice",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual clássico jogo de tabuleiro brasileiro de estratégia militar foi lançado originalmente pela Grow em 1972?",
+    "option_a": "War",
+    "option_b": "Banco Imobiliário",
+    "option_c": "Detetive",
+    "option_d": "Perfil",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual série animada irreverente da MTV nos anos 1990 era protagonizada por dois adolescentes roqueiros que assistiam a videoclipes no sofá?",
+    "option_a": "Daria",
+    "option_b": "Ren & Stimpy",
+    "option_c": "Celebrity Deathmatch",
+    "option_d": "Beavis and Butt-Head",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual programa da MTV americana lançado em 2000 exibia celebridades fazendo um tour por suas mansões luxuosas e garagens?",
+    "option_a": "Jackass",
+    "option_b": "MTV Cribs",
+    "option_c": "The Hills",
+    "option_d": "Punk'd",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cultura POP",
+    "difficulty": 3,
+    "prompt": "Qual famoso prêmio anual de cultura pop e games entregue em dezembro desde 2014 é apresentado pelo jornalista canadense Geoff Keighley?",
+    "option_a": "The Game Awards",
+    "option_b": "Golden Joystick Awards",
+    "option_c": "BAFTA Games Awards",
+    "option_d": "D.I.C.E. Awards",
+    "correct_option": "A"
+  }
+]

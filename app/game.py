@@ -37,12 +37,22 @@ class Player:
     streak: int = 0
     used_fifty_fifty: bool = False
     last_category_id: int | None = None
+    is_local: bool = False
     connected: bool = True
     finished: bool = False
 
 
 class Room:
-    def __init__(self, code: str, host_user: dict[str, Any], target_score: int = 5, max_players: int = MAX_PLAYERS):
+    def __init__(
+        self,
+        code: str,
+        host_user: dict[str, Any],
+        target_score: int = 5,
+        max_players: int = MAX_PLAYERS,
+        category_ids: list[int] | None = None,
+        local_mode: bool = False,
+        local_player_names: list[str] | None = None,
+    ):
         if target_score < MIN_TARGET or target_score > MAX_TARGET:
             raise GameError(f"Pontuação-alvo deve estar entre {MIN_TARGET} e {MAX_TARGET}")
         if max_players < MIN_PLAYERS or max_players > MAX_PLAYERS:
@@ -51,14 +61,34 @@ class Room:
         self.target_score = target_score
         self.max_players = max_players
         self.host_id: int = host_user["id"]
+        self.category_ids: list[int] = [int(cid) for cid in (category_ids or [])]
+        self.local_mode: bool = bool(local_mode)
         self.state: str = "LOBBY"
         self.players: list[Player] = [
             Player(
                 id=host_user["id"],
                 username=host_user["username"],
                 avatar_config=host_user.get("avatar_config") or {},
+                is_local=False,
             )
         ]
+        if self.local_mode:
+            extras = [n.strip() for n in (local_player_names or []) if n and n.strip()]
+            if len(extras) < 1:
+                raise GameError("Adicione pelo menos mais 1 jogador para o modo 1 Celular")
+            if 1 + len(extras) > MAX_PLAYERS:
+                raise GameError(f"Máximo de {MAX_PLAYERS} jogadores por sala")
+            for idx, name in enumerate(extras, start=1):
+                self.players.append(
+                    Player(
+                        id=-idx,
+                        username=name[:24],
+                        avatar_config={},
+                        is_local=True,
+                        connected=True,
+                    )
+                )
+            self.max_players = len(self.players)
         self.placements: list[int] = []
         self.used_question_ids: set[int] = set()
         self.responder_id: int | None = None
@@ -124,6 +154,9 @@ class Room:
             return True
         return False
 
+    def _can_act_as(self, actor_id: int, expected_id: int | None) -> bool:
+        return actor_id == expected_id or (self.local_mode and actor_id == self.host_id)
+
     def join(self, user: dict[str, Any]) -> None:
         existing = self._get_player(user["id"])
         if existing:
@@ -131,6 +164,8 @@ class Room:
             existing.username = user["username"]
             existing.avatar_config = user.get("avatar_config") or {}
             return
+        if self.local_mode:
+            raise GameError("Esta sala está no modo 1 Celular")
         if self.state != "LOBBY":
             raise GameError("Partida já iniciada")
         if len(self.players) >= self.max_players:
@@ -147,13 +182,16 @@ class Room:
         player = self._get_player(user_id)
         if not player:
             return
+        if self.local_mode and user_id == self.host_id:
+            player.connected = False
+            return
         if self.state == "LOBBY":
             self.players = [p for p in self.players if p.id != user_id]
         else:
             player.connected = False
 
         if self.host_id == user_id and self.players:
-            next_host = next((p for p in self.players if p.connected), self.players[0])
+            next_host = next((p for p in self.players if p.connected and not p.is_local), self.players[0])
             self.host_id = next_host.id
 
     def start_match(self, actor_id: int, rng: random.Random | None = None) -> None:
@@ -192,9 +230,10 @@ class Room:
     ) -> dict[str, Any]:
         if self.state != "SPINNING_CATEGORY":
             raise GameError("Não é momento de girar a roleta")
-        if actor_id != self.spinner_id:
+        if not self._can_act_as(actor_id, self.spinner_id):
             raise GameError("Apenas o oponente da rodada pode girar a roleta")
-        if not categories:
+        pool = [c for c in categories if not self.category_ids or c["id"] in self.category_ids]
+        if not pool:
             raise GameError("Nenhuma categoria ativa cadastrada")
 
         responder = self._get_player(self.responder_id)
@@ -202,15 +241,15 @@ class Room:
             raise GameError("Jogador ativo não encontrado")
 
         r = rng or random
-        eligible_cats = [c for c in categories if c["id"] != responder.last_category_id]
-        cat = r.choice(eligible_cats or categories)
+        eligible_cats = [c for c in pool if c["id"] != responder.last_category_id]
+        cat = r.choice(eligible_cats or pool)
         difficulty = calc_difficulty(responder.score, self.target_score)
         question = pick_question_fn(cat["id"], difficulty, self.used_question_ids)
         if not question:
             raise GameError(f"Sem perguntas disponíveis na categoria {cat['name']}")
 
         responder.last_category_id = cat["id"]
-        self.categories = [{"id": c["id"], "name": c["name"]} for c in categories]
+        self.categories = [{"id": c["id"], "name": c["name"]} for c in pool]
         self.current_category = {"id": cat["id"], "name": cat["name"]}
         self.current_question = dict(question)
         self.used_question_ids.add(question["id"])
@@ -218,16 +257,17 @@ class Room:
         self.timed_out = False
         self.eliminated_options = []
         self.audience_bets = {}
-        self.question_deadline_ts = time.time() + SPIN_ANIMATION_SECONDS + QUESTION_TIME_SECONDS
+        spin_delay = 0.0 if len(pool) <= 1 else SPIN_ANIMATION_SECONDS
+        self.question_deadline_ts = time.time() + spin_delay + QUESTION_TIME_SECONDS
         self.state = "ANSWERING"
         return self.current_question
 
     def use_fifty_fifty(self, actor_id: int, rng: random.Random | None = None) -> list[str]:
         if self.state != "ANSWERING":
             raise GameError("O poder 50/50 só pode ser usado durante uma pergunta")
-        if actor_id != self.responder_id:
+        if not self._can_act_as(actor_id, self.responder_id):
             raise GameError("Apenas quem está respondendo pode usar o 50/50")
-        responder = self._get_player(actor_id)
+        responder = self._get_player(self.responder_id)
         if not responder or responder.used_fifty_fifty:
             raise GameError("Você já usou seu poder 50/50 nesta partida")
         if self.eliminated_options:
@@ -241,6 +281,8 @@ class Room:
         return list(self.eliminated_options)
 
     def place_bet(self, actor_id: int, choice: str) -> None:
+        if self.local_mode:
+            raise GameError("Apostas não disponíveis no modo 1 Celular")
         if self.state != "ANSWERING":
             raise GameError("Apostas só ficam abertas durante a pergunta")
         if actor_id == self.responder_id:
@@ -261,13 +303,17 @@ class Room:
         self.timed_out = True
         self.last_selected_option = None
         self.question_deadline_ts = None
-        self.state = "DARE_INPUT"
+        if self.local_mode:
+            self.current_dare = "Prenda falada na hora!"
+            self.state = "DARE_DISPLAY"
+        else:
+            self.state = "DARE_INPUT"
         return True
 
     def submit_answer(self, actor_id: int, option: str) -> dict[str, Any]:
         if self.state != "ANSWERING":
             raise GameError("Nenhuma pergunta ativa para responder")
-        if actor_id != self.responder_id:
+        if not self._can_act_as(actor_id, self.responder_id):
             raise GameError("Apenas o jogador da vez pode responder")
         opt = option.strip().upper()
         if opt not in ("A", "B", "C", "D"):
@@ -294,7 +340,11 @@ class Room:
             return {"correct": True, "correct_option": correct_opt, "finished_match": False}
 
         responder.streak = 0
-        self.state = "DARE_INPUT"
+        if self.local_mode:
+            self.current_dare = "Prenda falada na hora!"
+            self.state = "DARE_DISPLAY"
+        else:
+            self.state = "DARE_INPUT"
         return {"correct": False, "correct_option": correct_opt, "finished_match": False}
 
     def advance_after_correct(self, actor_id: int) -> None:
@@ -405,6 +455,8 @@ class Room:
             "host_id": self.host_id,
             "target_score": self.target_score,
             "max_players": self.max_players,
+            "local_mode": self.local_mode,
+            "challenge_mode": bool(self.category_ids),
             "round_number": self.round_number,
             "responder_id": self.responder_id,
             "spinner_id": self.spinner_id,
@@ -416,7 +468,7 @@ class Room:
             "audience_bets": {str(uid): ch for uid, ch in self.audience_bets.items()},
             "timed_out": self.timed_out,
             "question_duration": QUESTION_TIME_SECONDS,
-            "spin_duration": SPIN_ANIMATION_SECONDS,
+            "spin_duration": 0.0 if len(self.categories) <= 1 else SPIN_ANIMATION_SECONDS,
             "question_deadline_ts": self.question_deadline_ts,
             "server_now": time.time(),
             "current_dare": self.current_dare,
@@ -426,6 +478,7 @@ class Room:
                     "id": p.id,
                     "username": p.username,
                     "avatar_config": p.avatar_config,
+                    "is_local": p.is_local,
                     "score": p.score,
                     "streak": p.streak,
                     "used_fifty_fifty": p.used_fifty_fifty,
@@ -449,9 +502,25 @@ class RoomManager:
                 return code
         raise RuntimeError("Não foi possível gerar código de sala único")
 
-    def create_room(self, host_user: dict[str, Any], target_score: int = 5, max_players: int = MAX_PLAYERS) -> Room:
+    def create_room(
+        self,
+        host_user: dict[str, Any],
+        target_score: int = 5,
+        max_players: int = MAX_PLAYERS,
+        category_ids: list[int] | None = None,
+        local_mode: bool = False,
+        local_player_names: list[str] | None = None,
+    ) -> Room:
         code = self._new_code()
-        room = Room(code=code, host_user=host_user, target_score=target_score, max_players=max_players)
+        room = Room(
+            code=code,
+            host_user=host_user,
+            target_score=target_score,
+            max_players=max_players,
+            category_ids=category_ids,
+            local_mode=local_mode,
+            local_player_names=local_player_names,
+        )
         self._rooms[code] = room
         return room
 

@@ -317,3 +317,45 @@ def test_no_consecutive_category_repeat_for_same_player():
         room.submit_answer(rp, q["correct_option"])
         if room.state == "RESULT_CORRECT":
             room.advance_after_correct(actor_id=rp)
+
+
+def test_challenge_room_and_local_pass_and_play_mode():
+    mgr = RoomManager()
+    # Challenge room with single category (id=2) + local pass-and-play mode
+    room = mgr.create_room(
+        _user(1, "Diego"),
+        target_score=3,
+        category_ids=[2],
+        local_mode=True,
+        local_player_names=["Ana", "Lucas"],
+    )
+    assert room.local_mode is True
+    assert len(room.players) == 3
+    assert room.players[0].is_local is False
+    assert room.players[1].is_local is True and room.players[1].username == "Ana"
+
+    # External join blocked in local mode
+    with pytest.raises(GameError):
+        room.join(_user(99, "Intruso"))
+
+    rng = random.Random(10)
+    room.start_match(actor_id=1, rng=rng)
+    room.begin_turn()
+
+    # Host (id=1) can spin and answer on behalf of any local player
+    q = room.spin_category(1, CATEGORIES, _make_picker(QUESTIONS), rng=rng)
+    assert room.snapshot()["current_category"]["id"] == 2
+    assert room.snapshot()["challenge_mode"] is True
+
+    # Host can use 50/50 for active local player
+    elim = room.use_fifty_fifty(1, rng=rng)
+    assert len(elim) == 2
+
+    # Wrong answer in local mode skips DARE_INPUT and goes straight to DARE_DISPLAY (spoken dare)
+    wrong = next(opt for opt in ("A", "B", "C", "D") if opt != q["correct_option"] and opt not in elim)
+    room.submit_answer(1, wrong)
+    assert room.state == "DARE_DISPLAY"
+
+    # Confirming spoken dare advances to next turn
+    room.confirm_dare(1)
+    assert room.state == "SPINNING_CATEGORY"
