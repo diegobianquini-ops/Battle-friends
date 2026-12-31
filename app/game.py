@@ -34,6 +34,8 @@ class Player:
     username: str
     avatar_config: dict[str, Any] = field(default_factory=dict)
     score: int = 0
+    streak: int = 0
+    used_fifty_fifty: bool = False
     connected: bool = True
     finished: bool = False
 
@@ -68,6 +70,8 @@ class Room:
         self.round_number: int = 0
         self.question_deadline_ts: float | None = None
         self.timed_out: bool = False
+        self.eliminated_options: list[str] = []
+        self.audience_bets: dict[int, str] = {}
 
     def _get_player(self, user_id: int) -> Player | None:
         return next((p for p in self.players if p.id == user_id), None)
@@ -101,6 +105,8 @@ class Room:
         self.current_dare = None
         self.question_deadline_ts = None
         self.timed_out = False
+        self.eliminated_options = []
+        self.audience_bets = {}
         self.round_number += 1
         self.state = "SPINNING_CATEGORY"
 
@@ -164,6 +170,8 @@ class Room:
         self.round_number = 0
         for p in self.players:
             p.score = 0
+            p.streak = 0
+            p.used_fifty_fifty = False
             p.finished = False
         self.state = "ORDER_DRAW"
 
@@ -204,13 +212,48 @@ class Room:
         self.used_question_ids.add(question["id"])
         self.last_selected_option = None
         self.timed_out = False
+        self.eliminated_options = []
+        self.audience_bets = {}
         self.question_deadline_ts = time.time() + SPIN_ANIMATION_SECONDS + QUESTION_TIME_SECONDS
         self.state = "ANSWERING"
         return self.current_question
 
+    def use_fifty_fifty(self, actor_id: int, rng: random.Random | None = None) -> list[str]:
+        if self.state != "ANSWERING":
+            raise GameError("O poder 50/50 só pode ser usado durante uma pergunta")
+        if actor_id != self.responder_id:
+            raise GameError("Apenas quem está respondendo pode usar o 50/50")
+        responder = self._get_player(actor_id)
+        if not responder or responder.used_fifty_fifty:
+            raise GameError("Você já usou seu poder 50/50 nesta partida")
+        if self.eliminated_options:
+            raise GameError("O poder 50/50 já foi usado nesta rodada")
+
+        correct_opt = self.current_question["correct_option"].upper()
+        wrongs = [opt for opt in ("A", "B", "C", "D") if opt != correct_opt]
+        r = rng or random
+        self.eliminated_options = sorted(r.sample(wrongs, 2))
+        responder.used_fifty_fifty = True
+        return list(self.eliminated_options)
+
+    def place_bet(self, actor_id: int, choice: str) -> None:
+        if self.state != "ANSWERING":
+            raise GameError("Apostas só ficam abertas durante a pergunta")
+        if actor_id == self.responder_id:
+            raise GameError("Quem está respondendo não pode apostar na própria rodada")
+        if not self._get_player(actor_id):
+            raise GameError("Jogador não encontrado na sala")
+        c = choice.strip().lower()
+        if c not in ("hit", "miss"):
+            raise GameError("Aposta inválida")
+        self.audience_bets[actor_id] = c
+
     def timeout_question(self, round_number: int) -> bool:
         if self.state != "ANSWERING" or self.round_number != round_number:
             return False
+        responder = self._get_player(self.responder_id)
+        if responder:
+            responder.streak = 0
         self.timed_out = True
         self.last_selected_option = None
         self.question_deadline_ts = None
@@ -225,6 +268,8 @@ class Room:
         opt = option.strip().upper()
         if opt not in ("A", "B", "C", "D"):
             raise GameError("Alternativa inválida")
+        if opt in self.eliminated_options:
+            raise GameError("Alternativa eliminada pelo 50/50")
 
         responder = self._get_player(self.responder_id)
         correct_opt = self.current_question["correct_option"].upper()
@@ -235,6 +280,7 @@ class Room:
 
         if is_correct:
             responder.score += 1
+            responder.streak += 1
             if responder.score >= self.target_score:
                 responder.finished = True
                 self.placements.append(responder.id)
@@ -243,6 +289,7 @@ class Room:
             self.state = "RESULT_CORRECT"
             return {"correct": True, "correct_option": correct_opt, "finished_match": False}
 
+        responder.streak = 0
         self.state = "DARE_INPUT"
         return {"correct": False, "correct_option": correct_opt, "finished_match": False}
 
@@ -323,9 +370,13 @@ class Room:
         self.current_dare = None
         self.question_deadline_ts = None
         self.timed_out = False
+        self.eliminated_options = []
+        self.audience_bets = {}
         self.round_number = 0
         for p in self.players:
             p.score = 0
+            p.streak = 0
+            p.used_fifty_fifty = False
             p.finished = False
 
     def snapshot(self) -> dict[str, Any]:
@@ -356,6 +407,8 @@ class Room:
             "current_category": self.current_category,
             "current_question": q_view,
             "last_selected_option": self.last_selected_option,
+            "eliminated_options": list(self.eliminated_options),
+            "audience_bets": {str(uid): ch for uid, ch in self.audience_bets.items()},
             "timed_out": self.timed_out,
             "question_duration": QUESTION_TIME_SECONDS,
             "spin_duration": SPIN_ANIMATION_SECONDS,
@@ -369,6 +422,8 @@ class Room:
                     "username": p.username,
                     "avatar_config": p.avatar_config,
                     "score": p.score,
+                    "streak": p.streak,
+                    "used_fifty_fifty": p.used_fifty_fifty,
                     "connected": p.connected,
                     "finished": p.finished,
                 }

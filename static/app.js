@@ -15,9 +15,12 @@
     timerRaf: null,
     clockOffsetMs: 0,
     muted: false,
+    lastStateKey: "",
+    lastTickSec: -1,
+    lastReactAt: 0,
   };
 
-  // Lightweight Web Audio MIDI-like quiz background loop (zero external files)
+  // Lightweight Web Audio MIDI-like quiz background loop + game-show SFX (zero external files)
   const QuizMusic = (() => {
     let ctx = null;
     let intervalId = null;
@@ -33,32 +36,32 @@
       return ctx;
     }
 
-    function playNote(freq, dur = 0.22) {
+    function tone(freq, dur = 0.22, type = "triangle", vol = 0.045, delay = 0) {
       if (state.muted) return;
       const ac = ensureCtx();
       if (!ac || ac.state !== "running") return;
-      const now = ac.currentTime;
+      const t0 = ac.currentTime + delay;
       const osc = ac.createOscillator();
       const gain = ac.createGain();
-      osc.type = "triangle";
-      osc.frequency.setValueAtTime(freq, now);
-      gain.gain.setValueAtTime(0.0001, now);
-      gain.gain.exponentialRampToValueAtTime(0.045, now + 0.02);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, t0);
+      gain.gain.setValueAtTime(0.0001, t0);
+      gain.gain.exponentialRampToValueAtTime(vol, t0 + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
       osc.connect(gain).connect(ac.destination);
-      osc.start(now);
-      osc.stop(now + dur + 0.02);
+      osc.start(t0);
+      osc.stop(t0 + dur + 0.02);
     }
 
     function start() {
       if (intervalId || state.muted) return;
       ensureCtx();
       step = 0;
-      playNote(notes[0]);
+      tone(notes[0]);
       intervalId = setInterval(() => {
         if (state.muted) return;
         step = (step + 1) % notes.length;
-        playNote(notes[step]);
+        tone(notes[step]);
       }, 360);
     }
 
@@ -69,8 +72,69 @@
       }
     }
 
-    return { start, stop, unlock: ensureCtx };
+    function sfxCorrect() {
+      tone(523.25, 0.14, "triangle", 0.08, 0);
+      tone(659.25, 0.14, "triangle", 0.08, 0.11);
+      tone(783.99, 0.26, "triangle", 0.09, 0.22);
+    }
+
+    function sfxWrong() {
+      tone(220, 0.18, "sawtooth", 0.06, 0);
+      tone(165, 0.32, "sawtooth", 0.06, 0.16);
+    }
+
+    function sfxTick() {
+      tone(880, 0.06, "sine", 0.05, 0);
+    }
+
+    function sfxPop() {
+      tone(620, 0.07, "sine", 0.035, 0);
+    }
+
+    return { start, stop, unlock: ensureCtx, sfxCorrect, sfxWrong, sfxTick, sfxPop };
   })();
+
+  const REACTION_LABELS = {
+    clap: "Aplauso!",
+    laugh: "Hahaha!",
+    fire: "Em chamas!",
+    shock: "Eita!!",
+  };
+
+  function ensureLayer(cls) {
+    let el = document.querySelector("." + cls);
+    if (!el) {
+      el = document.createElement("div");
+      el.className = cls;
+      document.body.appendChild(el);
+    }
+    return el;
+  }
+
+  function spawnReaction(fromName, kind) {
+    const layer = ensureLayer("reaction-layer");
+    const pill = document.createElement("div");
+    pill.className = "reaction-float";
+    pill.style.left = `${12 + Math.random() * 62}%`;
+    pill.textContent = `${fromName}: ${REACTION_LABELS[kind] || kind}`;
+    layer.appendChild(pill);
+    QuizMusic.sfxPop();
+    setTimeout(() => pill.remove(), 2200);
+  }
+
+  function launchConfetti() {
+    const layer = ensureLayer("confetti-layer");
+    const colors = ["#38bdf8", "#f59e0b", "#22c55e", "#ef4444", "#a855f7", "#fde047"];
+    for (let i = 0; i < 36; i++) {
+      const p = document.createElement("div");
+      p.className = "confetti-piece";
+      p.style.left = `${Math.random() * 100}%`;
+      p.style.background = colors[i % colors.length];
+      p.style.animationDelay = `${(Math.random() * 0.45).toFixed(2)}s`;
+      layer.appendChild(p);
+      setTimeout(() => p.remove(), 3000);
+    }
+  }
 
   const $ = (id) => document.getElementById(id);
 
@@ -176,6 +240,8 @@
       const msg = JSON.parse(ev.data);
       if (msg.type === "error") {
         showToast(msg.message);
+      } else if (msg.type === "reaction") {
+        spawnReaction(msg.from || "Jogador", msg.kind);
       } else if (msg.type === "snapshot") {
         state.room = msg.room;
         if (msg.room.server_now) {
@@ -321,10 +387,15 @@
         secEl.textContent = `${sec}s`;
         fill.classList.toggle("warn", sec <= 12 && sec > 7);
         fill.classList.toggle("urgent", sec <= 7);
+        if (sec <= 5 && sec >= 1 && sec !== state.lastTickSec) {
+          state.lastTickSec = sec;
+          QuizMusic.sfxTick();
+        }
         if (remaining > 0 && state.room?.state === "ANSWERING") {
           state.timerRaf = requestAnimationFrame(tick);
         }
       };
+      state.lastTickSec = -1;
       if (state.timerRaf) cancelAnimationFrame(state.timerRaf);
       state.timerRaf = requestAnimationFrame(tick);
       QuizMusic.start();
@@ -335,7 +406,8 @@
     const banner = document.createElement("div");
     if (r.state === "RESULT_CORRECT") {
       banner.className = "banner success";
-      banner.textContent = `${responder?.username} ACERTOU! (+1 ponto)`;
+      const streakTxt = (responder?.streak || 0) >= 2 ? ` • Em chamas (${responder.streak}x)!` : "";
+      banner.textContent = `${responder?.username} ACERTOU! (+1 ponto)${streakTxt}`;
     } else if (meId === r.responder_id) {
       banner.className = "banner warn";
       banner.textContent = "SUA VEZ! Escolha a alternativa correta:";
@@ -345,10 +417,26 @@
     }
     stage.appendChild(banner);
 
+    const mePlayer = playerById(meId);
+    if (r.state === "ANSWERING" && meId === r.responder_id) {
+      const pBar = document.createElement("div");
+      pBar.className = "powerup-bar";
+      const btn50 = document.createElement("button");
+      btn50.type = "button";
+      btn50.className = "btn-5050";
+      const alreadyUsed = Boolean(mePlayer?.used_fifty_fifty) || (r.eliminated_options || []).length > 0;
+      btn50.disabled = alreadyUsed;
+      btn50.textContent = alreadyUsed ? "50/50 já usado" : "Poder 50/50 (1x na partida)";
+      btn50.onclick = () => sendWS({ action: "fifty_fifty" });
+      pBar.appendChild(btn50);
+      stage.appendChild(pBar);
+    }
+
     const promptEl = document.createElement("h2");
     promptEl.textContent = q.prompt;
     stage.appendChild(promptEl);
 
+    const eliminated = new Set(r.eliminated_options || []);
     const opts = [
       ["A", q.option_a],
       ["B", q.option_b],
@@ -360,13 +448,60 @@
       btn.type = "button";
       btn.className = "option-btn";
       btn.textContent = `${letter}) ${text}`;
-      btn.disabled = r.state !== "ANSWERING" || meId !== r.responder_id;
+      const isElim = eliminated.has(letter);
+      if (isElim) btn.classList.add("eliminated");
+      btn.disabled = r.state !== "ANSWERING" || meId !== r.responder_id || isElim;
       if (r.state === "RESULT_CORRECT" && q.correct_option === letter) {
         btn.classList.add("correct");
       }
       btn.onclick = () => sendWS({ action: "answer", option: letter });
       stage.appendChild(btn);
     });
+
+    // Audience Bet Box ("Acerta ou Paga Prenda?")
+    const bets = r.audience_bets || {};
+    const hitNames = [];
+    const missNames = [];
+    Object.entries(bets).forEach(([uid, ch]) => {
+      const p = playerById(Number(uid));
+      if (!p) return;
+      if (ch === "hit") hitNames.push(p.username);
+      else if (ch === "miss") missNames.push(p.username);
+    });
+
+    if (r.state === "ANSWERING" && meId !== r.responder_id) {
+      const myBet = bets[String(meId)];
+      const betBox = document.createElement("div");
+      betBox.className = "bet-box";
+      const t = document.createElement("div");
+      t.className = "bet-title";
+      t.textContent = `Aposta da plateia: ${responder?.username} acerta ou paga prenda?`;
+      const row = document.createElement("div");
+      row.className = "grid-2";
+
+      const hitBtn = document.createElement("button");
+      hitBtn.type = "button";
+      hitBtn.className = "success sm bet-btn" + (myBet === "hit" ? " selected" : "");
+      hitBtn.style.width = "100%";
+      hitBtn.textContent = `Vai acertar (${hitNames.length})`;
+      hitBtn.onclick = () => sendWS({ action: "bet", choice: "hit" });
+
+      const missBtn = document.createElement("button");
+      missBtn.type = "button";
+      missBtn.className = "danger sm bet-btn" + (myBet === "miss" ? " selected" : "");
+      missBtn.style.width = "100%";
+      missBtn.textContent = `Vai pagar prenda (${missNames.length})`;
+      missBtn.onclick = () => sendWS({ action: "bet", choice: "miss" });
+
+      row.append(hitBtn, missBtn);
+      betBox.append(t, row);
+      stage.appendChild(betBox);
+    } else if (r.state === "RESULT_CORRECT" && (hitNames.length || missNames.length)) {
+      const sum = document.createElement("p");
+      sum.className = "bet-summary";
+      sum.textContent = `Apostas — Confiaram: ${hitNames.join(", ") || "ninguém"} • Secaram: ${missNames.join(", ") || "ninguém"}`;
+      stage.appendChild(sum);
+    }
 
     if (r.state === "RESULT_CORRECT" && (meId === r.responder_id || isHost)) {
       const nextBtn = document.createElement("button");
@@ -396,6 +531,12 @@
       const info = document.createElement("div");
       const nameEl = document.createElement("div");
       nameEl.textContent = p.username + (p.id === r.host_id ? " (Host)" : "");
+      if ((p.streak || 0) >= 2 && !p.finished) {
+        const sb = document.createElement("span");
+        sb.className = "streak-badge";
+        sb.textContent = `Em chamas ${p.streak}x`;
+        nameEl.appendChild(sb);
+      }
       const meta = document.createElement("div");
       meta.className = "muted tabular";
       const placeIdx = r.placements.indexOf(p.id);
@@ -452,8 +593,26 @@
     const activeMatch = r.state !== "LOBBY";
     document.body.classList.toggle("mode-game", activeMatch);
     document.body.classList.toggle("mode-lobby", !activeMatch);
+    $("reaction-bar").classList.toggle("hidden", !activeMatch);
     stage.classList.toggle("stage-question", r.state === "ANSWERING" || r.state === "RESULT_CORRECT");
     stage.classList.toggle("stage-dare", r.state === "DARE_INPUT" || r.state === "DARE_DISPLAY");
+
+    // One-shot SFX & confetti on state transitions
+    const stateKey = `${r.round_number}:${r.state}:${(r.placements || []).length}`;
+    if (stateKey !== state.lastStateKey) {
+      state.lastStateKey = stateKey;
+      if (r.state === "RESULT_CORRECT") {
+        QuizMusic.sfxCorrect();
+        if ((r.placements || []).length === 1 && r.placements[0] === r.responder_id) {
+          launchConfetti();
+        }
+      } else if (r.state === "DARE_INPUT") {
+        QuizMusic.sfxWrong();
+      } else if (r.state === "FINISHED") {
+        QuizMusic.sfxCorrect();
+        launchConfetti();
+      }
+    }
 
     if (r.state !== "ANSWERING") {
       stopAnimations();
@@ -595,6 +754,22 @@
         : `${responder?.username} ERROU! Gabarito: ${q?.correct_option || "-"}`;
       stage.appendChild(b);
 
+      const bets = r.audience_bets || {};
+      const hitNames = [];
+      const missNames = [];
+      Object.entries(bets).forEach(([uid, ch]) => {
+        const p = playerById(Number(uid));
+        if (!p) return;
+        if (ch === "hit") hitNames.push(p.username);
+        else if (ch === "miss") missNames.push(p.username);
+      });
+      if (hitNames.length || missNames.length) {
+        const sum = document.createElement("p");
+        sum.className = "bet-summary";
+        sum.textContent = `Apostas — Acertaram a seca: ${missNames.join(", ") || "ninguém"} • Confiaram: ${hitNames.join(", ") || "ninguém"}`;
+        stage.appendChild(sum);
+      }
+
       if (meId === r.spinner_id) {
         const h = document.createElement("h3");
         h.className = "section-title";
@@ -699,6 +874,16 @@
       QuizMusic.start();
     }
   };
+
+  // Live reaction buttons (rate-limited to 1 every 700ms per phone)
+  document.querySelectorAll(".react-btn").forEach((btn) => {
+    btn.onclick = () => {
+      const now = Date.now();
+      if (now - state.lastReactAt < 700) return;
+      state.lastReactAt = now;
+      sendWS({ action: "react", kind: btn.dataset.react });
+    };
+  });
 
   // Auth screen switching (single Entrar button + link to register)
   $("show-register-btn").onclick = () => {

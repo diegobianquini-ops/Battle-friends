@@ -93,17 +93,20 @@ def _schedule_question_timeout(code: str, round_number: int) -> None:
     room_timers[code] = asyncio.create_task(_timer())
 
 
-async def _broadcast_snapshot(code: str) -> None:
-    room = rooms.get(code)
-    if not room:
-        return
-    payload = {"type": "snapshot", "room": room.snapshot()}
+async def _broadcast_event(code: str, payload: dict[str, Any]) -> None:
     conns = list(connections.get(code, {}).items())
     for uid, ws in conns:
         try:
             await ws.send_json(payload)
         except Exception:
             connections.get(code, {}).pop(uid, None)
+
+
+async def _broadcast_snapshot(code: str) -> None:
+    room = rooms.get(code)
+    if not room:
+        return
+    await _broadcast_event(code, {"type": "snapshot", "room": room.snapshot()})
 
 
 @app.websocket("/ws/rooms/{code}")
@@ -152,6 +155,17 @@ async def room_ws(websocket: WebSocket, code: str) -> None:
                     _cancel_room_timer(norm_code)
                     room.submit_answer(user["id"], str(msg.get("option", "")))
                     await _broadcast_snapshot(norm_code)
+                elif action == "fifty_fifty":
+                    room.use_fifty_fifty(user["id"])
+                    await _broadcast_snapshot(norm_code)
+                elif action == "bet":
+                    room.place_bet(user["id"], str(msg.get("choice", "")))
+                    await _broadcast_snapshot(norm_code)
+                elif action == "react":
+                    kind = str(msg.get("kind", "")).strip().lower()
+                    if kind not in ("clap", "laugh", "fire", "shock"):
+                        raise GameError("Reação inválida")
+                    await _broadcast_event(norm_code, {"type": "reaction", "from": user["username"], "kind": kind})
                 elif action == "next":
                     room.advance_after_correct(user["id"])
                     await _broadcast_snapshot(norm_code)

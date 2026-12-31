@@ -252,3 +252,43 @@ def test_custom_max_players_and_question_timeout():
     assert room.timeout_question(room.round_number) is True
     assert room.state == "DARE_INPUT"
     assert room.snapshot()["timed_out"] is True
+
+
+def test_fifty_fifty_audience_bets_and_streaks():
+    mgr = RoomManager()
+    room = mgr.create_room(_user(1, "A"), target_score=4, max_players=4)
+    room.join(_user(2, "B"))
+    room.join(_user(3, "C"))
+    rng = random.Random(7)
+    room.start_match(actor_id=1, rng=rng)
+    room.begin_turn()
+
+    snap = room.snapshot()
+    rp = snap["responder_id"]
+    sp = snap["spinner_id"]
+    third = next(p["id"] for p in snap["players"] if p["id"] not in (rp, sp))
+
+    q = room.spin_category(sp, CATEGORIES, _make_picker(QUESTIONS), rng=rng)
+    # Audience can bet, responder cannot
+    with pytest.raises(GameError):
+        room.place_bet(rp, "hit")
+    room.place_bet(sp, "miss")
+    room.place_bet(third, "hit")
+    assert room.snapshot()["audience_bets"] == {str(sp): "miss", str(third): "hit"}
+
+    # 50/50 eliminates 2 wrong options, once per match
+    with pytest.raises(GameError):
+        room.use_fifty_fifty(sp, rng=rng)
+    elim = room.use_fifty_fifty(rp, rng=rng)
+    assert len(elim) == 2
+    assert q["correct_option"] not in elim
+    with pytest.raises(GameError):
+        room.submit_answer(rp, elim[0])
+    with pytest.raises(GameError):
+        room.use_fifty_fifty(rp, rng=rng)
+
+    # Correct answer increments streak
+    room.submit_answer(rp, q["correct_option"])
+    rp_state = next(p for p in room.snapshot()["players"] if p["id"] == rp)
+    assert rp_state["streak"] == 1
+    assert rp_state["used_fifty_fifty"] is True
