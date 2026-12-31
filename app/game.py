@@ -2,6 +2,7 @@ from dataclasses import dataclass, field
 import random
 import secrets
 import string
+import time
 from typing import Any, Callable
 
 
@@ -14,6 +15,8 @@ MIN_PLAYERS = 2
 MIN_TARGET = 2
 MAX_TARGET = 20
 MAX_DARE_LEN = 280
+QUESTION_TIME_SECONDS = 25
+SPIN_ANIMATION_SECONDS = 2.8
 
 
 def calc_difficulty(score: int, target_score: int) -> int:
@@ -36,11 +39,14 @@ class Player:
 
 
 class Room:
-    def __init__(self, code: str, host_user: dict[str, Any], target_score: int = 5):
+    def __init__(self, code: str, host_user: dict[str, Any], target_score: int = 5, max_players: int = MAX_PLAYERS):
         if target_score < MIN_TARGET or target_score > MAX_TARGET:
             raise GameError(f"Pontuação-alvo deve estar entre {MIN_TARGET} e {MAX_TARGET}")
+        if max_players < MIN_PLAYERS or max_players > MAX_PLAYERS:
+            raise GameError(f"Quantidade de jogadores deve estar entre {MIN_PLAYERS} e {MAX_PLAYERS}")
         self.code = code
         self.target_score = target_score
+        self.max_players = max_players
         self.host_id: int = host_user["id"]
         self.state: str = "LOBBY"
         self.players: list[Player] = [
@@ -54,11 +60,14 @@ class Room:
         self.used_question_ids: set[int] = set()
         self.responder_id: int | None = None
         self.spinner_id: int | None = None
+        self.categories: list[dict[str, Any]] = []
         self.current_category: dict[str, Any] | None = None
         self.current_question: dict[str, Any] | None = None
         self.last_selected_option: str | None = None
         self.current_dare: str | None = None
         self.round_number: int = 0
+        self.question_deadline_ts: float | None = None
+        self.timed_out: bool = False
 
     def _get_player(self, user_id: int) -> Player | None:
         return next((p for p in self.players if p.id == user_id), None)
@@ -90,6 +99,8 @@ class Room:
         self.current_question = None
         self.last_selected_option = None
         self.current_dare = None
+        self.question_deadline_ts = None
+        self.timed_out = False
         self.round_number += 1
         self.state = "SPINNING_CATEGORY"
 
@@ -115,8 +126,8 @@ class Room:
             return
         if self.state != "LOBBY":
             raise GameError("Partida já iniciada")
-        if len(self.players) >= MAX_PLAYERS:
-            raise GameError(f"Sala lotada (máximo {MAX_PLAYERS} jogadores)")
+        if len(self.players) >= self.max_players:
+            raise GameError(f"Sala lotada (máximo {self.max_players} jogadores)")
         self.players.append(
             Player(
                 id=user["id"],
@@ -187,12 +198,24 @@ class Room:
         if not question:
             raise GameError(f"Sem perguntas disponíveis na categoria {cat['name']}")
 
+        self.categories = [{"id": c["id"], "name": c["name"]} for c in categories]
         self.current_category = {"id": cat["id"], "name": cat["name"]}
         self.current_question = dict(question)
         self.used_question_ids.add(question["id"])
         self.last_selected_option = None
+        self.timed_out = False
+        self.question_deadline_ts = time.time() + SPIN_ANIMATION_SECONDS + QUESTION_TIME_SECONDS
         self.state = "ANSWERING"
         return self.current_question
+
+    def timeout_question(self, round_number: int) -> bool:
+        if self.state != "ANSWERING" or self.round_number != round_number:
+            return False
+        self.timed_out = True
+        self.last_selected_option = None
+        self.question_deadline_ts = None
+        self.state = "DARE_INPUT"
+        return True
 
     def submit_answer(self, actor_id: int, option: str) -> dict[str, Any]:
         if self.state != "ANSWERING":
@@ -206,6 +229,8 @@ class Room:
         responder = self._get_player(self.responder_id)
         correct_opt = self.current_question["correct_option"].upper()
         self.last_selected_option = opt
+        self.question_deadline_ts = None
+        self.timed_out = False
         is_correct = opt == correct_opt
 
         if is_correct:
@@ -296,6 +321,8 @@ class Room:
         self.current_question = None
         self.last_selected_option = None
         self.current_dare = None
+        self.question_deadline_ts = None
+        self.timed_out = False
         self.round_number = 0
         for p in self.players:
             p.score = 0
@@ -321,12 +348,19 @@ class Room:
             "state": self.state,
             "host_id": self.host_id,
             "target_score": self.target_score,
+            "max_players": self.max_players,
             "round_number": self.round_number,
             "responder_id": self.responder_id,
             "spinner_id": self.spinner_id,
+            "categories": self.categories,
             "current_category": self.current_category,
             "current_question": q_view,
             "last_selected_option": self.last_selected_option,
+            "timed_out": self.timed_out,
+            "question_duration": QUESTION_TIME_SECONDS,
+            "spin_duration": SPIN_ANIMATION_SECONDS,
+            "question_deadline_ts": self.question_deadline_ts,
+            "server_now": time.time(),
             "current_dare": self.current_dare,
             "placements": list(self.placements),
             "players": [
@@ -355,9 +389,9 @@ class RoomManager:
                 return code
         raise RuntimeError("Não foi possível gerar código de sala único")
 
-    def create_room(self, host_user: dict[str, Any], target_score: int = 5) -> Room:
+    def create_room(self, host_user: dict[str, Any], target_score: int = 5, max_players: int = MAX_PLAYERS) -> Room:
         code = self._new_code()
-        room = Room(code=code, host_user=host_user, target_score=target_score)
+        room = Room(code=code, host_user=host_user, target_score=target_score, max_players=max_players)
         self._rooms[code] = room
         return room
 

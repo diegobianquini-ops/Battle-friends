@@ -1,4 +1,6 @@
 (() => {
+  const WHEEL_COLORS = ["#0284c7", "#7c3aed", "#db2777", "#d97706", "#059669", "#dc2626", "#4f46e5", "#0d9488"];
+
   const state = {
     user: null,
     ws: null,
@@ -6,7 +8,69 @@
     room: null,
     reconnectTimer: null,
     manualLeave: false,
+    // Wheel spin & timer animation state
+    animatedRound: 0,
+    spinInProgress: false,
+    spinTimer: null,
+    timerRaf: null,
+    clockOffsetMs: 0,
+    muted: false,
   };
+
+  // Lightweight Web Audio MIDI-like quiz background loop (zero external files)
+  const QuizMusic = (() => {
+    let ctx = null;
+    let intervalId = null;
+    let step = 0;
+    const notes = [261.63, 329.63, 392.0, 523.25, 392.0, 329.63, 293.66, 349.23, 440.0, 523.25, 440.0, 349.23];
+
+    function ensureCtx() {
+      if (!ctx && (window.AudioContext || window.webkitAudioContext)) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        ctx = new AC();
+      }
+      if (ctx && ctx.state === "suspended") ctx.resume().catch(() => {});
+      return ctx;
+    }
+
+    function playNote(freq, dur = 0.22) {
+      if (state.muted) return;
+      const ac = ensureCtx();
+      if (!ac || ac.state !== "running") return;
+      const now = ac.currentTime;
+      const osc = ac.createOscillator();
+      const gain = ac.createGain();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(0.045, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      osc.connect(gain).connect(ac.destination);
+      osc.start(now);
+      osc.stop(now + dur + 0.02);
+    }
+
+    function start() {
+      if (intervalId || state.muted) return;
+      ensureCtx();
+      step = 0;
+      playNote(notes[0]);
+      intervalId = setInterval(() => {
+        if (state.muted) return;
+        step = (step + 1) % notes.length;
+        playNote(notes[step]);
+      }, 360);
+    }
+
+    function stop() {
+      if (intervalId) {
+        clearInterval(intervalId);
+        intervalId = null;
+      }
+    }
+
+    return { start, stop, unlock: ensureCtx };
+  })();
 
   const $ = (id) => document.getElementById(id);
 
@@ -69,7 +133,18 @@
     $("admin-link").classList.toggle("hidden", !state.user.is_admin);
   }
 
+  function stopAnimations() {
+    clearTimeout(state.spinTimer);
+    state.spinInProgress = false;
+    if (state.timerRaf) {
+      cancelAnimationFrame(state.timerRaf);
+      state.timerRaf = null;
+    }
+    QuizMusic.stop();
+  }
+
   function sendWS(payload) {
+    QuizMusic.unlock();
     if (state.ws && state.ws.readyState === WebSocket.OPEN) {
       state.ws.send(JSON.stringify(payload));
     } else {
@@ -96,6 +171,9 @@
         showToast(msg.message);
       } else if (msg.type === "snapshot") {
         state.room = msg.room;
+        if (msg.room.server_now) {
+          state.clockOffsetMs = msg.room.server_now * 1000 - Date.now();
+        }
         const url = new URL(location.href);
         url.searchParams.set("room", state.roomCode);
         history.replaceState(null, "", url);
@@ -115,9 +193,191 @@
     return (state.room?.players || []).find((p) => p.id === id);
   }
 
+  function buildWheelSVG(categories) {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "-110 -110 220 220");
+    svg.setAttribute("class", "wheel-svg");
+
+    const cats = categories.length ? categories : [{ id: 0, name: "Categorias" }];
+    const n = cats.length;
+    const step = (2 * Math.PI) / n;
+
+    cats.forEach((cat, i) => {
+      const start = i * step - Math.PI / 2;
+      const end = start + step;
+      const x1 = 100 * Math.cos(start);
+      const y1 = 100 * Math.sin(start);
+      const x2 = 100 * Math.cos(end);
+      const y2 = 100 * Math.sin(end);
+      const largeArc = step > Math.PI ? 1 : 0;
+
+      const path = document.createElementNS(ns, "path");
+      path.setAttribute("d", `M 0 0 L ${x1.toFixed(2)} ${y1.toFixed(2)} A 100 100 0 ${largeArc} 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z`);
+      path.setAttribute("fill", WHEEL_COLORS[i % WHEEL_COLORS.length]);
+      path.setAttribute("stroke", "#0c1222");
+      path.setAttribute("stroke-width", "2");
+      svg.appendChild(path);
+
+      const midDeg = ((start + end) / 2) * (180 / Math.PI);
+      const text = document.createElementNS(ns, "text");
+      text.setAttribute("x", "62");
+      text.setAttribute("y", "4");
+      text.setAttribute("fill", "#ffffff");
+      text.setAttribute("font-size", n > 8 ? "8.5" : "10");
+      text.setAttribute("font-weight", "700");
+      text.setAttribute("text-anchor", "middle");
+      text.setAttribute("transform", `rotate(${midDeg.toFixed(1)})`);
+      const label = cat.name.length > 13 ? cat.name.slice(0, 12) + "…" : cat.name;
+      text.textContent = label;
+      svg.appendChild(text);
+    });
+
+    const hub = document.createElementNS(ns, "circle");
+    hub.setAttribute("cx", "0");
+    hub.setAttribute("cy", "0");
+    hub.setAttribute("r", "16");
+    hub.setAttribute("fill", "#0c1222");
+    hub.setAttribute("stroke", "#f8fafc");
+    hub.setAttribute("stroke-width", "3");
+    svg.appendChild(hub);
+
+    return svg;
+  }
+
+  function makeWheelStage(categories) {
+    const wrap = document.createElement("div");
+    wrap.className = "wheel-stage";
+
+    const container = document.createElement("div");
+    container.className = "wheel-container";
+
+    const pointer = document.createElement("div");
+    pointer.className = "wheel-pointer";
+    pointer.innerHTML = `<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><polygon points="14,26 2,4 26,4" fill="#f8fafc" stroke="#0c1222" stroke-width="2"/></svg>`;
+
+    const svg = buildWheelSVG(categories);
+    container.append(pointer, svg);
+
+    const resLabel = document.createElement("div");
+    resLabel.className = "wheel-result";
+    wrap.append(container, resLabel);
+    return { wrap, svg, resLabel };
+  }
+
+  function renderQuestionView(stage, r) {
+    const meId = state.user.id;
+    const isHost = meId === r.host_id;
+    const responder = playerById(r.responder_id);
+    const q = r.current_question;
+
+    const meta = document.createElement("div");
+    meta.className = "row";
+    meta.style.marginBottom = "12px";
+    meta.style.justifyContent = "space-between";
+    const catBadge = document.createElement("span");
+    catBadge.className = "badge";
+    catBadge.textContent = r.current_category?.name || "Categoria";
+    const lvlBadge = document.createElement("span");
+    lvlBadge.className = `badge level-${q.difficulty}`;
+    lvlBadge.textContent = `Nível ${q.difficulty}`;
+    meta.append(catBadge, lvlBadge);
+    stage.appendChild(meta);
+
+    if (r.state === "ANSWERING") {
+      const timerWrap = document.createElement("div");
+      timerWrap.className = "timer-wrap";
+      timerWrap.innerHTML = `
+        <div class="timer-header">
+          <span class="timer-label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="13" r="8"></circle>
+              <path d="M12 9v4l2 2"></path>
+              <path d="M9 2h6"></path>
+            </svg>
+            Tempo restante
+          </span>
+          <span id="timer-seconds" class="timer-seconds">25s</span>
+        </div>
+        <div class="timer-track"><div id="timer-fill" class="timer-fill"></div></div>
+      `;
+      stage.appendChild(timerWrap);
+
+      const durationMs = (r.question_duration || 25) * 1000;
+      const deadlineMs = (r.question_deadline_ts || (Date.now() / 1000 + 25)) * 1000;
+
+      const tick = () => {
+        const nowServer = Date.now() + state.clockOffsetMs;
+        const remaining = Math.max(0, Math.min(durationMs, deadlineMs - nowServer));
+        const pct = remaining / durationMs;
+        const sec = Math.ceil(remaining / 1000);
+        const fill = $("timer-fill");
+        const secEl = $("timer-seconds");
+        if (!fill || !secEl) return;
+        fill.style.transform = `scaleX(${pct.toFixed(4)})`;
+        secEl.textContent = `${sec}s`;
+        fill.classList.toggle("warn", sec <= 12 && sec > 7);
+        fill.classList.toggle("urgent", sec <= 7);
+        if (remaining > 0 && state.room?.state === "ANSWERING") {
+          state.timerRaf = requestAnimationFrame(tick);
+        }
+      };
+      if (state.timerRaf) cancelAnimationFrame(state.timerRaf);
+      state.timerRaf = requestAnimationFrame(tick);
+      QuizMusic.start();
+    } else {
+      QuizMusic.stop();
+    }
+
+    const banner = document.createElement("div");
+    if (r.state === "RESULT_CORRECT") {
+      banner.className = "banner success";
+      banner.textContent = `${responder?.username} ACERTOU! (+1 ponto)`;
+    } else if (meId === r.responder_id) {
+      banner.className = "banner warn";
+      banner.textContent = "SUA VEZ! Escolha a alternativa correta:";
+    } else {
+      banner.className = "banner info";
+      banner.textContent = `${responder?.username} está respondendo...`;
+    }
+    stage.appendChild(banner);
+
+    const promptEl = document.createElement("h2");
+    promptEl.textContent = q.prompt;
+    stage.appendChild(promptEl);
+
+    const opts = [
+      ["A", q.option_a],
+      ["B", q.option_b],
+      ["C", q.option_c],
+      ["D", q.option_d],
+    ];
+    opts.forEach(([letter, text]) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "option-btn";
+      btn.textContent = `${letter}) ${text}`;
+      btn.disabled = r.state !== "ANSWERING" || meId !== r.responder_id;
+      if (r.state === "RESULT_CORRECT" && q.correct_option === letter) {
+        btn.classList.add("correct");
+      }
+      btn.onclick = () => sendWS({ action: "answer", option: letter });
+      stage.appendChild(btn);
+    });
+
+    if (r.state === "RESULT_CORRECT" && (meId === r.responder_id || isHost)) {
+      const nextBtn = document.createElement("button");
+      nextBtn.className = "success";
+      nextBtn.textContent = "Próxima Rodada";
+      nextBtn.onclick = () => sendWS({ action: "next" });
+      stage.appendChild(nextBtn);
+    }
+  }
+
   function renderPlayers() {
     const r = state.room;
     $("player-count").textContent = String(r.players.length);
+    $("player-limit").textContent = String(r.max_players || 12);
     const list = $("players-list");
     list.innerHTML = "";
     const isHost = state.user.id === r.host_id;
@@ -134,7 +394,7 @@
       const nameEl = document.createElement("div");
       nameEl.textContent = p.username + (p.id === r.host_id ? " (Host)" : "");
       const meta = document.createElement("div");
-      meta.className = "muted";
+      meta.className = "muted tabular";
       const placeIdx = r.placements.indexOf(p.id);
       if (placeIdx >= 0) {
         meta.textContent = `${placeIdx + 1}º lugar • ${p.score}/${r.target_score} pts`;
@@ -177,21 +437,27 @@
     const r = state.room;
     $("room-code-display").textContent = r.code;
     $("room-target").textContent = String(r.target_score);
+    $("room-max-players").textContent = String(r.max_players || 12);
     renderPlayers();
 
     const stage = $("stage-card");
-    stage.innerHTML = "";
     const meId = state.user.id;
     const isHost = meId === r.host_id;
     const responder = playerById(r.responder_id);
     const spinner = playerById(r.spinner_id);
 
+    if (r.state !== "ANSWERING") {
+      stopAnimations();
+    }
+
     if (r.state === "LOBBY") {
+      state.animatedRound = 0;
+      stage.innerHTML = "";
       const h = document.createElement("h2");
       h.textContent = "Aguardando jogadores...";
       const p = document.createElement("p");
       p.className = "muted";
-      p.textContent = "Compartilhe o código ou link da sala. Mínimo 2 jogadores para iniciar.";
+      p.textContent = `Compartilhe o código ou link da sala. Mínimo 2 e máximo ${r.max_players || 12} jogadores.`;
       stage.append(h, p);
       if (isHost) {
         const btn = document.createElement("button");
@@ -209,6 +475,7 @@
     }
 
     if (r.state === "ORDER_DRAW") {
+      stage.innerHTML = "";
       const b = document.createElement("div");
       b.className = "banner info";
       b.textContent = "Sorteando ordem dos jogadores...";
@@ -217,19 +484,23 @@
     }
 
     if (r.state === "SPINNING_CATEGORY") {
+      stage.innerHTML = "";
       const title = document.createElement("h2");
       title.textContent = `Rodada ${r.round_number}`;
       const info = document.createElement("p");
-      info.innerHTML = "";
-      info.textContent = `Quem responde: ${responder?.username || "-"} • Quem gira a roleta: ${spinner?.username || "-"}`;
+      info.className = "muted";
+      info.textContent = `Responde: ${responder?.username || "-"} • Gira a roleta: ${spinner?.username || "-"}`;
       stage.append(title, info);
+
+      const { wrap } = makeWheelStage(r.categories || []);
+      stage.appendChild(wrap);
 
       if (meId === r.spinner_id) {
         const b = document.createElement("div");
         b.className = "banner warn";
-        b.textContent = "SUA VEZ DE GIRAR A ROLETA DE CATEGORIAS!";
+        b.textContent = "SUA VEZ DE GIRAR A ROLETA!";
         const btn = document.createElement("button");
-        btn.textContent = "Girar Roleta";
+        btn.textContent = "Girar Roleta de Categorias";
         btn.onclick = () => sendWS({ action: "spin" });
         stage.append(b, btn);
       } else {
@@ -241,71 +512,72 @@
       return;
     }
 
-    if (r.state === "ANSWERING" || r.state === "RESULT_CORRECT") {
-      const q = r.current_question;
-      const meta = document.createElement("div");
-      meta.className = "row";
-      meta.style.marginBottom = "10px";
-      const catBadge = document.createElement("span");
-      catBadge.className = "badge";
-      catBadge.textContent = r.current_category?.name || "Categoria";
-      const lvlBadge = document.createElement("span");
-      lvlBadge.className = `badge level-${q.difficulty}`;
-      lvlBadge.textContent = `Nível ${q.difficulty}`;
-      meta.append(catBadge, lvlBadge);
-      stage.appendChild(meta);
+    if (r.state === "ANSWERING") {
+      const nowServer = Date.now() + state.clockOffsetMs;
+      const remainingTotalSec = ((r.question_deadline_ts || 0) * 1000 - nowServer) / 1000;
+      const shouldSpin =
+        state.animatedRound !== r.round_number &&
+        (r.categories || []).length > 0 &&
+        remainingTotalSec > (r.question_duration || 25) - 0.5;
 
-      const banner = document.createElement("div");
-      if (r.state === "RESULT_CORRECT") {
-        banner.className = "banner success";
-        banner.textContent = `${responder?.username} ACERTOU! (+1 ponto)`;
-      } else if (meId === r.responder_id) {
-        banner.className = "banner warn";
-        banner.textContent = "SUA VEZ! Escolha a alternativa correta:";
-      } else {
-        banner.className = "banner info";
-        banner.textContent = `${responder?.username} está respondendo...`;
+      if (shouldSpin) {
+        state.animatedRound = r.round_number;
+        state.spinInProgress = true;
+        stage.innerHTML = "";
+
+        const h = document.createElement("h2");
+        h.textContent = `Rodada ${r.round_number} — Girando roleta...`;
+        stage.appendChild(h);
+
+        const cats = r.categories || [];
+        const { wrap, svg, resLabel } = makeWheelStage(cats);
+        stage.appendChild(wrap);
+
+        const idx = Math.max(0, cats.findIndex((c) => c.id === r.current_category?.id));
+        const sliceDeg = 360 / cats.length;
+        const targetDeg = 360 * 5 + (360 - (idx * sliceDeg + sliceDeg / 2));
+        const spinMs = Math.round(((r.spin_duration || 2.8) - 0.4) * 1000);
+
+        requestAnimationFrame(() => {
+          svg.style.transition = `transform ${spinMs}ms cubic-bezier(0.12, 0.88, 0.22, 1)`;
+          svg.style.transform = `rotate(${targetDeg.toFixed(1)}deg)`;
+        });
+
+        clearTimeout(state.spinTimer);
+        state.spinTimer = setTimeout(() => {
+          resLabel.textContent = `Categoria sorteada: ${r.current_category?.name || ""}!`;
+          state.spinTimer = setTimeout(() => {
+            state.spinInProgress = false;
+            if (state.room?.state === "ANSWERING" && state.room.round_number === r.round_number) {
+              stage.innerHTML = "";
+              renderQuestionView(stage, state.room);
+            }
+          }, 450);
+        }, spinMs);
+        return;
       }
-      stage.appendChild(banner);
 
-      const promptEl = document.createElement("h2");
-      promptEl.textContent = q.prompt;
-      stage.appendChild(promptEl);
+      if (state.spinInProgress) return;
+      state.animatedRound = r.round_number;
+      stage.innerHTML = "";
+      renderQuestionView(stage, r);
+      return;
+    }
 
-      const opts = [
-        ["A", q.option_a],
-        ["B", q.option_b],
-        ["C", q.option_c],
-        ["D", q.option_d],
-      ];
-      opts.forEach(([letter, text]) => {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "option-btn";
-        btn.textContent = `${letter}) ${text}`;
-        btn.disabled = r.state !== "ANSWERING" || meId !== r.responder_id;
-        if (r.state === "RESULT_CORRECT" && q.correct_option === letter) {
-          btn.classList.add("correct");
-        }
-        btn.onclick = () => sendWS({ action: "answer", option: letter });
-        stage.appendChild(btn);
-      });
-
-      if (r.state === "RESULT_CORRECT" && (meId === r.responder_id || isHost)) {
-        const nextBtn = document.createElement("button");
-        nextBtn.className = "success";
-        nextBtn.textContent = "Próxima Rodada";
-        nextBtn.onclick = () => sendWS({ action: "next" });
-        stage.appendChild(nextBtn);
-      }
+    if (r.state === "RESULT_CORRECT") {
+      stage.innerHTML = "";
+      renderQuestionView(stage, r);
       return;
     }
 
     if (r.state === "DARE_INPUT") {
+      stage.innerHTML = "";
       const q = r.current_question;
       const b = document.createElement("div");
       b.className = "banner danger";
-      b.textContent = `${responder?.username} ERROU! Gabarito: ${q?.correct_option || "-"}`;
+      b.textContent = r.timed_out
+        ? `TEMPO ESGOTADO! ${responder?.username} não respondeu a tempo. Gabarito: ${q?.correct_option || "-"}`
+        : `${responder?.username} ERROU! Gabarito: ${q?.correct_option || "-"}`;
       stage.appendChild(b);
 
       if (meId === r.spinner_id) {
@@ -328,6 +600,7 @@
     }
 
     if (r.state === "DARE_DISPLAY") {
+      stage.innerHTML = "";
       const h = document.createElement("h2");
       h.textContent = `PRENDA PARA ${responder?.username?.toUpperCase() || ""}`;
       const sub = document.createElement("p");
@@ -354,6 +627,7 @@
     }
 
     if (r.state === "FINISHED") {
+      stage.innerHTML = "";
       const h = document.createElement("h2");
       h.textContent = "Ranking Final";
       stage.appendChild(h);
@@ -365,7 +639,7 @@
         const left = document.createElement("strong");
         left.textContent = `${idx + 1}º lugar — ${p?.username || "?"}`;
         const right = document.createElement("span");
-        right.className = "muted";
+        right.className = "muted tabular";
         right.textContent = `${p?.score ?? 0} pts`;
         row.append(left, right);
         stage.appendChild(row);
@@ -381,18 +655,26 @@
     }
   }
 
-  // Auth tab toggles
-  $("tab-login").onclick = () => {
-    $("login-form").classList.remove("hidden");
-    $("register-form").classList.add("hidden");
-    $("tab-login").classList.remove("secondary");
-    $("tab-register").classList.add("secondary");
+  // Sound toggle
+  $("mute-btn").onclick = () => {
+    state.muted = !state.muted;
+    $("icon-sound-on").classList.toggle("hidden", state.muted);
+    $("icon-sound-off").classList.toggle("hidden", !state.muted);
+    if (state.muted) {
+      QuizMusic.stop();
+    } else if (state.room?.state === "ANSWERING" && !state.spinInProgress) {
+      QuizMusic.start();
+    }
   };
-  $("tab-register").onclick = () => {
-    $("register-form").classList.remove("hidden");
+
+  // Auth screen switching (single Entrar button + link to register)
+  $("show-register-btn").onclick = () => {
     $("login-form").classList.add("hidden");
-    $("tab-register").classList.remove("secondary");
-    $("tab-login").classList.add("secondary");
+    $("register-form").classList.remove("hidden");
+  };
+  $("show-login-btn").onclick = () => {
+    $("register-form").classList.add("hidden");
+    $("login-form").classList.remove("hidden");
   };
 
   $("reg-username").oninput = (e) => {
@@ -404,6 +686,7 @@
 
   $("login-form").onsubmit = async (e) => {
     e.preventDefault();
+    QuizMusic.unlock();
     try {
       state.user = await api("/api/auth/login", {
         method: "POST",
@@ -417,6 +700,7 @@
 
   $("register-form").onsubmit = async (e) => {
     e.preventDefault();
+    QuizMusic.unlock();
     try {
       state.user = await api("/api/auth/register", {
         method: "POST",
@@ -434,6 +718,7 @@
 
   $("logout-btn").onclick = async () => {
     state.manualLeave = true;
+    stopAnimations();
     if (state.ws) state.ws.close();
     await api("/api/auth/logout", { method: "POST" }).catch(() => {});
     state.user = null;
@@ -444,11 +729,13 @@
   };
 
   $("create-room-btn").onclick = async () => {
+    QuizMusic.unlock();
     try {
       const target = parseInt($("target-score").value, 10) || 5;
+      const maxPlayers = parseInt($("max-players").value, 10) || 12;
       const res = await api("/api/rooms", {
         method: "POST",
-        body: JSON.stringify({ target_score: target }),
+        body: JSON.stringify({ target_score: target, max_players: maxPlayers }),
       });
       connectRoom(res.code);
     } catch (err) {
@@ -457,6 +744,7 @@
   };
 
   $("join-room-btn").onclick = async () => {
+    QuizMusic.unlock();
     const code = $("join-code").value.trim().toUpperCase();
     if (!code) return showToast("Informe o código da sala");
     try {
@@ -479,6 +767,7 @@
 
   $("leave-room-btn").onclick = () => {
     state.manualLeave = true;
+    stopAnimations();
     if (state.ws) state.ws.close();
     state.roomCode = null;
     state.room = null;

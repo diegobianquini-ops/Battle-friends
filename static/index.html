@@ -9,32 +9,51 @@
 <body>
   <main class="container">
     <header class="topbar">
-      <strong>Battle Friends</strong>
-      <div id="user-bar" class="hidden row" style="flex:0; gap:8px;">
-        <span id="user-pill" class="user-pill"></span>
-        <a id="admin-link" href="/admin" class="hidden"><button type="button" class="secondary sm">Admin</button></a>
-        <button id="logout-btn" type="button" class="secondary sm">Sair</button>
+      <div class="brand">
+        <img src="/static/assets/logo.png" alt="Battle Friends" class="brand-logo hidden" onload="this.classList.remove('hidden')" onerror="this.remove()" />
+        <span>Battle Friends</span>
+      </div>
+      <div class="row" style="flex:0; gap:8px;">
+        <button id="mute-btn" type="button" class="icon-btn" title="Ativar ou silenciar música" aria-label="Alternar música de fundo">
+          <svg id="icon-sound-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg id="icon-sound-off" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+        <div id="user-bar" class="hidden row" style="flex:0; gap:8px;">
+          <span id="user-pill" class="user-pill"></span>
+          <a id="admin-link" href="/admin" class="hidden"><button type="button" class="secondary sm">Admin</button></a>
+          <button id="logout-btn" type="button" class="secondary sm">Sair</button>
+        </div>
       </div>
     </header>
 
     <!-- AUTH SCREEN -->
     <section id="auth-view" class="card">
-      <div class="tabs">
-        <button id="tab-login" type="button">Entrar</button>
-        <button id="tab-register" type="button" class="secondary">Criar Conta</button>
-      </div>
-
       <form id="login-form">
+        <h2>Bem-vindo de volta</h2>
+        <p class="muted">Entre com sua conta para criar ou entrar em uma sala.</p>
         <label for="login-email">E-mail</label>
         <input id="login-email" type="email" autocomplete="email" required />
         <label for="login-pass">Senha</label>
         <input id="login-pass" type="password" autocomplete="current-password" required />
         <button type="submit">Entrar</button>
+        <p class="auth-switch">
+          Não tem login?
+          <button id="show-register-btn" type="button" class="link-btn">Cadastre-se aqui</button>
+        </p>
       </form>
 
       <form id="register-form" class="hidden">
-        <div style="display:flex; align-items:center; gap:14px; margin-bottom:14px;">
-          <div id="avatar-preview" class="avatar avatar-lg" style="background:#38bdf8;">?</div>
+        <h2>Criar conta</h2>
+        <div style="display:flex; align-items:center; gap:14px; margin-bottom:16px;">
+          <div id="avatar-preview" class="avatar avatar-lg" style="background:#0284c7;">?</div>
           <div>
             <strong>Avatar (em breve)</strong>
             <p class="muted" style="margin:0;">Por enquanto usamos suas iniciais. A personalização completa entra na próxima etapa.</p>
@@ -47,6 +66,10 @@
         <label for="reg-pass">Senha (mín. 6 caracteres)</label>
         <input id="reg-pass" type="password" minlength="6" autocomplete="new-password" required />
         <button type="submit">Cadastrar e Entrar</button>
+        <p class="auth-switch">
+          Já tem conta?
+          <button id="show-login-btn" type="button" class="link-btn">Entrar</button>
+        </p>
       </form>
     </section>
 
@@ -54,8 +77,16 @@
     <section id="home-view" class="hidden">
       <div class="card">
         <h2>Criar nova sala</h2>
-        <label for="target-score">Pontuação para vencer (2 a 20)</label>
-        <input id="target-score" type="number" min="2" max="20" value="5" />
+        <div class="grid-2">
+          <div>
+            <label for="target-score">Pontos para vencer (2 a 20)</label>
+            <input id="target-score" type="number" min="2" max="20" value="5" />
+          </div>
+          <div>
+            <label for="max-players">Jogadores (2 a 12)</label>
+            <input id="max-players" type="number" min="2" max="12" value="12" />
+          </div>
+        </div>
         <button id="create-room-btn" type="button">Criar Sala</button>
       </div>
 
@@ -80,13 +111,15 @@
             <button id="leave-room-btn" type="button" class="secondary sm" style="margin-top:6px;">Sair</button>
           </div>
         </div>
-        <p class="muted" style="margin-top:8px;">Meta: <strong id="room-target">5</strong> pontos</p>
+        <p class="muted tabular" style="margin-top:8px; margin-bottom:0;">
+          Meta: <strong id="room-target">5</strong> pontos • Limite: <strong id="room-max-players">12</strong> jogadores
+        </p>
       </div>
 
       <div id="stage-card" class="card" aria-live="polite"></div>
 
       <div class="card">
-        <h3>Placar &amp; Jogadores (<span id="player-count">0</span>/12)</h3>
+        <h3 class="tabular">Placar &amp; Jogadores (<span id="player-count">0</span>/<span id="player-limit">12</span>)</h3>
         <div id="players-list"></div>
       </div>
     </section>

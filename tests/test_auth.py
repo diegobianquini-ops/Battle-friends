@@ -87,3 +87,7 @@ def test_register_login_me_and_duplicate_conflict():
     login = client.post("/api/auth/login", json={"email": email.upper(), "password": "password123"})
     assert login.status_code == 200
     assert login.json()["username"] == username
+
+    # Cleanup test user
+    with get_conn() as conn:
+        conn.execute("DELETE FROM users WHERE id = %s", (body["id"],))

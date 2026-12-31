@@ -125,3 +125,7 @@ def test_full_ws_match_dare_reconnect_and_finish():
             re_snap = ws2_re.receive_json()
             assert re_snap["type"] == "snapshot"
             assert re_snap["room"]["state"] == "FINISHED"
+
+        from app.db import get_conn
+        with get_conn() as conn:
+            conn.execute("DELETE FROM users WHERE id IN (%s, %s)", (u1["id"], u2["id"]))

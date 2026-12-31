@@ -220,3 +220,35 @@ def test_lobby_max_12_players_and_target_bounds():
     assert len(room.players) == 12
     with pytest.raises(GameError):
         room.join(_user(13))
+
+
+def test_custom_max_players_and_question_timeout():
+    mgr = RoomManager()
+    with pytest.raises(GameError):
+        mgr.create_room(_user(1), target_score=5, max_players=1)
+    with pytest.raises(GameError):
+        mgr.create_room(_user(1), target_score=5, max_players=13)
+
+    room = mgr.create_room(_user(1, "A"), target_score=3, max_players=3)
+    room.join(_user(2, "B"))
+    room.join(_user(3, "C"))
+    with pytest.raises(GameError):
+        room.join(_user(4, "D"))
+
+    room.start_match(actor_id=1, rng=random.Random(5))
+    room.begin_turn()
+    snap = room.snapshot()
+    assert snap["max_players"] == 3
+    room.spin_category(snap["spinner_id"], CATEGORIES, _make_picker(QUESTIONS), rng=random.Random(5))
+    assert room.state == "ANSWERING"
+    assert room.snapshot()["question_duration"] == 25
+    assert room.snapshot()["question_deadline_ts"] is not None
+
+    # Stale round number ignored
+    assert room.timeout_question(room.round_number + 99) is False
+    assert room.state == "ANSWERING"
+
+    # Current round timeout moves to DARE_INPUT with timed_out=True
+    assert room.timeout_question(room.round_number) is True
+    assert room.state == "DARE_INPUT"
+    assert room.snapshot()["timed_out"] is True

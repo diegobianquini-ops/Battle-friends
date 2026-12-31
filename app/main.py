@@ -1,3 +1,4 @@
+import asyncio
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Any
@@ -10,12 +11,13 @@ from pydantic import BaseModel
 from app.admin import list_active_categories, pick_question_from_db, router as admin_router
 from app.auth import COOKIE_NAME, get_current_user, get_user_from_cookie, router as auth_router
 from app.db import get_conn, init_db, seed_if_empty
-from app.game import GameError, RoomManager
+from app.game import GameError, QUESTION_TIME_SECONDS, RoomManager, SPIN_ANIMATION_SECONDS
 
 STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
 
 rooms = RoomManager()
 connections: dict[str, dict[int, WebSocket]] = {}
+room_timers: dict[str, asyncio.Task] = {}
 
 
 @asynccontextmanager
@@ -49,15 +51,17 @@ def admin_page() -> FileResponse:
 
 class CreateRoomPayload(BaseModel):
     target_score: int = 5
+    max_players: int = 12
 
 
 @app.post("/api/rooms", status_code=201)
 def create_room(payload: CreateRoomPayload, user: dict[str, Any] = Depends(get_current_user)) -> dict[str, Any]:
     try:
-        room = rooms.create_room(host_user=user, target_score=payload.target_score)
+        room = rooms.create_room(host_user=user, target_score=payload.target_score, max_players=payload.max_players)
+        room.categories = list_active_categories()
     except GameError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
-    return {"code": room.code, "target_score": room.target_score}
+    return {"code": room.code, "target_score": room.target_score, "max_players": room.max_players}
 
 
 @app.get("/api/rooms/{code}")
@@ -66,6 +70,27 @@ def get_room_info(code: str, _: dict[str, Any] = Depends(get_current_user)) -> d
     if not room:
         raise HTTPException(status_code=404, detail="Sala não encontrada")
     return {"code": room.code, "state": room.state, "player_count": len(room.players)}
+
+
+def _cancel_room_timer(code: str) -> None:
+    task = room_timers.pop(code, None)
+    if task and not task.done():
+        task.cancel()
+
+
+def _schedule_question_timeout(code: str, round_number: int) -> None:
+    _cancel_room_timer(code)
+
+    async def _timer() -> None:
+        try:
+            await asyncio.sleep(SPIN_ANIMATION_SECONDS + QUESTION_TIME_SECONDS)
+            room = rooms.get(code)
+            if room and room.timeout_question(round_number):
+                await _broadcast_snapshot(code)
+        except asyncio.CancelledError:
+            return
+
+    room_timers[code] = asyncio.create_task(_timer())
 
 
 async def _broadcast_snapshot(code: str) -> None:
@@ -112,6 +137,8 @@ async def room_ws(websocket: WebSocket, code: str) -> None:
             action = str(msg.get("action", "")).strip()
             try:
                 if action == "start":
+                    _cancel_room_timer(norm_code)
+                    room.categories = list_active_categories()
                     room.start_match(actor_id=user["id"])
                     await _broadcast_snapshot(norm_code)
                     room.begin_turn()
@@ -119,8 +146,10 @@ async def room_ws(websocket: WebSocket, code: str) -> None:
                 elif action == "spin":
                     cats = list_active_categories()
                     room.spin_category(user["id"], cats, pick_question_from_db)
+                    _schedule_question_timeout(norm_code, room.round_number)
                     await _broadcast_snapshot(norm_code)
                 elif action == "answer":
+                    _cancel_room_timer(norm_code)
                     room.submit_answer(user["id"], str(msg.get("option", "")))
                     await _broadcast_snapshot(norm_code)
                 elif action == "next":
@@ -133,12 +162,15 @@ async def room_ws(websocket: WebSocket, code: str) -> None:
                     room.confirm_dare(user["id"])
                     await _broadcast_snapshot(norm_code)
                 elif action == "skip_player":
+                    _cancel_room_timer(norm_code)
                     room.skip_or_remove_player(user["id"], int(msg.get("target_user_id", 0)), remove=False)
                     await _broadcast_snapshot(norm_code)
                 elif action == "remove_player":
+                    _cancel_room_timer(norm_code)
                     room.skip_or_remove_player(user["id"], int(msg.get("target_user_id", 0)), remove=True)
                     await _broadcast_snapshot(norm_code)
                 elif action == "restart":
+                    _cancel_room_timer(norm_code)
                     room.restart_to_lobby(user["id"])
                     await _broadcast_snapshot(norm_code)
                 else:
@@ -154,5 +186,6 @@ async def room_ws(websocket: WebSocket, code: str) -> None:
         if room.players:
             await _broadcast_snapshot(norm_code)
         else:
+            _cancel_room_timer(norm_code)
             rooms.delete_if_empty(norm_code)
             connections.pop(norm_code, None)
