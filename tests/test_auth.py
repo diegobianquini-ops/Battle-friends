@@ -79,6 +79,7 @@ def test_register_login_me_and_duplicate_conflict():
     # Tampered cookie rejected with 401
     client.cookies.set(COOKIE_NAME, "999.invalidsignature")
     assert client.get("/api/auth/me").status_code == 401
+    client.cookies.clear()
 
     # Wrong password rejected with 401
     assert client.post("/api/auth/login", json={"email": email, "password": "wrong"}).status_code == 401
@@ -87,6 +88,20 @@ def test_register_login_me_and_duplicate_conflict():
     login = client.post("/api/auth/login", json={"email": email.upper(), "password": "password123"})
     assert login.status_code == 200
     assert login.json()["username"] == username
+    assert login.json()["avatar_edits_remaining"] == 1
+
+    # Avatar update allowed exactly once
+    bad_av = client.put("/api/auth/avatar", json={"avatar_config": {"base": 9, "eyes": 1, "mouth": 1, "hair": 1, "outfit": 1}})
+    assert bad_av.status_code == 400
+
+    ok_av = client.put("/api/auth/avatar", json={"avatar_config": {"base": 3, "eyes": 4, "mouth": 2, "hair": 5, "outfit": 4}})
+    assert ok_av.status_code == 200
+    assert ok_av.json()["avatar_config"] == {"base": 3, "eyes": 4, "mouth": 2, "hair": 5, "outfit": 4}
+    assert ok_av.json()["avatar_edits_remaining"] == 0
+
+    # Second avatar update rejected with 403
+    second_av = client.put("/api/auth/avatar", json={"avatar_config": {"base": 1, "eyes": 1, "mouth": 1, "hair": 1, "outfit": 1}})
+    assert second_av.status_code == 403
 
     # Cleanup test user
     with get_conn() as conn:

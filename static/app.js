@@ -18,7 +18,105 @@
     lastStateKey: "",
     lastTickSec: -1,
     lastReactAt: 0,
+    regAvatar: { base: 1, eyes: 1, mouth: 1, hair: 1, outfit: 1 },
+    editAvatar: { base: 1, eyes: 1, mouth: 1, hair: 1, outfit: 1 },
   };
+
+  const AVATAR_TABS = [
+    ["base", "Cor"],
+    ["eyes", "Olhos"],
+    ["mouth", "Boca"],
+    ["hair", "Cabelo"],
+    ["outfit", "Roupa"],
+  ];
+
+  function normalizeAvatar(cfg) {
+    const c = cfg && typeof cfg === "object" ? cfg : {};
+    return {
+      base: Math.min(5, Math.max(1, Number(c.base) || 1)),
+      eyes: Math.min(5, Math.max(1, Number(c.eyes) || 1)),
+      mouth: Math.min(5, Math.max(1, Number(c.mouth) || 1)),
+      hair: Math.min(5, Math.max(1, Number(c.hair) || 1)),
+      outfit: Math.min(5, Math.max(1, Number(c.outfit) || 1)),
+    };
+  }
+
+  function makeFunkoAvatarEl(avatarConfig, sizeClass = "funko-sm") {
+    const cfg = normalizeAvatar(avatarConfig);
+    const wrap = document.createElement("div");
+    wrap.className = `funko-avatar ${sizeClass}`;
+    ["base", "outfit", "eyes", "mouth", "hair"].forEach((part) => {
+      const img = document.createElement("img");
+      img.src = `/static/avatar/${part}-${cfg[part]}.png`;
+      img.alt = "";
+      img.className = `funko-layer layer-${part}`;
+      wrap.appendChild(img);
+    });
+    return wrap;
+  }
+
+  function mountAvatarBuilder(container, cfgObj, { readOnly = false } = {}) {
+    let activeTab = "base";
+
+    function render() {
+      container.innerHTML = "";
+      const box = document.createElement("div");
+      box.className = "avatar-builder";
+
+      box.appendChild(makeFunkoAvatarEl(cfgObj, "funko-lg"));
+
+      if (!readOnly) {
+        const randBtn = document.createElement("button");
+        randBtn.type = "button";
+        randBtn.className = "secondary sm";
+        randBtn.textContent = "Sortear Avatar Aleatório";
+        randBtn.onclick = () => {
+          ["base", "eyes", "mouth", "hair", "outfit"].forEach((k) => {
+            cfgObj[k] = 1 + Math.floor(Math.random() * 5);
+          });
+          render();
+        };
+        box.appendChild(randBtn);
+
+        const tabs = document.createElement("div");
+        tabs.className = "avatar-tabs";
+        AVATAR_TABS.forEach(([key, label]) => {
+          const t = document.createElement("button");
+          t.type = "button";
+          t.className = "avatar-tab" + (activeTab === key ? " active" : "");
+          t.textContent = label;
+          t.onclick = () => {
+            activeTab = key;
+            render();
+          };
+          tabs.appendChild(t);
+        });
+        box.appendChild(tabs);
+
+        const grid = document.createElement("div");
+        grid.className = "avatar-grid";
+        for (let i = 1; i <= 5; i++) {
+          const opt = document.createElement("button");
+          opt.type = "button";
+          opt.className = "avatar-opt" + (cfgObj[activeTab] === i ? " selected" : "");
+          const img = document.createElement("img");
+          img.src = `/static/avatar/${activeTab}-${i}.png`;
+          img.alt = `${activeTab} ${i}`;
+          opt.appendChild(img);
+          opt.onclick = () => {
+            cfgObj[activeTab] = i;
+            render();
+          };
+          grid.appendChild(opt);
+        }
+        box.appendChild(grid);
+      }
+
+      container.appendChild(box);
+    }
+
+    render();
+  }
 
   // Lightweight Web Audio MIDI-like quiz background loop + game-show SFX (zero external files)
   const QuizMusic = (() => {
@@ -180,9 +278,10 @@
     $("auth-view").classList.toggle("hidden", view !== "auth");
     $("home-view").classList.toggle("hidden", view !== "home");
     $("room-view").classList.toggle("hidden", view !== "room");
+    $("settings-view").classList.toggle("hidden", view !== "settings");
     const inRoom = view === "room";
-    $("hero-logo-wrap").classList.toggle("hidden", inRoom);
-    $("topbar-logo").classList.toggle("hidden", !inRoom);
+    $("hero-logo-wrap").classList.toggle("hidden", inRoom || view === "settings");
+    $("topbar-logo").classList.toggle("hidden", !inRoom && view !== "settings");
     if (!inRoom) {
       document.body.classList.remove("mode-game");
       document.body.classList.add("mode-lobby");
@@ -197,7 +296,7 @@
     $("user-bar").classList.remove("hidden");
     const pill = $("user-pill");
     pill.innerHTML = "";
-    pill.appendChild(makeAvatarEl(state.user.username));
+    pill.appendChild(makeFunkoAvatarEl(state.user.avatar_config, "funko-sm"));
     const nameSpan = document.createElement("span");
     nameSpan.textContent = state.user.username;
     pill.appendChild(nameSpan);
@@ -526,7 +625,7 @@
 
       const left = document.createElement("div");
       left.className = "user-pill";
-      left.appendChild(makeAvatarEl(p.username));
+      left.appendChild(makeFunkoAvatarEl(p.avatar_config, "funko-sm"));
 
       const info = document.createElement("div");
       const nameEl = document.createElement("div");
@@ -844,8 +943,12 @@
         const p = playerById(uid);
         const row = document.createElement("div");
         row.className = "player-row";
-        const left = document.createElement("strong");
-        left.textContent = `${idx + 1}º lugar — ${p?.username || "?"}`;
+        const left = document.createElement("div");
+        left.className = "user-pill";
+        left.appendChild(makeFunkoAvatarEl(p?.avatar_config, "funko-md"));
+        const nameStrong = document.createElement("strong");
+        nameStrong.textContent = `${idx + 1}º lugar — ${p?.username || "?"}`;
+        left.appendChild(nameStrong);
         const right = document.createElement("span");
         right.className = "muted tabular";
         right.textContent = `${p?.score ?? 0} pts`;
@@ -889,17 +992,49 @@
   $("show-register-btn").onclick = () => {
     $("login-form").classList.add("hidden");
     $("register-form").classList.remove("hidden");
+    mountAvatarBuilder($("reg-avatar-builder"), state.regAvatar);
   };
   $("show-login-btn").onclick = () => {
     $("register-form").classList.add("hidden");
     $("login-form").classList.remove("hidden");
   };
 
-  $("reg-username").oninput = (e) => {
-    const val = e.target.value.trim();
-    const pv = $("avatar-preview");
-    pv.textContent = initials(val);
-    pv.style.background = avatarColor(val);
+  $("avatar-settings-btn").onclick = () => {
+    if (!state.user) return;
+    const rem = state.user.avatar_edits_remaining ?? 0;
+    state.editAvatar = normalizeAvatar(state.user.avatar_config);
+    const badge = $("settings-edit-badge");
+    const saveBtn = $("save-avatar-btn");
+    if (rem > 0) {
+      badge.className = "banner success";
+      badge.textContent = `Você tem ${rem} alteração de avatar disponível.`;
+      saveBtn.classList.remove("hidden");
+      mountAvatarBuilder($("settings-avatar-builder"), state.editAvatar, { readOnly: false });
+    } else {
+      badge.className = "banner warn";
+      badge.textContent = "Você já utilizou sua 1 alteração de avatar permitida.";
+      saveBtn.classList.add("hidden");
+      mountAvatarBuilder($("settings-avatar-builder"), state.editAvatar, { readOnly: true });
+    }
+    showView("settings");
+  };
+
+  $("close-settings-btn").onclick = () => {
+    showView(state.room ? "room" : "home");
+  };
+
+  $("save-avatar-btn").onclick = async () => {
+    try {
+      state.user = await api("/api/auth/avatar", {
+        method: "PUT",
+        body: JSON.stringify({ avatar_config: state.editAvatar }),
+      });
+      renderUserBar();
+      showToast("Avatar salvo com sucesso!", false);
+      showView(state.room ? "room" : "home");
+    } catch (err) {
+      showToast(err.message);
+    }
   };
 
   $("login-form").onsubmit = async (e) => {
@@ -926,6 +1061,7 @@
           username: $("reg-username").value,
           email: $("reg-email").value,
           password: $("reg-pass").value,
+          avatar_config: state.regAvatar,
         }),
       });
       afterLogin();

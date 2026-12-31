@@ -21,6 +21,7 @@
         </button>
         <div id="user-bar" class="hidden row" style="flex:0; gap:8px;">
           <span id="user-pill" class="user-pill"></span>
+          <button id="avatar-settings-btn" type="button" class="secondary sm">Avatar</button>
           <a id="admin-link" href="/admin" class="hidden"><button type="button" class="secondary sm">Admin</button></a>
           <button id="logout-btn" type="button" class="secondary sm">Sair</button>
         </div>
@@ -48,14 +49,8 @@
       </form>
 
       <form id="register-form" class="hidden">
-        <h2>Criar conta</h2>
-        <div style="display:flex; align-items:center; gap:14px; margin-bottom:16px;">
-          <div id="avatar-preview" class="avatar avatar-lg" style="background:#0284c7;">?</div>
-          <div>
-            <strong>Avatar (em breve)</strong>
-            <p class="muted" style="margin:0;">Por enquanto usamos suas iniciais. A personalização completa entra na próxima etapa.</p>
-          </div>
-        </div>
+        <h2>Criar conta e montar seu Avatar</h2>
+        <div id="reg-avatar-builder"></div>
         <label for="reg-username">Nome de usuário</label>
         <input id="reg-username" type="text" minlength="2" maxlength="24" autocomplete="username" required />
         <label for="reg-email">E-mail</label>
@@ -68,6 +63,17 @@
           <button id="show-login-btn" type="button" class="link-btn">Entrar</button>
         </p>
       </form>
+    </section>
+
+    <!-- AVATAR SETTINGS SCREEN -->
+    <section id="settings-view" class="card hidden">
+      <div class="row" style="justify-content:space-between; margin-bottom:10px;">
+        <h2 style="margin:0;">Configurações do Avatar</h2>
+        <button id="close-settings-btn" type="button" class="secondary sm" style="flex:0;">Voltar</button>
+      </div>
+      <div id="settings-edit-badge" class="banner info"></div>
+      <div id="settings-avatar-builder"></div>
+      <button id="save-avatar-btn" type="button" class="btn-arcade-accent">Salvar Avatar (1 alteração permitida)</button>
     </section>
 
     <!-- HOME SCREEN (CREATE / JOIN ROOM) -->

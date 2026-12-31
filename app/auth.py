@@ -1,5 +1,6 @@
 import hashlib
 import hmac
+import json
 import os
 import secrets
 from typing import Any
@@ -12,8 +13,28 @@ from app.db import get_conn
 
 COOKIE_NAME = "bf_session"
 SESSION_MAX_AGE = 60 * 60 * 24 * 30  # 30 days
+AVATAR_PARTS = ("base", "eyes", "mouth", "hair", "outfit")
+MAX_AVATAR_EDITS = 1
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
+
+
+def normalize_avatar_config(raw: dict[str, Any] | None) -> dict[str, int]:
+    if not raw:
+        return {k: 1 for k in AVATAR_PARTS}
+    if not isinstance(raw, dict):
+        raise HTTPException(status_code=400, detail="Configuração de avatar inválida")
+    clean: dict[str, int] = {}
+    for part in AVATAR_PARTS:
+        val = raw.get(part, 1)
+        try:
+            num = int(val)
+        except (TypeError, ValueError):
+            raise HTTPException(status_code=400, detail=f"Opção inválida para {part}")
+        if num < 1 or num > 5:
+            raise HTTPException(status_code=400, detail=f"Opção para {part} deve estar entre 1 e 5")
+        clean[part] = num
+    return clean
 
 
 def _secret_key() -> bytes:
@@ -56,11 +77,13 @@ def verify_session(token: str | None) -> int | None:
 
 
 def _public_user(row: dict[str, Any]) -> dict[str, Any]:
+    edits_used = int(row.get("avatar_edits_used") or 0)
     return {
         "id": row["id"],
         "username": row["username"],
         "email": row["email"],
         "avatar_config": row["avatar_config"] or {},
+        "avatar_edits_remaining": max(0, MAX_AVATAR_EDITS - edits_used),
         "is_admin": bool(row["is_admin"]),
     }
 
@@ -82,7 +105,7 @@ def get_user_from_cookie(cookie_value: str | None) -> dict[str, Any] | None:
         return None
     with get_conn() as conn:
         row = conn.execute(
-            "SELECT id, username, email, avatar_config, is_admin FROM users WHERE id = %s",
+            "SELECT id, username, email, avatar_config, avatar_edits_used, is_admin FROM users WHERE id = %s",
             (user_id,),
         ).fetchone()
     return _public_user(row) if row else None
@@ -99,6 +122,11 @@ class RegisterPayload(BaseModel):
     username: str
     email: str
     password: str
+    avatar_config: dict[str, Any] | None = None
+
+
+class AvatarUpdatePayload(BaseModel):
+    avatar_config: dict[str, Any]
 
 
 class LoginPayload(BaseModel):
@@ -111,6 +139,7 @@ def register(payload: RegisterPayload, response: Response) -> dict[str, Any]:
     username = payload.username.strip()
     email = payload.email.strip().lower()
     password = payload.password
+    avatar_cfg = normalize_avatar_config(payload.avatar_config) if payload.avatar_config is not None else {}
 
     if len(username) < 2 or len(username) > 24:
         raise HTTPException(status_code=400, detail="Nome de usuário deve ter entre 2 e 24 caracteres")
@@ -133,11 +162,11 @@ def register(payload: RegisterPayload, response: Response) -> dict[str, Any]:
         try:
             row = conn.execute(
                 """
-                INSERT INTO users (username, email, password_hash, is_admin)
-                VALUES (%s, %s, %s, %s)
-                RETURNING id, username, email, avatar_config, is_admin
+                INSERT INTO users (username, email, password_hash, avatar_config, is_admin)
+                VALUES (%s, %s, %s, %s::jsonb, %s)
+                RETURNING id, username, email, avatar_config, avatar_edits_used, is_admin
                 """,
-                (username, email, pw_hash, is_admin),
+                (username, email, pw_hash, json.dumps(avatar_cfg), is_admin),
             ).fetchone()
         except UniqueViolation:
             raise HTTPException(status_code=409, detail="Usuário ou e-mail já cadastrado")
@@ -147,12 +176,30 @@ def register(payload: RegisterPayload, response: Response) -> dict[str, Any]:
     return user
 
 
+@router.put("/avatar")
+def update_avatar(payload: AvatarUpdatePayload, user: dict[str, Any] = Depends(get_current_user)) -> dict[str, Any]:
+    avatar_cfg = normalize_avatar_config(payload.avatar_config)
+    with get_conn() as conn:
+        row = conn.execute(
+            """
+            UPDATE users
+            SET avatar_config = %s::jsonb, avatar_edits_used = avatar_edits_used + 1
+            WHERE id = %s AND avatar_edits_used < %s
+            RETURNING id, username, email, avatar_config, avatar_edits_used, is_admin
+            """,
+            (json.dumps(avatar_cfg), user["id"], MAX_AVATAR_EDITS),
+        ).fetchone()
+    if not row:
+        raise HTTPException(status_code=403, detail="Você já utilizou sua 1 alteração de avatar permitida")
+    return _public_user(row)
+
+
 @router.post("/login")
 def login(payload: LoginPayload, response: Response) -> dict[str, Any]:
     email = payload.email.strip().lower()
     with get_conn() as conn:
         row = conn.execute(
-            "SELECT id, username, email, password_hash, avatar_config, is_admin FROM users WHERE LOWER(email) = %s",
+            "SELECT id, username, email, password_hash, avatar_config, avatar_edits_used, is_admin FROM users WHERE LOWER(email) = %s",
             (email,),
         ).fetchone()
     if not row or not verify_password(payload.password, row["password_hash"]):
