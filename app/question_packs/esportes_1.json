@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantas vezes a Seleção Brasileira masculina conquistou a Copa do Mundo da FIFA?",
+    "option_a": "5 vezes",
+    "option_b": "4 vezes",
+    "option_c": "6 vezes",
+    "option_d": "3 vezes",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos jogadores titulares cada equipe coloca em campo no início de uma partida oficial de futebol?",
+    "option_a": "10 jogadores",
+    "option_b": "11 jogadores",
+    "option_c": "12 jogadores",
+    "option_d": "9 jogadores",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é a duração regulamentar de uma partida profissional de futebol, sem contar os acréscimos?",
+    "option_a": "80 minutos",
+    "option_b": "100 minutos",
+    "option_c": "90 minutos",
+    "option_d": "70 minutos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual clube brasileiro Pelé construiu quase toda a sua carreira e se tornou o Rei do Futebol?",
+    "option_a": "Flamengo",
+    "option_b": "São Paulo",
+    "option_c": "Corinthians",
+    "option_d": "Santos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual país foi disputada a Copa do Mundo de 2014?",
+    "option_a": "Brasil",
+    "option_b": "Alemanha",
+    "option_c": "África do Sul",
+    "option_d": "Rússia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual seleção conquistou a Copa do Mundo de 2022, disputada no Catar?",
+    "option_a": "França",
+    "option_b": "Argentina",
+    "option_c": "Brasil",
+    "option_d": "Croácia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual cidade fica localizado o Estádio do Maracanã?",
+    "option_a": "São Paulo",
+    "option_b": "Belo Horizonte",
+    "option_c": "Rio de Janeiro",
+    "option_d": "Salvador",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual cartão o árbitro mostra para expulsar imediatamente um jogador em uma partida de futebol?",
+    "option_a": "Cartão azul",
+    "option_b": "Cartão amarelo",
+    "option_c": "Cartão verde",
+    "option_d": "Cartão vermelho",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual clássico do futebol gaúcho reúne Grêmio e Internacional?",
+    "option_a": "Grenal",
+    "option_b": "Fla-Flu",
+    "option_c": "Majestoso",
+    "option_d": "Ba-Vi",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da principal competição de clubes da América do Sul organizada pela Conmebol?",
+    "option_a": "Copa Sul-Americana",
+    "option_b": "Copa Libertadores da América",
+    "option_c": "Liga dos Campeões",
+    "option_d": "Recopa Sul-Americana",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual craque português ficou famoso vestindo a camisa 7 em clubes como Manchester United e Real Madrid?",
+    "option_a": "Luís Figo",
+    "option_b": "Eusébio",
+    "option_c": "Cristiano Ronaldo",
+    "option_d": "Bruno Fernandes",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual esporte a jogadora brasileira Marta se tornou um dos maiores ícones da história?",
+    "option_a": "Basquete",
+    "option_b": "Vôlei",
+    "option_c": "Handebol",
+    "option_d": "Futebol",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual clube espanhol é o maior campeão da história da Liga dos Campeões da UEFA?",
+    "option_a": "Real Madrid",
+    "option_b": "Barcelona",
+    "option_c": "Atlético de Madrid",
+    "option_d": "Sevilla",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos pontos vale uma vitória na fase de pontos corridos do Campeonato Brasileiro de Futebol?",
+    "option_a": "2 pontos",
+    "option_b": "3 pontos",
+    "option_c": "1 ponto",
+    "option_d": "4 pontos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual ano a Seleção Brasileira conquistou o pentacampeonato mundial na Copa do Japão e Coreia do Sul?",
+    "option_a": "1994",
+    "option_b": "1998",
+    "option_c": "2002",
+    "option_d": "2006",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual país é o único que participou de todas as edições da Copa do Mundo masculina da FIFA?",
+    "option_a": "Alemanha",
+    "option_b": "Itália",
+    "option_c": "Argentina",
+    "option_d": "Brasil",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual jogador brasileiro ficou conhecido pelo apelido de 'Fenômeno'?",
+    "option_a": "Ronaldo Nazário",
+    "option_b": "Ronaldinho Gaúcho",
+    "option_c": "Romário",
+    "option_d": "Neymar",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual clube carioca manda seus jogos tradicionalmente no Estádio de São Januário?",
+    "option_a": "Botafogo",
+    "option_b": "Vasco da Gama",
+    "option_c": "Fluminense",
+    "option_d": "Flamengo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "O clássico 'Fla-Flu' coloca frente a frente quais dois times do Rio de Janeiro?",
+    "option_a": "Flamengo e Botafogo",
+    "option_b": "Fluminense e Vasco",
+    "option_c": "Flamengo e Fluminense",
+    "option_d": "Flamengo e Vasco",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é a distância oficial da cobrança de pênalti no futebol em relação à linha do gol?",
+    "option_a": "9 metros",
+    "option_b": "10 metros",
+    "option_c": "12 metros",
+    "option_d": "11 metros",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual atacante argentino venceu oito vezes a Bola de Ouro da revista France Football?",
+    "option_a": "Lionel Messi",
+    "option_b": "Diego Maradona",
+    "option_c": "Gabriel Batistuta",
+    "option_d": "Sergio Agüero",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual estádio brasileiro aconteceu o histórico 'Maracanaço' na final da Copa do Mundo de 1950?",
+    "option_a": "Pacaembu",
+    "option_b": "Maracanã",
+    "option_c": "Mineirão",
+    "option_d": "Morumbi",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual país venceu o Brasil por 7 a 1 na semifinal da Copa do Mundo de 2014?",
+    "option_a": "Holanda",
+    "option_b": "Espanha",
+    "option_c": "Alemanha",
+    "option_d": "Itália",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do prêmio dado pela FIFA ao autor do gol mais bonito da temporada?",
+    "option_a": "Prêmio Yashin",
+    "option_b": "Chuteira de Ouro",
+    "option_c": "Troféu Kopa",
+    "option_d": "Prêmio Puskás",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual seleção conquistou a primeira Copa do Mundo da história, realizada em 1930?",
+    "option_a": "Uruguai",
+    "option_b": "Argentina",
+    "option_c": "Brasil",
+    "option_d": "Itália",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "De quantos em quantos anos costumam ser realizados os Jogos Olímpicos de Verão?",
+    "option_a": "A cada 2 anos",
+    "option_b": "A cada 4 anos",
+    "option_c": "A cada 3 anos",
+    "option_d": "A cada 5 anos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual cidade brasileira sediou os Jogos Olímpicos de 2016?",
+    "option_a": "São Paulo",
+    "option_b": "Brasília",
+    "option_c": "Rio de Janeiro",
+    "option_d": "Belo Horizonte",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos anéis entrelaçados formam o símbolo oficial dos Jogos Olímpicos?",
+    "option_a": "4 anéis",
+    "option_b": "6 anéis",
+    "option_c": "7 anéis",
+    "option_d": "5 anéis",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual cidade foram realizados os Jogos Olímpicos de Verão de 2024?",
+    "option_a": "Paris",
+    "option_b": "Londres",
+    "option_c": "Tóquio",
+    "option_d": "Los Angeles",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual modalidade olímpica a brasileira Rebeca Andrade se consagrou campeã olímpica?",
+    "option_a": "Natação",
+    "option_b": "Ginástica artística",
+    "option_c": "Judô",
+    "option_d": "Atletismo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual país sediou os Jogos Olímpicos de Verão realizados em 2021 (Tóquio 2020)?",
+    "option_a": "China",
+    "option_b": "Coreia do Sul",
+    "option_c": "Japão",
+    "option_d": "Austrália",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual skatista brasileira ficou conhecida como 'Fadinha' após conquistar medalhas olímpicas?",
+    "option_a": "Letícia Bufoni",
+    "option_b": "Pâmela Rosa",
+    "option_c": "Dora Varella",
+    "option_d": "Rayssa Leal",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é o comprimento padrão de uma piscina olímpica de natação?",
+    "option_a": "50 metros",
+    "option_b": "25 metros",
+    "option_c": "75 metros",
+    "option_d": "100 metros",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual nadador norte-americano é o atleta com mais medalhas na história dos Jogos Olímpicos?",
+    "option_a": "Ryan Lochte",
+    "option_b": "Michael Phelps",
+    "option_c": "Mark Spitz",
+    "option_d": "Caeleb Dressel",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual país surgiram os Jogos Olímpicos da Antiguidade?",
+    "option_a": "Itália",
+    "option_b": "Egito",
+    "option_c": "Grécia",
+    "option_d": "Turquia",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual brasileiro conquistou o ouro olímpico nos 50 metros livre da natação em Pequim 2008?",
+    "option_a": "Gustavo Borges",
+    "option_b": "Fernando Scherer",
+    "option_c": "Thiago Pereira",
+    "option_d": "Cesar Cielo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual surfista brasileiro venceu a primeira medalha de ouro olímpica da história do surfe em Tóquio 2020?",
+    "option_a": "Ítalo Ferreira",
+    "option_b": "Gabriel Medina",
+    "option_c": "Filipe Toledo",
+    "option_d": "Adriano de Souza",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual esporte Michael Jordan construiu sua carreira histórica na NBA?",
+    "option_a": "Beisebol",
+    "option_b": "Basquete",
+    "option_c": "Futebol americano",
+    "option_d": "Hóquei no gelo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos jogadores de cada equipe ficam em quadra ao mesmo tempo durante uma partida de basquete?",
+    "option_a": "4 jogadores",
+    "option_b": "6 jogadores",
+    "option_c": "5 jogadores",
+    "option_d": "7 jogadores",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual ex-jogador brasileiro de basquete recebeu o apelido de 'Mão Santa'?",
+    "option_a": "Marcelinho Huertas",
+    "option_b": "Leandrinho Barbosa",
+    "option_c": "Nenê Hilário",
+    "option_d": "Oscar Schmidt",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos pontos vale um arremesso convertido em lance livre no basquete?",
+    "option_a": "1 ponto",
+    "option_b": "2 pontos",
+    "option_c": "3 pontos",
+    "option_d": "4 pontos",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual franquia da NBA Michael Jordan conquistou todos os seus seis títulos?",
+    "option_a": "Los Angeles Lakers",
+    "option_b": "Chicago Bulls",
+    "option_c": "Boston Celtics",
+    "option_d": "Miami Heat",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual jogador se tornou o maior cestinha da história da NBA em temporada regular?",
+    "option_a": "Kobe Bryant",
+    "option_b": "Michael Jordan",
+    "option_c": "LeBron James",
+    "option_d": "Stephen Curry",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual equipe da NBA é representada pelas cores roxo e dourado e teve Kobe Bryant como ídolo?",
+    "option_a": "Golden State Warriors",
+    "option_b": "New York Knicks",
+    "option_c": "San Antonio Spurs",
+    "option_d": "Los Angeles Lakers",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é a pontuação máxima que um único arremesso de quadra pode render no basquete tradicional?",
+    "option_a": "3 pontos",
+    "option_b": "2 pontos",
+    "option_c": "4 pontos",
+    "option_d": "5 pontos",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual ex-jogadora brasileira de basquete ficou conhecida como a 'Rainha Hortência'?",
+    "option_a": "Magic Paula",
+    "option_b": "Hortência Marcari",
+    "option_c": "Janeth Arcain",
+    "option_d": "Érika de Souza",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "O que significa a sigla NBA, principal liga profissional de basquete do mundo?",
+    "option_a": "North Basketball League",
+    "option_b": "National Ball Arena",
+    "option_c": "National Basketball Association",
+    "option_d": "New Basketball Alliance",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos jogadores de cada equipe permanecem em quadra durante um ponto de vôlei tradicional?",
+    "option_a": "5 jogadores",
+    "option_b": "7 jogadores",
+    "option_c": "4 jogadores",
+    "option_d": "6 jogadores",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos toques, no máximo, uma equipe pode dar na bola antes de devolvê-la ao lado adversário no vôlei (sem contar o bloqueio)?",
+    "option_a": "3 toques",
+    "option_b": "2 toques",
+    "option_c": "4 toques",
+    "option_d": "5 toques",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em uma partida de vôlei de quadra, quantos pontos são necessários normalmente para vencer um dos quatro primeiros sets?",
+    "option_a": "21 pontos",
+    "option_b": "25 pontos",
+    "option_c": "15 pontos",
+    "option_d": "30 pontos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é a função do jogador que usa uniforme de cor diferente dos companheiros no vôlei?",
+    "option_a": "Levantador",
+    "option_b": "Central",
+    "option_c": "Líbero",
+    "option_d": "Oposto",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos jogadores formam uma equipe no vôlei de praia olímpico?",
+    "option_a": "4 jogadores",
+    "option_b": "3 jogadores",
+    "option_c": "6 jogadores",
+    "option_d": "2 jogadores",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual treinador comandou a Seleção Brasileira masculina de vôlei nos ouros olímpicos de 2004 e 2016?",
+    "option_a": "Bernardinho",
+    "option_b": "Zé Roberto Guimarães",
+    "option_c": "Bebeto de Freitas",
+    "option_d": "Renan Dal Zotto",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual ponteiro brasileiro ficou conhecido simplesmente como 'Giba' e venceu o ouro olímpico em Atenas 2004?",
+    "option_a": "Serginho",
+    "option_b": "Gilberto Godoy Filho",
+    "option_c": "Dante Amaral",
+    "option_d": "Murilo Endres",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual pontuação encerra normalmente o 5º set decisivo (tie-break) no vôlei de quadra?",
+    "option_a": "25 pontos",
+    "option_b": "21 pontos",
+    "option_c": "15 pontos",
+    "option_d": "11 pontos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual superfície são disputados os jogos do torneio de tênis de Wimbledon?",
+    "option_a": "Saibro",
+    "option_b": "Quadra dura",
+    "option_c": "Carpete",
+    "option_d": "Grama",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual superfície é disputado o torneio de Roland Garros, em Paris?",
+    "option_a": "Saibro",
+    "option_b": "Grama",
+    "option_c": "Cimento",
+    "option_d": "Madeira",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual tenista brasileiro conhecido como 'Guga' venceu Roland Garros três vezes?",
+    "option_a": "Thomaz Bellucci",
+    "option_b": "Gustavo Kuerten",
+    "option_c": "Fernando Meligeni",
+    "option_d": "Bruno Soares",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos torneios formam o chamado 'Grand Slam' do tênis mundial?",
+    "option_a": "3 torneios",
+    "option_b": "5 torneios",
+    "option_c": "4 torneios",
+    "option_d": "6 torneios",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual palavra em inglês é usada na contagem do tênis para representar zero ponto?",
+    "option_a": "Zero",
+    "option_b": "Null",
+    "option_c": "Deuce",
+    "option_d": "Love",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual tenista espanhol ficou conhecido como o 'Rei do Saibro' por seus 14 títulos em Roland Garros?",
+    "option_a": "Rafael Nadal",
+    "option_b": "Carlos Alcaraz",
+    "option_c": "David Ferrer",
+    "option_d": "Juan Carlos Ferrero",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual país sedia o Aberto da Austrália (Australian Open), o primeiro Grand Slam do ano?",
+    "option_a": "Nova Zelândia",
+    "option_b": "Austrália",
+    "option_c": "Estados Unidos",
+    "option_d": "Inglaterra",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual tenista norte-americana conquistou 23 títulos de Grand Slam em simples na Era Aberta?",
+    "option_a": "Venus Williams",
+    "option_b": "Maria Sharapova",
+    "option_c": "Serena Williams",
+    "option_d": "Martina Navratilova",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantas vezes o piloto brasileiro Ayrton Senna foi campeão mundial de Fórmula 1?",
+    "option_a": "2 vezes",
+    "option_b": "4 vezes",
+    "option_c": "5 vezes",
+    "option_d": "3 vezes",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual autódromo brasileiro costuma ser disputado o Grande Prêmio do Brasil (ou de São Paulo) de Fórmula 1?",
+    "option_a": "Interlagos",
+    "option_b": "Jacarepaguá",
+    "option_c": "Tarumã",
+    "option_d": "Curitiba",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é a cor tradicional dos carros da equipe Ferrari na Fórmula 1?",
+    "option_a": "Azul",
+    "option_b": "Vermelha",
+    "option_c": "Amarela",
+    "option_d": "Prata",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "O que indica a bandeira quadriculada em preto e branco agitada na linha de chegada da Fórmula 1?",
+    "option_a": "Parada nos boxes",
+    "option_b": "Bandeira de chuva",
+    "option_c": "Fim da corrida ou sessão",
+    "option_d": "Entrada do carro de segurança",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual piloto britânico igualou o recorde de sete títulos mundiais de Fórmula 1?",
+    "option_a": "Jenson Button",
+    "option_b": "Lando Norris",
+    "option_c": "George Russell",
+    "option_d": "Lewis Hamilton",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual equipe de Fórmula 1 Ayrton Senna defendia quando conquistou seus três títulos mundiais?",
+    "option_a": "McLaren",
+    "option_b": "Williams",
+    "option_c": "Lotus",
+    "option_d": "Ferrari",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual piloto brasileiro venceu três títulos mundiais de Fórmula 1 em 1981, 1983 e 1987?",
+    "option_a": "Emerson Fittipaldi",
+    "option_b": "Nelson Piquet",
+    "option_c": "Rubens Barrichello",
+    "option_d": "Felipe Massa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da principal organização mundial de artes marciais mistas (MMA)?",
+    "option_a": "NBA",
+    "option_b": "ATP",
+    "option_c": "UFC",
+    "option_d": "NFL",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "De qual país se originou o judô, arte marcial criada por Jigoro Kano?",
+    "option_a": "China",
+    "option_b": "Coreia do Sul",
+    "option_c": "Tailândia",
+    "option_d": "Japão",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual lutador brasileiro de MMA ficou conhecido pelo apelido de 'Spider'?",
+    "option_a": "Anderson Silva",
+    "option_b": "José Aldo",
+    "option_c": "Vitor Belfort",
+    "option_d": "Lyoto Machida",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual pugilista brasileiro tetracampeão mundial ficou famoso pelo apelido de 'Popó'?",
+    "option_a": "Éder Jofre",
+    "option_b": "Acelino Freitas",
+    "option_c": "Servílio de Oliveira",
+    "option_d": "Esquiva Falcão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual formato tem a arena cercada por grades onde acontecem as lutas do UFC?",
+    "option_a": "Triângulo",
+    "option_b": "Quadrado",
+    "option_c": "Octógono",
+    "option_d": "Hexágono",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual velocista jamaicano detém os recordes mundiais dos 100 metros e dos 200 metros rasos?",
+    "option_a": "Yohan Blake",
+    "option_b": "Asafa Powell",
+    "option_c": "Carl Lewis",
+    "option_d": "Usain Bolt",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é a distância oficial de uma maratona?",
+    "option_a": "42,195 quilômetros",
+    "option_b": "21,097 quilômetros",
+    "option_c": "50 quilômetros",
+    "option_d": "30 quilômetros",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos atletas correm em cada equipe em uma prova olímpica de revezamento 4x100 metros?",
+    "option_a": "2 atletas",
+    "option_b": "4 atletas",
+    "option_c": "6 atletas",
+    "option_d": "8 atletas",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual objeto os corredores precisam passar de mão em mão nas provas de revezamento do atletismo?",
+    "option_a": "Disco",
+    "option_b": "Dardo",
+    "option_c": "Bastão",
+    "option_d": "Fita",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual atleta brasileiro conquistou duas medalhas de ouro olímpicas no salto triplo em 1952 e 1956?",
+    "option_a": "Joaquim Cruz",
+    "option_b": "João do Pulo",
+    "option_c": "Thiago Braz",
+    "option_d": "Adhemar Ferreira da Silva",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual time brasileiro é conhecido pelo apelido de 'Mengão'?",
+    "option_a": "Flamengo",
+    "option_b": "Palmeiras",
+    "option_c": "Cruzeiro",
+    "option_d": "Bahia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do estádio do Sport Club Internacional, em Porto Alegre?",
+    "option_a": "Arena do Grêmio",
+    "option_b": "Beira-Rio",
+    "option_c": "Couto Pereira",
+    "option_d": "Castelão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual clube brasileiro tem a maior torcida do estado de Minas Gerais e disputa o clássico contra o Atlético-MG?",
+    "option_a": "América-MG",
+    "option_b": "Tombense",
+    "option_c": "Cruzeiro",
+    "option_d": "Villa Nova",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos minutos dura cada tempo regulamentar de uma partida de futebol?",
+    "option_a": "35 minutos",
+    "option_b": "40 minutos",
+    "option_c": "50 minutos",
+    "option_d": "45 minutos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual seleção europeia conquistou a Copa do Mundo de 2018, na Rússia?",
+    "option_a": "França",
+    "option_b": "Bélgica",
+    "option_c": "Inglaterra",
+    "option_d": "Espanha",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da tradicional corrida de rua realizada todo dia 31 de dezembro em São Paulo?",
+    "option_a": "Maratona do Rio",
+    "option_b": "Corrida Internacional de São Silvestre",
+    "option_c": "Volta da Pampulha",
+    "option_d": "Meia Maratona Paulista",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual clube inglês disputa o clássico contra o Manchester United conhecido como Dérbi de Manchester?",
+    "option_a": "Liverpool",
+    "option_b": "Arsenal",
+    "option_c": "Manchester City",
+    "option_d": "Chelsea",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual jogador brasileiro ganhou a Bola de Ouro da FIFA em 2007 quando jogava pelo Milan?",
+    "option_a": "Ronaldinho Gaúcho",
+    "option_b": "Rivaldo",
+    "option_c": "Romário",
+    "option_d": "Kaká",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual esporte é disputado na tradicional competição francesa conhecida como Tour de France?",
+    "option_a": "Ciclismo",
+    "option_b": "Atletismo",
+    "option_c": "Automobilismo",
+    "option_d": "Natação",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Como se chama a grande final anual da liga norte-americana de futebol americano (NFL)?",
+    "option_a": "World Series",
+    "option_b": "Super Bowl",
+    "option_c": "Stanley Cup",
+    "option_d": "NBA Finals",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual arte marcial brasileira ficou mundialmente famosa graças à família Gracie?",
+    "option_a": "Capoeira",
+    "option_b": "Muay Thai",
+    "option_c": "Jiu-jítsu brasileiro",
+    "option_d": "Caratê",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual modalidade o brasileiro Hugo Calderano compete em nível mundial?",
+    "option_a": "Badminton",
+    "option_b": "Tênis",
+    "option_c": "Esgrima",
+    "option_d": "Tênis de mesa",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual clube paulista é conhecido como 'Verdão' e tem sede na Barra Funda, em São Paulo?",
+    "option_a": "Palmeiras",
+    "option_b": "Corinthians",
+    "option_c": "Portuguesa",
+    "option_d": "Santos",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual seleção conquistou a Copa do Mundo de 2010, a primeira disputada no continente africano?",
+    "option_a": "Holanda",
+    "option_b": "Espanha",
+    "option_c": "Alemanha",
+    "option_d": "Brasil",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual tenista sérvio é recordista masculino de títulos de Grand Slam em simples?",
+    "option_a": "Roger Federer",
+    "option_b": "Andy Murray",
+    "option_c": "Novak Djokovic",
+    "option_d": "Stan Wawrinka",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual equipe da Fórmula 1 tem sua sede histórica em Maranello, na Itália?",
+    "option_a": "Mercedes",
+    "option_b": "Red Bull Racing",
+    "option_c": "Aston Martin",
+    "option_d": "Ferrari",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Em qual país fica o Estádio La Bombonera, casa do Boca Juniors?",
+    "option_a": "Argentina",
+    "option_b": "Uruguai",
+    "option_c": "Chile",
+    "option_d": "Colômbia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual parte do corpo NÃO pode ser usada intencionalmente pelos jogadores de linha no futebol durante a partida?",
+    "option_a": "Cabeça",
+    "option_b": "Mãos e braços",
+    "option_c": "Peito",
+    "option_d": "Coxa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual seleção feminina de vôlei venceu a medalha de ouro tanto em Pequim 2008 quanto em Londres 2012?",
+    "option_a": "Estados Unidos",
+    "option_b": "China",
+    "option_c": "Brasil",
+    "option_d": "Rússia",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do cartão aplicado pelo árbitro no futebol como advertência antes da expulsão?",
+    "option_a": "Cartão vermelho",
+    "option_b": "Cartão branco",
+    "option_c": "Cartão laranja",
+    "option_d": "Cartão amarelo",
+    "correct_option": "D"
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual organela celular é conhecida como a principal responsável pela produção de energia (ATP) através da respiração celular?",
+    "option_a": "Mitocôndria",
+    "option_b": "Lisossomo",
+    "option_c": "Complexo de Golgi",
+    "option_d": "Ribossomo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Na escala de pH de 0 a 14 a 25 °C, qual valor indica uma solução neutra?",
+    "option_a": "0",
+    "option_b": "7",
+    "option_c": "10",
+    "option_d": "14",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a velocidade aproximada da luz no vácuo?",
+    "option_a": "30.000 km/s",
+    "option_b": "150.000 km/s",
+    "option_c": "300.000 km/s",
+    "option_d": "1.000.000 km/s",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual hormônio produzido pelo pâncreas reduz a concentração de glicose no sangue?",
+    "option_a": "Adrenalina",
+    "option_b": "Cortisol",
+    "option_c": "Tiroxina",
+    "option_d": "Insulina",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual cientista descobriu a penicilina em 1928?",
+    "option_a": "Alexander Fleming",
+    "option_b": "Edward Jenner",
+    "option_c": "Robert Koch",
+    "option_d": "Jonas Salk",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da mudança direta do estado sólido para o estado gasoso, sem passar pelo líquido?",
+    "option_a": "Condensação",
+    "option_b": "Sublimação",
+    "option_c": "Fusão",
+    "option_d": "Liquefação",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Quantas câmaras possui o coração humano?",
+    "option_a": "Duas",
+    "option_b": "Três",
+    "option_c": "Quatro",
+    "option_d": "Seis",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a unidade de medida de resistência elétrica no Sistema Internacional?",
+    "option_a": "Watt",
+    "option_b": "Ampère",
+    "option_c": "Volt",
+    "option_d": "Ohm",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o maior satélite natural de Saturno?",
+    "option_a": "Titã",
+    "option_b": "Ganimedes",
+    "option_c": "Io",
+    "option_d": "Tritão",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual tipo sanguíneo é considerado o doador universal de hemácias em emergências (sistema ABO e fator Rh)?",
+    "option_a": "AB positivo",
+    "option_b": "O negativo",
+    "option_c": "A positivo",
+    "option_d": "B negativo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual partícula subatômica possui carga elétrica negativa?",
+    "option_a": "Próton",
+    "option_b": "Nêutron",
+    "option_c": "Elétron",
+    "option_d": "Fóton",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual bioma brasileiro ocupa a maior parte do Nordeste e é marcado por clima semiárido e vegetação adaptada à seca?",
+    "option_a": "Cerrado",
+    "option_b": "Pampa",
+    "option_c": "Pantanal",
+    "option_d": "Caatinga",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o símbolo químico do potássio?",
+    "option_a": "K",
+    "option_b": "P",
+    "option_c": "Pt",
+    "option_d": "Po",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual doença tropical infecciosa é transmitida pela picada da fêmea do mosquito Aedes aegypti?",
+    "option_a": "Doença de Chagas",
+    "option_b": "Dengue",
+    "option_c": "Leptospirose",
+    "option_d": "Tuberculose",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual lei de Newton afirma que um corpo em repouso tende a permanecer em repouso e um corpo em movimento retilíneo uniforme tende a manter esse movimento, salvo ação de força resultante?",
+    "option_a": "Lei da Gravitação Universal",
+    "option_b": "Lei da Ação e Reação",
+    "option_c": "Lei da Inércia",
+    "option_d": "Lei de Ohm",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual vitamina é fundamental para a coagulação sanguínea?",
+    "option_a": "Vitamina B1",
+    "option_b": "Vitamina C",
+    "option_c": "Vitamina E",
+    "option_d": "Vitamina K",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Como é chamado o ácido presente naturalmente em frutas cítricas como limão e laranja?",
+    "option_a": "Ácido cítrico",
+    "option_b": "Ácido sulfúrico",
+    "option_c": "Ácido nítrico",
+    "option_d": "Ácido acético",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual estrutura do ouvido humano é fundamental para o equilíbrio corporal?",
+    "option_a": "Tímpano",
+    "option_b": "Labirinto vestibular",
+    "option_c": "Pavilhão auditivo",
+    "option_d": "Tuba auditiva",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual astrônomo formulou as três leis do movimento planetário no início do século XVII?",
+    "option_a": "Nicolau Copérnico",
+    "option_b": "Edwin Hubble",
+    "option_c": "Johannes Kepler",
+    "option_d": "Carl Sagan",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da relação ecológica em que duas espécies se beneficiam mutuamente e dependem uma da outra para sobreviver?",
+    "option_a": "Parasitismo",
+    "option_b": "Comensalismo",
+    "option_c": "Amensalismo",
+    "option_d": "Mutualismo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o número atômico do carbono na tabela periódica?",
+    "option_a": "6",
+    "option_b": "8",
+    "option_c": "12",
+    "option_d": "14",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a unidade usada para medir energia no Sistema Internacional?",
+    "option_a": "Newton",
+    "option_b": "Joule",
+    "option_c": "Pascal",
+    "option_d": "Hertz",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Em que órgão do sistema digestório ocorre a maior parte da absorção dos nutrientes para o sangue?",
+    "option_a": "Esôfago",
+    "option_b": "Estômago",
+    "option_c": "Intestino delgado",
+    "option_d": "Intestino grosso",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual gás nobre é o segundo elemento mais abundante no Universo?",
+    "option_a": "Neônio",
+    "option_b": "Argônio",
+    "option_c": "Xenônio",
+    "option_d": "Hélio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da proteína presente nas hemácias que transporta oxigênio dos pulmões para os tecidos?",
+    "option_a": "Hemoglobina",
+    "option_b": "Miosina",
+    "option_c": "Colágeno",
+    "option_d": "Albumina",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual planeta do Sistema Solar possui o dia (período de rotação) mais curto, com menos de 10 horas?",
+    "option_a": "Marte",
+    "option_b": "Júpiter",
+    "option_c": "Terra",
+    "option_d": "Mercúrio",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a principal causa da acidez do suco gástrico no estômago humano?",
+    "option_a": "Ácido lático",
+    "option_b": "Ácido úrico",
+    "option_c": "Ácido clorídrico",
+    "option_d": "Ácido carbônico",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Como é chamada a divisão celular que gera duas células-filhas geneticamente idênticas à célula-mãe?",
+    "option_a": "Meiose",
+    "option_b": "Fecundação",
+    "option_c": "Mutação",
+    "option_d": "Mitose",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a frequência correspondente a 1 hertz (Hz)?",
+    "option_a": "Um ciclo por segundo",
+    "option_b": "Dez ciclos por minuto",
+    "option_c": "Cem ciclos por hora",
+    "option_d": "Um metro por segundo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual cientista foi a primeira pessoa a ganhar dois prêmios Nobel, sendo um em Física e outro em Química?",
+    "option_a": "Rosalind Franklin",
+    "option_b": "Marie Curie",
+    "option_c": "Lise Meitner",
+    "option_d": "Ada Lovelace",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o maior reservatório de água doce superficial líquida em extensão de bacia hidrográfica na América do Sul?",
+    "option_a": "Bacia do São Francisco",
+    "option_b": "Bacia do Paraná",
+    "option_c": "Bacia Amazônica",
+    "option_d": "Bacia do Tocantins",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o símbolo químico do sódio?",
+    "option_a": "So",
+    "option_b": "Sd",
+    "option_c": "S",
+    "option_d": "Na",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual tipo de espelho é utilizado em retrovisores externos de carros para ampliar o campo de visão?",
+    "option_a": "Espelho convexo",
+    "option_b": "Espelho côncavo",
+    "option_c": "Espelho plano",
+    "option_d": "Espelho parabólico",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual glândula endócrina localizada na base do pescoço produz hormônios que regulam o metabolismo?",
+    "option_a": "Hipófise",
+    "option_b": "Tireoide",
+    "option_c": "Suprarrenal",
+    "option_d": "Pineal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do processo ecológico em que bactérias convertem nitrogênio atmosférico em compostos aproveitáveis pelas plantas?",
+    "option_a": "Eutrofização",
+    "option_b": "Lixiviação",
+    "option_c": "Fixação de nitrogênio",
+    "option_d": "Desertificação",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual grande telescópio espacial infravermelho foi lançado em dezembro de 2021 pela NASA, ESA e CSA?",
+    "option_a": "Hubble",
+    "option_b": "Kepler",
+    "option_c": "Spitzer",
+    "option_d": "James Webb",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual grandeza física é medida em Pascal (Pa)?",
+    "option_a": "Pressão",
+    "option_b": "Velocidade",
+    "option_c": "Massa",
+    "option_d": "Carga elétrica",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome dado ao conjunto de cromossomos típicos de uma espécie, organizados por tamanho e forma?",
+    "option_a": "Fenótipo",
+    "option_b": "Cariótipo",
+    "option_c": "Alelo",
+    "option_d": "Códons",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual doença infecciosa causada por bactéria (Mycobacterium tuberculosis) afeta principalmente os pulmões?",
+    "option_a": "Malária",
+    "option_b": "Sarampo",
+    "option_c": "Tuberculose",
+    "option_d": "Poliomielite",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da ligação química caracterizada pelo compartilhamento de pares de elétrons entre átomos?",
+    "option_a": "Ligação iônica",
+    "option_b": "Ligação metálica",
+    "option_c": "Interação dipolo-induzido",
+    "option_d": "Ligação covalente",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Quantos pares de cromossomos possui normalmente uma célula somática humana?",
+    "option_a": "23 pares",
+    "option_b": "22 pares",
+    "option_c": "24 pares",
+    "option_d": "46 pares",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da estrela mais próxima da Terra depois do Sol?",
+    "option_a": "Betelgeuse",
+    "option_b": "Proxima Centauri",
+    "option_c": "Vega",
+    "option_d": "Rigel",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual vitamina é hidrossolúvel e essencial para o funcionamento do sistema nervoso e formação das hemácias, encontrada principalmente em alimentos de origem animal?",
+    "option_a": "Vitamina A",
+    "option_b": "Vitamina D",
+    "option_c": "Vitamina B12",
+    "option_d": "Vitamina K",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual princípio físico explica por que um navio de aço flutua na água?",
+    "option_a": "Princípio da Incerteza",
+    "option_b": "Princípio de Bernoulli",
+    "option_c": "Efeito Doppler",
+    "option_d": "Princípio de Arquimedes",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da enzima presente na saliva que inicia a digestão do amido na boca?",
+    "option_a": "Amilase salivar",
+    "option_b": "Pepsina",
+    "option_c": "Lipase pancreática",
+    "option_d": "Tripsina",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual elemento químico forma tanto o diamante quanto o grafite, em diferentes arranjos cristalinos?",
+    "option_a": "Silício",
+    "option_b": "Carbono",
+    "option_c": "Enxofre",
+    "option_d": "Boro",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Como são chamadas as plantas que produzem sementes protegidas dentro de frutos?",
+    "option_a": "Briófitas",
+    "option_b": "Pteridófitas",
+    "option_c": "Angiospermas",
+    "option_d": "Gimnospermas",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do fenômeno de enriquecimento excessivo de nutrientes em rios e lagos que provoca proliferação de algas e queda de oxigênio?",
+    "option_a": "Assoreamento",
+    "option_b": "Salinização",
+    "option_c": "Inversão térmica",
+    "option_d": "Eutrofização",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual parte do sistema nervoso é responsável principalmente pela coordenação motora e pelo equilíbrio?",
+    "option_a": "Cerebelo",
+    "option_b": "Medula espinhal",
+    "option_c": "Corpo caloso",
+    "option_d": "Tálamo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o ponto de fusão do gelo puro em graus Fahrenheit ao nível do mar?",
+    "option_a": "0 °F",
+    "option_b": "32 °F",
+    "option_c": "100 °F",
+    "option_d": "212 °F",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a maior lua do Sistema Solar, orbitando o planeta Júpiter?",
+    "option_a": "Titã",
+    "option_b": "Calisto",
+    "option_c": "Ganimedes",
+    "option_d": "Europa",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual composto químico tem fórmula CH4 e é o principal componente do gás natural e do biogás?",
+    "option_a": "Etano",
+    "option_b": "Propano",
+    "option_c": "Butano",
+    "option_d": "Metano",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual cientista brasileiro foi pioneiro na descoberta completa do ciclo de uma doença parasitária, identificando o agente, o vetor e os sintomas da doença que leva seu nome?",
+    "option_a": "Carlos Chagas",
+    "option_b": "Oswaldo Cruz",
+    "option_c": "Vital Brazil",
+    "option_d": "Adolfo Lutz",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a diferença básica entre um átomo neutro e um íon?",
+    "option_a": "O íon não possui núcleo",
+    "option_b": "O íon tem número desigual de prótons e elétrons",
+    "option_c": "O íon nunca tem nêutrons",
+    "option_d": "O íon tem massa igual a zero",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual tipo de onda é o som ao se propagar no ar?",
+    "option_a": "Onda eletromagnética",
+    "option_b": "Onda gravitacional",
+    "option_c": "Onda mecânica longitudinal",
+    "option_d": "Onda de matéria quântica",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual estrutura das folhas permite as trocas gasosas e a transpiração das plantas?",
+    "option_a": "Xilema",
+    "option_b": "Floema",
+    "option_c": "Coifa",
+    "option_d": "Estômato",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do osso localizado na parte anterior do joelho, popularmente chamado de rótula?",
+    "option_a": "Patela",
+    "option_b": "Fíbula",
+    "option_c": "Escápula",
+    "option_d": "Clavícula",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual planeta do Sistema Solar gira com o eixo inclinado quase paralelo ao plano de sua órbita (cerca de 98 graus)?",
+    "option_a": "Netuno",
+    "option_b": "Urano",
+    "option_c": "Saturno",
+    "option_d": "Vênus",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual processo biológico ocorre nas células musculares humanas durante esforço intenso com falta de oxigênio suficiente, produzindo ácido lático?",
+    "option_a": "Fotofosforilação",
+    "option_b": "Ciclo de Calvin",
+    "option_c": "Fermentação lática",
+    "option_d": "Hidrólise alcalina",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual metal alcalino reage vigorosamente com a água formando hidróxido de sódio e gás hidrogênio?",
+    "option_a": "Cobre",
+    "option_b": "Ouro",
+    "option_c": "Prata",
+    "option_d": "Sódio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual doença ocular ocorre quando o cristalino perde transparência progressivamente, deixando a visão embaçada?",
+    "option_a": "Catarata",
+    "option_b": "Daltonismo",
+    "option_c": "Estrabismo",
+    "option_d": "Astigmatismo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do efeito que altera a frequência percebida de uma onda sonora quando a fonte e o observador se movem um em relação ao outro?",
+    "option_a": "Efeito Fotoelétrico",
+    "option_b": "Efeito Doppler",
+    "option_c": "Efeito Estufa",
+    "option_d": "Efeito Joule",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Em ecologia, qual nível trófico é ocupado por plantas e algas fotossintetizantes em uma cadeia alimentar?",
+    "option_a": "Consumidores primários",
+    "option_b": "Decompositores",
+    "option_c": "Produtores",
+    "option_d": "Consumidores terciários",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o símbolo químico do chumbo?",
+    "option_a": "Ch",
+    "option_b": "Cb",
+    "option_c": "Cm",
+    "option_d": "Pb",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a principal função dos alvéolos pulmonares?",
+    "option_a": "Realizar a troca de gases entre o ar e o sangue",
+    "option_b": "Filtrar o sangue para formar urina",
+    "option_c": "Produzir células-tronco",
+    "option_d": "Armazenar glicogênio",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da região do Sistema Solar situada entre as órbitas de Marte e Júpiter?",
+    "option_a": "Nuvem de Oort",
+    "option_b": "Cinturão de Asteroides",
+    "option_c": "Cinturão de Kuiper",
+    "option_d": "Heliopausa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do processo de divisão celular que reduz o número de cromossomos à metade para formar gametas?",
+    "option_a": "Mitose",
+    "option_b": "Bipartição",
+    "option_c": "Meiose",
+    "option_d": "Gemulação",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual fenômeno físico explica o aquecimento de um fio elétrico quando uma corrente elétrica passa por ele?",
+    "option_a": "Efeito Tyndall",
+    "option_b": "Efeito Magnus",
+    "option_c": "Efeito Casimir",
+    "option_d": "Efeito Joule",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual vitamina tem deficiência associada ao escorbuto, doença que causa sangramento nas gengivas e fraqueza?",
+    "option_a": "Vitamina C",
+    "option_b": "Vitamina A",
+    "option_c": "Vitamina D",
+    "option_d": "Vitamina B6",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o principal gás responsável pela intensificação atual do aquecimento global por atividades humanas?",
+    "option_a": "Argônio",
+    "option_b": "Dióxido de carbono",
+    "option_c": "Hélio",
+    "option_d": "Neônio",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do composto formado quando um ácido reage com uma base em uma reação de neutralização típica (além de água)?",
+    "option_a": "Éster",
+    "option_b": "Peróxido",
+    "option_c": "Sal",
+    "option_d": "Álcool",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da estrutura celular responsável pela síntese de proteínas a partir do RNA mensageiro?",
+    "option_a": "Centríolo",
+    "option_b": "Peroxissomo",
+    "option_c": "Vacúolo",
+    "option_d": "Ribossomo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o único osso móvel do crânio humano adulto?",
+    "option_a": "Mandíbula",
+    "option_b": "Maxila",
+    "option_c": "Temporal",
+    "option_d": "Frontal",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual cientista propôs a seleção natural como principal mecanismo da evolução das espécies?",
+    "option_a": "Jean-Baptiste Lamarck",
+    "option_b": "Charles Darwin",
+    "option_c": "Louis Pasteur",
+    "option_d": "Lineu",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a unidade astronômica (UA) usada na astronomia?",
+    "option_a": "A distância percorrida pela luz em um ano",
+    "option_b": "O diâmetro da Via Láctea",
+    "option_c": "A distância média entre a Terra e o Sol",
+    "option_d": "O raio do planeta Júpiter",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual elemento químico é essencial na estrutura da tireoide para a produção de seus hormônios?",
+    "option_a": "Flúor",
+    "option_b": "Magnésio",
+    "option_c": "Bário",
+    "option_d": "Iodo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual tipo de lente óptica é mais espessa no centro do que nas bordas e converge raios de luz paralelos?",
+    "option_a": "Lente convergente",
+    "option_b": "Lente divergente",
+    "option_c": "Lente bicôncava",
+    "option_d": "Prisma plano",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do tecido vegetal responsável por conduzir água e sais minerais das raízes até as folhas?",
+    "option_a": "Floema",
+    "option_b": "Xilema",
+    "option_c": "Parênquima",
+    "option_d": "Esclerênquima",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual medicamento atua combatendo infecções causadas por bactérias, mas não tem efeito contra vírus?",
+    "option_a": "Antitérmico",
+    "option_b": "Anti-histamínico",
+    "option_c": "Antibiótico",
+    "option_d": "Analgésico",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da linha em uma tabela periódica que agrupa elementos com o mesmo número de camadas eletrônicas?",
+    "option_a": "Família",
+    "option_b": "Grupo",
+    "option_c": "Isótopo",
+    "option_d": "Período",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual partícula sem carga elétrica compõe o núcleo atômico junto com os prótons?",
+    "option_a": "Nêutron",
+    "option_b": "Elétron",
+    "option_c": "Pósitron",
+    "option_d": "Múon",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é a camada mais externa e fina da Terra sólida, onde vivem os seres vivos?",
+    "option_a": "Manto",
+    "option_b": "Crosta terrestre",
+    "option_c": "Núcleo externo",
+    "option_d": "Núcleo interno",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual animal é vetor intermediário clássico da esquistossomose, liberando larvas na água doce?",
+    "option_a": "Mosquito-palha",
+    "option_b": "Barbeiro",
+    "option_c": "Caramujo Biomphalaria",
+    "option_d": "Carrapato-estrela",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual grandeza física relaciona massa e volume de um material?",
+    "option_a": "Aceleração",
+    "option_b": "Potência",
+    "option_c": "Impulso",
+    "option_d": "Densidade",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do fenômeno em que um feixe de luz muda de direção ao passar obliquamente de um meio para outro com índice diferente?",
+    "option_a": "Refração",
+    "option_b": "Reflexão total",
+    "option_c": "Interferência",
+    "option_d": "Ressonância",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual base nitrogenada está presente no RNA, substituindo a timina encontrada no DNA?",
+    "option_a": "Adenina",
+    "option_b": "Uracila",
+    "option_c": "Citosina",
+    "option_d": "Guanina",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual foi a primeira sonda espacial humana a deixar a heliosfera e entrar no espaço interestelar?",
+    "option_a": "Pioneer 10",
+    "option_b": "New Horizons",
+    "option_c": "Voyager 1",
+    "option_d": "Cassini",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual ácido orgânico dá o cheiro e o sabor característicos ao vinagre?",
+    "option_a": "Ácido fórmico",
+    "option_b": "Ácido oxálico",
+    "option_c": "Ácido málico",
+    "option_d": "Ácido acético",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual região do olho humano contém os fotorreceptores chamados cones e bastonetes?",
+    "option_a": "Retina",
+    "option_b": "Córnea",
+    "option_c": "Esclera",
+    "option_d": "Pupila",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual bioma brasileiro é o segundo maior do país e é considerado uma savana com alta biodiversidade?",
+    "option_a": "Pampa",
+    "option_b": "Cerrado",
+    "option_c": "Pantanal",
+    "option_d": "Caatinga",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual aparelho médico registra a atividade elétrica do coração?",
+    "option_a": "Eletroencefalógrafo",
+    "option_b": "Tomógrafo",
+    "option_c": "Eletrocardiógrafo",
+    "option_d": "Espirômetro",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da força que se opõe ao movimento relativo entre duas superfícies em contato?",
+    "option_a": "Empuxo",
+    "option_b": "Tração",
+    "option_c": "Normal",
+    "option_d": "Atrito",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual gás é produzido em maior quantidade nos aterros sanitários pela decomposição anaeróbica da matéria orgânica?",
+    "option_a": "Metano",
+    "option_b": "Ozônio",
+    "option_c": "Argônio",
+    "option_d": "Hélio",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do grupo de elementos químicos da coluna 18 da tabela periódica, conhecidos por sua baixíssima reatividade?",
+    "option_a": "Halogênios",
+    "option_b": "Gases nobres",
+    "option_c": "Metais alcalinos",
+    "option_d": "Calcogênios",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual parte do encéfalo atua como principal centro integrador entre o sistema nervoso e o sistema endócrino, regulando sede, fome e temperatura?",
+    "option_a": "Ponte",
+    "option_b": "Bulbo",
+    "option_c": "Hipotálamo",
+    "option_d": "Cerebelo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Como é chamado o ponto na superfície da Terra diretamente acima do local onde ocorre um terremoto no subsolo?",
+    "option_a": "Hipocentro",
+    "option_b": "Dorsal",
+    "option_c": "Fossa oceânica",
+    "option_d": "Epicentro",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual doença genética altera a forma das hemácias para um formato de foice?",
+    "option_a": "Anemia falciforme",
+    "option_b": "Hemofilia",
+    "option_c": "Fenilcetonúria",
+    "option_d": "Fibrose cística",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual cientista publicou em 1869 uma das primeiras versões amplamente aceitas da tabela periódica dos elementos?",
+    "option_a": "Antoine Lavoisier",
+    "option_b": "Dmitri Mendeleev",
+    "option_c": "John Dalton",
+    "option_d": "Niels Bohr",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do movimento em que a Lua apresenta sempre a mesma face voltada para a Terra?",
+    "option_a": "Precessão lunar",
+    "option_b": "Nutação orbital",
+    "option_c": "Rotação sincronizada",
+    "option_d": "Efeito estilingue",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual tipo de energia potencial está armazenada em uma mola comprimida ou esticada?",
+    "option_a": "Energia potencial gravitacional",
+    "option_b": "Energia térmica",
+    "option_c": "Energia nuclear",
+    "option_d": "Energia potencial elástica",
+    "correct_option": "D"
+  }
+]

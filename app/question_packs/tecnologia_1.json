@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa desenvolveu o sistema operacional Windows?",
+    "option_a": "Microsoft",
+    "option_b": "Apple",
+    "option_c": "Google",
+    "option_d": "IBM",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do navegador de internet criado pelo Google?",
+    "option_a": "Firefox",
+    "option_b": "Chrome",
+    "option_c": "Safari",
+    "option_d": "Edge",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual atalho de teclado costuma ser usado no Windows para copiar um texto selecionado?",
+    "option_a": "Ctrl + V",
+    "option_b": "Ctrl + X",
+    "option_c": "Ctrl + C",
+    "option_d": "Ctrl + Z",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual rede social é famosa por vídeos curtos na vertical e pertence à empresa ByteDance?",
+    "option_a": "Instagram",
+    "option_b": "Snapchat",
+    "option_c": "Pinterest",
+    "option_d": "TikTok",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa fabrica o console PlayStation?",
+    "option_a": "Sony",
+    "option_b": "Nintendo",
+    "option_c": "Microsoft",
+    "option_d": "Sega",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do sistema operacional móvel desenvolvido pela Apple para o iPhone?",
+    "option_a": "Android",
+    "option_b": "iOS",
+    "option_c": "HarmonyOS",
+    "option_d": "Symbian",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "O que significa a sigla 'Wi-Fi' no uso cotidiano, associada a redes sem fio?",
+    "option_a": "Conexão por cabo de fibra óptica",
+    "option_b": "Conexão via satélite de longa distância",
+    "option_c": "Tecnologia de rede local sem fio",
+    "option_d": "Sistema de recarga sem fio para baterias",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual destas empresas foi cofundada por Steve Jobs, Steve Wozniak e Ronald Wayne?",
+    "option_a": "Dell",
+    "option_b": "Intel",
+    "option_c": "Oracle",
+    "option_d": "Apple",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Em um computador, qual componente é conhecido como o 'cérebro' responsável por processar instruções?",
+    "option_a": "Processador (CPU)",
+    "option_b": "Placa de som",
+    "option_c": "Fonte de alimentação",
+    "option_d": "Gabinete",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do aplicativo de mensagens instantâneas representado por um ícone verde com um telefone branco?",
+    "option_a": "Telegram",
+    "option_b": "WhatsApp",
+    "option_c": "Signal",
+    "option_d": "Discord",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual personagem é o mascote clássico da Nintendo?",
+    "option_a": "Sonic",
+    "option_b": "Crash Bandicoot",
+    "option_c": "Mario",
+    "option_d": "Kratos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual extensão de arquivo é tradicionalmente usada para documentos no formato PDF?",
+    "option_a": ".docx",
+    "option_b": ".xlsx",
+    "option_c": ".mp3",
+    "option_d": ".pdf",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual atalho no Windows é usado para desfazer a última ação realizada?",
+    "option_a": "Ctrl + Z",
+    "option_b": "Ctrl + A",
+    "option_c": "Ctrl + P",
+    "option_d": "Ctrl + S",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual plataforma de vídeos na internet pertence ao Google desde 2006?",
+    "option_a": "Vimeo",
+    "option_b": "YouTube",
+    "option_c": "Twitch",
+    "option_d": "Dailymotion",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a função principal de um antivírus no computador?",
+    "option_a": "Aumentar a resolução da tela",
+    "option_b": "Resfriar o processador",
+    "option_c": "Detectar e remover softwares maliciosos",
+    "option_d": "Compactar arquivos de áudio",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual serviço de inteligência artificial conversacional foi lançado pela OpenAI em novembro de 2022?",
+    "option_a": "Siri",
+    "option_b": "Alexa",
+    "option_c": "Cortana",
+    "option_d": "ChatGPT",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual conector padrão se tornou obrigatório na União Europeia para o carregamento de novos celulares?",
+    "option_a": "USB-C",
+    "option_b": "HDMI",
+    "option_c": "VGA",
+    "option_d": "PS/2",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Em informática, o que significa a sigla 'USB'?",
+    "option_a": "Unified System Backup",
+    "option_b": "Universal Serial Bus",
+    "option_c": "Ultra Speed Bandwidth",
+    "option_d": "User Storage Block",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual jogo eletrônico é famoso por permitir construir mundos usando blocos tridimensionais?",
+    "option_a": "Fortnite",
+    "option_b": "League of Legends",
+    "option_c": "Minecraft",
+    "option_d": "Counter-Strike",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Quem é um dos cofundadores da Microsoft?",
+    "option_a": "Mark Zuckerberg",
+    "option_b": "Jeff Bezos",
+    "option_c": "Larry Page",
+    "option_d": "Bill Gates",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual rede social profissional pertence à Microsoft e é usada para currículos e contatos de trabalho?",
+    "option_a": "LinkedIn",
+    "option_b": "Reddit",
+    "option_c": "Tumblr",
+    "option_d": "Threads",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Quantos bits existem em 1 byte?",
+    "option_a": "4 bits",
+    "option_b": "8 bits",
+    "option_c": "16 bits",
+    "option_d": "32 bits",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual assistente virtual por voz é usada nos alto-falantes inteligentes Echo, da Amazon?",
+    "option_a": "Siri",
+    "option_b": "Bixby",
+    "option_c": "Alexa",
+    "option_d": "Gemini",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa desenvolve o sistema operacional Android?",
+    "option_a": "Samsung",
+    "option_b": "Motorola",
+    "option_c": "Nokia",
+    "option_d": "Google",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do pequeno arquivo de texto salvo pelo navegador para lembrar preferências e logins em sites?",
+    "option_a": "Cookie",
+    "option_b": "Pixel",
+    "option_c": "Firewall",
+    "option_d": "Driver",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa produz a linha de placas de vídeo GeForce?",
+    "option_a": "Logitech",
+    "option_b": "NVIDIA",
+    "option_c": "Corsair",
+    "option_d": "Kingston",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a principal finalidade de um roteador doméstico?",
+    "option_a": "Imprimir documentos sem tinta",
+    "option_b": "Aumentar a memória RAM do computador",
+    "option_c": "Distribuir a conexão de internet entre dispositivos",
+    "option_d": "Editar vídeos em alta definição",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa lançou a linha de celulares Galaxy?",
+    "option_a": "Xiaomi",
+    "option_b": "LG",
+    "option_c": "Asus",
+    "option_d": "Samsung",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Em programação, o que significa a sigla 'HTML'?",
+    "option_a": "HyperText Markup Language",
+    "option_b": "High Transmission Machine Logic",
+    "option_c": "Home Tool Management Link",
+    "option_d": "Hardware Text Memory Layer",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual tecla do teclado geralmente cancela uma ação ou fecha menus em programas?",
+    "option_a": "Tab",
+    "option_b": "Esc",
+    "option_c": "Caps Lock",
+    "option_d": "Insert",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual serviço de streaming de música tem um ícone verde com três ondas pretas?",
+    "option_a": "Deezer",
+    "option_b": "Tidal",
+    "option_c": "Spotify",
+    "option_d": "SoundCloud",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual console da Nintendo é híbrido, podendo ser usado tanto ligado à TV quanto no modo portátil?",
+    "option_a": "Nintendo 64",
+    "option_b": "GameCube",
+    "option_c": "Wii U",
+    "option_d": "Nintendo Switch",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual sistema numérico utiliza apenas os dígitos 0 e 1 na computação?",
+    "option_a": "Binário",
+    "option_b": "Decimal",
+    "option_c": "Octal",
+    "option_d": "Romano",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual rede social foi originalmente criada por Mark Zuckerberg e colegas em Harvard em 2004?",
+    "option_a": "Instagram",
+    "option_b": "Facebook",
+    "option_c": "Twitter",
+    "option_d": "Orkut",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual destes dispositivos é usado principalmente para inserir texto em um computador?",
+    "option_a": "Monitor",
+    "option_b": "Caixa de som",
+    "option_c": "Teclado",
+    "option_d": "Webcam",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a cor tradicional do logotipo da loja de aplicativos App Store da Apple?",
+    "option_a": "Verde",
+    "option_b": "Amarela",
+    "option_c": "Vermelha",
+    "option_d": "Azul",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "O que significa a sigla 'URL'?",
+    "option_a": "Uniform Resource Locator",
+    "option_b": "Universal Radio Link",
+    "option_c": "User Registered Login",
+    "option_d": "Unified Routing Layer",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa criou o console Xbox?",
+    "option_a": "Sony",
+    "option_b": "Microsoft",
+    "option_c": "Valve",
+    "option_d": "Atari",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual formato de imagem é amplamente conhecido por suportar pequenas animações em loop na web?",
+    "option_a": "BMP",
+    "option_b": "RAW",
+    "option_c": "GIF",
+    "option_d": "TIFF",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do formato de código de barras bidimensional escaneado pela câmera do celular?",
+    "option_a": "NFC",
+    "option_b": "RFID",
+    "option_c": "PIN",
+    "option_d": "QR Code",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual atalho de teclado no Windows serve para colar o conteúdo copiado?",
+    "option_a": "Ctrl + V",
+    "option_b": "Ctrl + F",
+    "option_c": "Ctrl + N",
+    "option_d": "Ctrl + W",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual tipo de armazenamento é mais rápido que um HD mecânico tradicional por não ter partes móveis?",
+    "option_a": "Disquete",
+    "option_b": "SSD",
+    "option_c": "CD-ROM",
+    "option_d": "Fita magnética",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a linguagem de programação famosa por ter o nome inspirado no grupo de comédia Monty Python?",
+    "option_a": "Java",
+    "option_b": "Ruby",
+    "option_c": "Python",
+    "option_d": "Swift",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa é dona do Instagram e do WhatsApp?",
+    "option_a": "Alphabet",
+    "option_b": "Amazon",
+    "option_c": "X Corp",
+    "option_d": "Meta",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "O que é um 'smartphone'?",
+    "option_a": "Um telefone celular com recursos avançados de computação e internet",
+    "option_b": "Uma televisão conectada apenas à antena aberta",
+    "option_c": "Um teclado sem fio para jogos",
+    "option_d": "Um cabo de rede de alta velocidade",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual ferramenta da Microsoft é amplamente usada para criar planilhas eletrônicas?",
+    "option_a": "Word",
+    "option_b": "Excel",
+    "option_c": "PowerPoint",
+    "option_d": "Outlook",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da assistente virtual nativa dos aparelhos da Apple?",
+    "option_a": "Alexa",
+    "option_b": "Cortana",
+    "option_c": "Siri",
+    "option_d": "Bixby",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual tecnologia sem fio de curto alcance é muito usada para conectar fones de ouvido ao celular?",
+    "option_a": "Ethernet",
+    "option_b": "DisplayPort",
+    "option_c": "Thunderbolt",
+    "option_d": "Bluetooth",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a unidade de medida equivalente a aproximadamente mil milhões (ou 1024 megabytes em sistema binário) de bytes?",
+    "option_a": "Gigabyte",
+    "option_b": "Kilobyte",
+    "option_c": "Bit",
+    "option_d": "Hertz",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual golpe digital consiste em enganar a vítima por e-mail ou mensagem falsa para roubar senhas e dados bancários?",
+    "option_a": "Overclocking",
+    "option_b": "Phishing",
+    "option_c": "Streaming",
+    "option_d": "Rendering",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual navegador web vem instalado por padrão no Windows 11?",
+    "option_a": "Safari",
+    "option_b": "Opera",
+    "option_c": "Microsoft Edge",
+    "option_d": "Brave",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa desenvolveu o jogo Fortnite?",
+    "option_a": "Electronic Arts",
+    "option_b": "Ubisoft",
+    "option_c": "Activision",
+    "option_d": "Epic Games",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Em um endereço de e-mail, qual símbolo separa o nome do usuário do domínio?",
+    "option_a": "@",
+    "option_b": "#",
+    "option_c": "&",
+    "option_d": "%",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual destes programas é um sistema operacional de código aberto muito usado em servidores?",
+    "option_a": "macOS",
+    "option_b": "Linux",
+    "option_c": "Windows 10",
+    "option_d": "iPadOS",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a principal função da memória RAM em um computador?",
+    "option_a": "Guardar arquivos permanentemente mesmo sem energia",
+    "option_b": "Fornecer energia elétrica à placa-mãe",
+    "option_c": "Armazenar temporariamente dados e programas em uso",
+    "option_d": "Conectar o monitor à internet",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa fabrica os processadores das linhas Core i5, Core i7 e Core i9?",
+    "option_a": "AMD",
+    "option_b": "Qualcomm",
+    "option_c": "MediaTek",
+    "option_d": "Intel",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual plataforma é voltada principalmente para transmissões ao vivo de jogos eletrônicos?",
+    "option_a": "Twitch",
+    "option_b": "Flickr",
+    "option_c": "Behance",
+    "option_d": "SoundCloud",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do pequeno ponto luminoso que forma as imagens em uma tela digital?",
+    "option_a": "Vetor",
+    "option_b": "Pixel",
+    "option_c": "Byte",
+    "option_d": "Node",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "O que significa a sigla 'IA' no contexto da tecnologia?",
+    "option_a": "Internet Avançada",
+    "option_b": "Interface Automática",
+    "option_c": "Inteligência Artificial",
+    "option_d": "Informação Aberta",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa criou a loja digital de jogos para PC chamada Steam?",
+    "option_a": "Blizzard",
+    "option_b": "Riot Games",
+    "option_c": "Rockstar Games",
+    "option_d": "Valve",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual cabo transmite áudio e vídeo digitais em alta definição para TVs e monitores?",
+    "option_a": "HDMI",
+    "option_b": "RJ-45",
+    "option_c": "SATA",
+    "option_d": "P2",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da rede social que mudou seu nome de Twitter para uma única letra em 2023?",
+    "option_a": "Z",
+    "option_b": "X",
+    "option_c": "T",
+    "option_d": "Q",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual destes formatos de arquivo representa uma imagem compactada muito comum em fotografias?",
+    "option_a": ".wav",
+    "option_b": ".exe",
+    "option_c": ".jpg",
+    "option_d": ".csv",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a principal vantagem da autenticação em dois fatores (2FA)?",
+    "option_a": "Deixar a internet mais rápida",
+    "option_b": "Liberar espaço no disco rígido",
+    "option_c": "Melhorar a qualidade das fotos",
+    "option_d": "Adicionar uma camada extra de proteção além da senha",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa desenvolve a linha de computadores MacBook?",
+    "option_a": "Apple",
+    "option_b": "Lenovo",
+    "option_c": "HP",
+    "option_d": "Acer",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Em um navegador, para que serve a barra de favoritos?",
+    "option_a": "Apagar o histórico do computador",
+    "option_b": "Salvar atalhos para sites acessados com frequência",
+    "option_c": "Bloquear atualizações do sistema operacional",
+    "option_d": "Medir a temperatura do processador",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual animal aparece no logotipo oficial do sistema operacional Linux (o mascote Tux)?",
+    "option_a": "Raposa",
+    "option_b": "Coruja",
+    "option_c": "Pinguim",
+    "option_d": "Urso",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual jogo famoso de corrida da Nintendo traz Mario e outros personagens disputando corridas de kart?",
+    "option_a": "Super Smash Bros.",
+    "option_b": "Mario Party",
+    "option_c": "Mario Tennis",
+    "option_d": "Mario Kart",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "O que significa fazer um 'backup' de arquivos?",
+    "option_a": "Criar uma cópia de segurança dos dados",
+    "option_b": "Excluir arquivos antigos da lixeira",
+    "option_c": "Reduzir o brilho da tela",
+    "option_d": "Desligar o computador à força",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do serviço de armazenamento em nuvem oferecido pelo Google?",
+    "option_a": "iCloud",
+    "option_b": "Google Drive",
+    "option_c": "OneDrive",
+    "option_d": "Dropbox",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual destes periféricos permite digitalizar um documento em papel para o computador?",
+    "option_a": "Plotter",
+    "option_b": "Projetor",
+    "option_c": "Scanner",
+    "option_d": "Microfone",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa chinesa fabrica a famosa linha de smartphones Redmi?",
+    "option_a": "Huawei",
+    "option_b": "Oppo",
+    "option_c": "Realme",
+    "option_d": "Xiaomi",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Na internet, o que significa a sigla 'PDF'?",
+    "option_a": "Portable Document Format",
+    "option_b": "Public Data File",
+    "option_c": "Personal Digital Folder",
+    "option_d": "Printed Design Form",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual plataforma é usada mundialmente por programadores para hospedar códigos com controle de versão Git?",
+    "option_a": "Behance",
+    "option_b": "GitHub",
+    "option_c": "Canva",
+    "option_d": "Trello",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a cor principal do ícone padrão do navegador Safari da Apple?",
+    "option_a": "Laranja",
+    "option_b": "Roxo",
+    "option_c": "Azul",
+    "option_d": "Verde",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual destes NÃO é um navegador de internet?",
+    "option_a": "Mozilla Firefox",
+    "option_b": "Google Chrome",
+    "option_c": "Apple Safari",
+    "option_d": "Adobe Photoshop",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual tecnologia permite pagar aproximando o celular ou o cartão da maquininha?",
+    "option_a": "NFC",
+    "option_b": "FTP",
+    "option_c": "DNS",
+    "option_d": "BIOS",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual atalho de teclado no Windows permite localizar uma palavra dentro de uma página ou documento?",
+    "option_a": "Ctrl + L",
+    "option_b": "Ctrl + F",
+    "option_c": "Ctrl + R",
+    "option_d": "Ctrl + D",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual jogo da Riot Games é um dos maiores sucessos do gênero MOBA no mundo?",
+    "option_a": "Dota 2",
+    "option_b": "Apex Legends",
+    "option_c": "League of Legends",
+    "option_d": "Overwatch",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "O que é 'spam' no contexto de e-mails e mensagens?",
+    "option_a": "Um tipo de cabo de rede",
+    "option_b": "Um programa para editar fotos",
+    "option_c": "Um formato de vídeo em 4K",
+    "option_d": "Mensagens não solicitadas enviadas em massa",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa desenvolveu o modelo de inteligência artificial Gemini?",
+    "option_a": "Google",
+    "option_b": "Meta",
+    "option_c": "Anthropic",
+    "option_d": "xAI",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual comando no teclado geralmente é usado para alternar entre letras maiúsculas e minúsculas continuamente?",
+    "option_a": "Num Lock",
+    "option_b": "Caps Lock",
+    "option_c": "Scroll Lock",
+    "option_d": "Page Up",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do serviço de armazenamento em nuvem integrado aos produtos da Apple?",
+    "option_a": "OneDrive",
+    "option_b": "Mega",
+    "option_c": "iCloud",
+    "option_d": "Box",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa criou o clássico jogo Pac-Man, lançado em 1980?",
+    "option_a": "Konami",
+    "option_b": "Capcom",
+    "option_c": "Square Enix",
+    "option_d": "Namco",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual termo descreve um erro ou falha no código de um programa de computador?",
+    "option_a": "Bug",
+    "option_b": "Tag",
+    "option_c": "Prompt",
+    "option_d": "Widget",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a função do aplicativo Google Maps?",
+    "option_a": "Editar planilhas financeiras",
+    "option_b": "Fornecer mapas, rotas e navegação por GPS",
+    "option_c": "Comprimir arquivos em formato ZIP",
+    "option_d": "Criar apresentações de slides",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual parte do computador exibe visualmente as informações para o usuário?",
+    "option_a": "Mouse",
+    "option_b": "Placa de rede",
+    "option_c": "Monitor",
+    "option_d": "Cooler",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa é conhecida pelo aplicativo de videoconferências Zoom?",
+    "option_a": "Slack Technologies",
+    "option_b": "Cisco",
+    "option_c": "Atlassian",
+    "option_d": "Zoom Video Communications",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Em redes sociais, o que é uma 'hashtag'?",
+    "option_a": "Uma palavra-chave precedida pelo símbolo # para agrupar temas",
+    "option_b": "Um bloqueio permanente de conta",
+    "option_c": "Uma senha gerada automaticamente",
+    "option_d": "Um filtro de realidade aumentada",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do formato compactado mais comum para reunir vários arquivos em um só no Windows?",
+    "option_a": "MP4",
+    "option_b": "ZIP",
+    "option_c": "PNG",
+    "option_d": "TXT",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual inventor é amplamente creditado pela criação da World Wide Web (WWW)?",
+    "option_a": "Alan Turing",
+    "option_b": "Vint Cerf",
+    "option_c": "Tim Berners-Lee",
+    "option_d": "Linus Torvalds",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual aplicativo é muito utilizado por comunidades de jogadores para conversar por voz, vídeo e texto em servidores?",
+    "option_a": "Pinterest",
+    "option_b": "Waze",
+    "option_c": "Duolingo",
+    "option_d": "Discord",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é o significado da sigla 'PC' no mundo da informática?",
+    "option_a": "Personal Computer",
+    "option_b": "Public Connection",
+    "option_c": "Power Control",
+    "option_d": "Private Cloud",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual dispositivo converte documentos digitais em impressões físicas no papel?",
+    "option_a": "Roteador",
+    "option_b": "Impressora",
+    "option_c": "Webcam",
+    "option_d": "Pen drive",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual empresa fabrica a linha de consoles Nintendo DS e Wii?",
+    "option_a": "Sony",
+    "option_b": "Sega",
+    "option_c": "Nintendo",
+    "option_d": "Atari",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual prática ajuda a manter suas contas online mais seguras?",
+    "option_a": "Usar a mesma senha curta em todos os sites",
+    "option_b": "Compartilhar sua senha por e-mail",
+    "option_c": "Desativar atualizações de segurança",
+    "option_d": "Usar senhas longas, únicas e diferentes para cada serviço",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual é a unidade padrão para medir a capacidade de armazenamento maior que o Gigabyte (equivalente a cerca de mil Gigabytes)?",
+    "option_a": "Terabyte",
+    "option_b": "Megabyte",
+    "option_c": "Kilobyte",
+    "option_d": "Byte",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual rede social é focada em salvar e organizar imagens em painéis de inspiração?",
+    "option_a": "Reddit",
+    "option_b": "Pinterest",
+    "option_c": "Telegram",
+    "option_d": "Clubhouse",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "Qual botão ou símbolo no navegador serve para recarregar a página atual?",
+    "option_a": "Uma lupa",
+    "option_b": "Um cadeado",
+    "option_c": "Uma seta circular",
+    "option_d": "Uma estrela",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "O que o ícone de cadeado ao lado do endereço de um site no navegador normalmente indica?",
+    "option_a": "Que o site está fora do ar",
+    "option_b": "Que a página exige pagamento para abrir",
+    "option_c": "Que o download foi bloqueado",
+    "option_d": "Que a conexão usa criptografia HTTPS",
+    "correct_option": "D"
+  }
+]

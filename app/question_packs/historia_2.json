@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual movimento popular ocorrido no Rio de Janeiro em 1904 protestou contra a obrigatoriedade da imunização contra a varíola?",
+    "option_a": "Revolta da Chibata",
+    "option_b": "Revolta da Armada",
+    "option_c": "Revolta da Vacina",
+    "option_d": "Tenentismo",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quem liderou a Revolta da Chibata em 1910 contra os castigos físicos impostos aos marinheiros brasileiros?",
+    "option_a": "João Cândido Felisberto",
+    "option_b": "Luís Carlos Prestes",
+    "option_c": "Joaquim Nabuco",
+    "option_d": "Eduardo Wandenkolk",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual líder messiânico fundou o arraial de Canudos, no sertão da Bahia, destruído pelo Exército em 1897?",
+    "option_a": "Padre Cícero",
+    "option_b": "Monge José Maria",
+    "option_c": "Lampião",
+    "option_d": "Antônio Conselheiro",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em qual estado brasileiro teve início a Revolução Farroupilha, conflito que durou de 1835 a 1845?",
+    "option_a": "Santa Catarina",
+    "option_b": "Rio Grande do Sul",
+    "option_c": "Paraná",
+    "option_d": "São Paulo",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual revolta ocorrida em Salvador em 1798 contou com forte participação popular de artesãos, soldados e pessoas escravizadas?",
+    "option_a": "Conjuração Baiana",
+    "option_b": "Revolta de Beckman",
+    "option_c": "Revolução Pernambucana",
+    "option_d": "Guerra dos Mascates",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual tratado de 1750 substituiu a linha de Tordesilhas adotando o princípio do 'uti possidetis' para definir fronteiras na América do Sul?",
+    "option_a": "Tratado de Badajoz",
+    "option_b": "Tratado de Santo Ildefonso",
+    "option_c": "Tratado de Madri",
+    "option_d": "Tratado de El Pardo",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual lei brasileira de 1850 proibiu definitivamente o tráfico transatlântico de africanos escravizados para o Brasil?",
+    "option_a": "Lei do Ventre Livre",
+    "option_b": "Lei dos Sexagenários",
+    "option_c": "Lei Feijó",
+    "option_d": "Lei Eusébio de Queirós",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "O que determinava a Lei do Ventre Livre, promulgada no Brasil em 1871?",
+    "option_a": "A liberdade imediata de escravizados com mais de 60 anos",
+    "option_b": "A liberdade dos filhos de mulheres escravizadas nascidos a partir daquela data",
+    "option_c": "A proibição de venda de escravizados entre províncias",
+    "option_d": "A indenização obrigatória paga pela Coroa aos senhores de engenho",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quais dois estados dominavam a alternância de poder na chamada 'Política do Café com Leite' durante a Primeira República?",
+    "option_a": "São Paulo e Minas Gerais",
+    "option_b": "Rio de Janeiro e São Paulo",
+    "option_c": "Minas Gerais e Bahia",
+    "option_d": "São Paulo e Rio Grande do Sul",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em que ano ocorreu a Semana de Arte Moderna, no Theatro Municipal de São Paulo?",
+    "option_a": "1918",
+    "option_b": "1930",
+    "option_c": "1922",
+    "option_d": "1927",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Como ficou conhecido o regime ditatorial instaurado por Getúlio Vargas entre 1937 e 1945?",
+    "option_a": "República da Espada",
+    "option_b": "Governo Provisório",
+    "option_c": "República Populista",
+    "option_d": "Estado Novo",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Durante o governo de qual presidente foi fundada a Petrobras, em 1953, após a campanha 'O Petróleo é Nosso'?",
+    "option_a": "Eurico Gaspar Dutra",
+    "option_b": "Getúlio Vargas",
+    "option_c": "Juscelino Kubitschek",
+    "option_d": "João Goulart",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual ato decretado em dezembro de 1968 fechou o Congresso Nacional e suspendeu garantias constitucionais durante a ditadura militar?",
+    "option_a": "Ato Institucional nº 5 (AI-5)",
+    "option_b": "Ato Institucional nº 1 (AI-1)",
+    "option_c": "Ato Adicional de 1961",
+    "option_d": "Pacote de Abril",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual presidente brasileiro lançou o Plano de Metas sob o lema 'Cinquenta anos em cinco'?",
+    "option_a": "Jânio Quadros",
+    "option_b": "Getúlio Vargas",
+    "option_c": "Juscelino Kubitschek",
+    "option_d": "Ernesto Geisel",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quem governou o chamado 'Brasil Holandês' em Pernambuco entre 1637 e 1644?",
+    "option_a": "Hendrick Lonck",
+    "option_b": "Willem Usselinx",
+    "option_c": "Piet Hein",
+    "option_d": "Maurício de Nassau",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual acontecimento encerrou o Período Regencial no Brasil em julho de 1840?",
+    "option_a": "A Guerra do Paraguai",
+    "option_b": "O Golpe da Maioridade",
+    "option_c": "A Revolução Praieira",
+    "option_d": "A promulgação da Constituição de 1824",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual revolta regencial ocorrida entre 1835 e 1840 chegou a tomar o poder na província do Grão-Pará?",
+    "option_a": "Cabanagem",
+    "option_b": "Sabinada",
+    "option_c": "Balaiada",
+    "option_d": "Farroupilha",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual província foi palco da revolta conhecida como Sabinada, entre 1837 e 1838?",
+    "option_a": "Maranhão",
+    "option_b": "Pernambuco",
+    "option_c": "Bahia",
+    "option_d": "Ceará",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em qual província brasileira eclodiu a Balaiada entre 1838 e 1841?",
+    "option_a": "Alagoas",
+    "option_b": "Paraíba",
+    "option_c": "Sergipe",
+    "option_d": "Maranhão",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "A independência de qual país sul-americano resultou diretamente do desfecho da Guerra da Cisplatina em 1828?",
+    "option_a": "Paraguai",
+    "option_b": "Uruguai",
+    "option_c": "Bolívia",
+    "option_d": "Argentina",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em qual país europeu a Força Expedicionária Brasileira (FEB) combateu durante a Segunda Guerra Mundial?",
+    "option_a": "Itália",
+    "option_b": "França",
+    "option_c": "Grécia",
+    "option_d": "Noruega",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual tratado de 1903 garantiu a incorporação definitiva do território do Acre ao Brasil?",
+    "option_a": "Tratado de Ayacucho",
+    "option_b": "Tratado de Assunção",
+    "option_c": "Tratado de Petrópolis",
+    "option_d": "Tratado de Lisboa",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual diplomata brasileiro chefiou as negociações que consolidaram pacificamente grande parte das fronteiras do Brasil no início do século XX?",
+    "option_a": "Visconde de Mauá",
+    "option_b": "Duque de Caxias",
+    "option_c": "Rui Barbosa",
+    "option_d": "Barão do Rio Branco",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em que ano Portugal reconheceu formalmente a independência do Brasil pelo Tratado do Rio de Janeiro?",
+    "option_a": "1822",
+    "option_b": "1825",
+    "option_c": "1831",
+    "option_d": "1828",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual movimento político-militar de 1930 depôs o presidente Washington Luís e pôs fim à Primeira República?",
+    "option_a": "Revolução de 1930",
+    "option_b": "Revolta Paulista de 1924",
+    "option_c": "Levante dos 18 do Forte",
+    "option_d": "Intentona Integralista",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em que ano Constantinopla foi conquistada pelo Império Otomano, evento frequentemente usado para marcar o fim da Idade Média?",
+    "option_a": "1348",
+    "option_b": "1492",
+    "option_c": "1453",
+    "option_d": "1517",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quem deu início à Reforma Protestante ao publicar as 95 Teses na Alemanha em 1517?",
+    "option_a": "João Calvino",
+    "option_b": "Henrique VIII",
+    "option_c": "Ulrico Zuínglio",
+    "option_d": "Martinho Lutero",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual reunião eclesiástica realizada entre 1545 e 1563 foi o principal marco da Contrarreforma da Igreja Católica?",
+    "option_a": "Concílio de Niceia",
+    "option_b": "Concílio de Trento",
+    "option_c": "Concílio de Latrão",
+    "option_d": "Concílio de Constança",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quais duas monarquias europeias se enfrentaram na Guerra dos Cem Anos entre 1337 e 1453?",
+    "option_a": "Inglaterra e França",
+    "option_b": "Espanha e Portugal",
+    "option_c": "Áustria e Prússia",
+    "option_d": "Rússia e Suécia",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Contra qual potência do Norte da África a República Romana lutou nas três Guerras Púnicas?",
+    "option_a": "Numídia",
+    "option_b": "Egito",
+    "option_c": "Cartago",
+    "option_d": "Macedônia",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual general cartaginês atravessou os Alpes com elefantes de guerra para invadir a península Itálica durante a Segunda Guerra Púnica?",
+    "option_a": "Asdrúbal",
+    "option_b": "Amílcar Barca",
+    "option_c": "Cipião, o Africano",
+    "option_d": "Aníbal Barca",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual famoso conjunto de leis babilônicas da Antiguidade é conhecido pela aplicação da Lei de Talião ('olho por olho, dente por dente')?",
+    "option_a": "Código de Justiniano",
+    "option_b": "Código de Hamurabi",
+    "option_c": "Leis de Sólon",
+    "option_d": "Éditos de Ashoka",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual sistema de escrita gravado com estiletes em tábuas de argila foi desenvolvido pelos sumérios na Mesopotâmia?",
+    "option_a": "Escrita cuneiforme",
+    "option_b": "Escrita linear B",
+    "option_c": "Escrita demótica",
+    "option_d": "Escrita sânscrita",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual povo antigo do Mediterrâneo destacou-se pelo comércio marítimo e pela criação de um alfabeto puramente fonético de 22 letras?",
+    "option_a": "Hititas",
+    "option_b": "Assírios",
+    "option_c": "Fenícios",
+    "option_d": "Etruscos",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quem fundou o Império Persa Aquemênida no século VI a.C., conquistando a Média, a Lídia e a Babilônia?",
+    "option_a": "Xerxes I",
+    "option_b": "Cambises II",
+    "option_c": "Artaxerxes I",
+    "option_d": "Ciro, o Grande",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual batalha de 490 a.C. resultou na vitória dos gregos sobre o exército persa de Dario I e inspirou o nome de uma prova olímpica?",
+    "option_a": "Batalha de Salamina",
+    "option_b": "Batalha de Maratona",
+    "option_c": "Batalha das Termópilas",
+    "option_d": "Batalha de Plateias",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Como a historiografia moderna denomina o Império Romano do Oriente que sobreviveu por cerca de mil anos após a queda de Roma em 476?",
+    "option_a": "Império Bizantino",
+    "option_b": "Império Seljúcida",
+    "option_c": "Sacro Império Romano",
+    "option_d": "Império Sassânida",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual imperador bizantino do século VI promoveu a compilação do 'Corpus Juris Civilis' e a construção da Basílica de Santa Sofia?",
+    "option_a": "Constantino I",
+    "option_b": "Heráclio",
+    "option_c": "Justiniano I",
+    "option_d": "Basílio II",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual governante unificou a China em 221 a.C., tornou-se o primeiro imperador e ordenou a construção do Exército de Terracota?",
+    "option_a": "Wu Zetian",
+    "option_b": "Kublai Khan",
+    "option_c": "Liu Bang",
+    "option_d": "Qin Shi Huang",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quem unificou as tribos nômades das estepes da Ásia Central no início do século XIII e fundou o Império Mongol?",
+    "option_a": "Tamerlão",
+    "option_b": "Genghis Khan",
+    "option_c": "Átila, o Huno",
+    "option_d": "Batu Khan",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Sob o reinado de qual sultão o Império Otomano atingiu seu auge territorial, cultural e legislativo no século XVI?",
+    "option_a": "Solimão, o Magnífico",
+    "option_b": "Osman I",
+    "option_c": "Bayezid I",
+    "option_d": "Murad IV",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual guerra civil dinástica inglesa do século XV opôs as casas nobres de Lancaster e York?",
+    "option_a": "Guerra Civil Inglesa",
+    "option_b": "Guerra dos Sete Anos",
+    "option_c": "Guerra das Duas Rosas",
+    "option_d": "Guerra dos Nove Anos",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual evento de 1688 consolidou a monarquia constitucional e a supremacia do Parlamento na Inglaterra?",
+    "option_a": "Revolução Puritana",
+    "option_b": "Revolta dos Camponeses",
+    "option_c": "Restauração Stuart",
+    "option_d": "Revolução Gloriosa",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual monarca francês, símbolo máximo do absolutismo europeu, ficou conhecido como o 'Rei Sol'?",
+    "option_a": "Luís XIII",
+    "option_b": "Luís XIV",
+    "option_c": "Luís XVI",
+    "option_d": "Francisco I",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual tratado assinado em 1919 responsabilizou a Alemanha pela Primeira Guerra Mundial e impôs severas reparações econômicas e territoriais?",
+    "option_a": "Tratado de Versalhes",
+    "option_b": "Tratado de Brest-Litovsk",
+    "option_c": "Pacto de Locarno",
+    "option_d": "Tratado de Saint-Germain",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "O assassinato de qual herdeiro do trono austro-húngaro, em Sarajevo em 1914, desencadeou a Primeira Guerra Mundial?",
+    "option_a": "Guilherme II",
+    "option_b": "Nicolau II",
+    "option_c": "Francisco Ferdinando",
+    "option_d": "Carlos I",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual evento econômico ocorrido em outubro de 1929 deu início à Grande Depressão mundial?",
+    "option_a": "Fim do Padrão-Ouro britânico",
+    "option_b": "Hiperinflação da República de Weimar",
+    "option_c": "Crise do Petróleo",
+    "option_d": "Quebra da Bolsa de Valores de Nova York",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Como se chamou o conjunto de programas de intervenção estatal lançado por Franklin D. Roosevelt para combater a Grande Depressão?",
+    "option_a": "Plano Marshall",
+    "option_b": "New Deal",
+    "option_c": "Fair Deal",
+    "option_d": "Grande Sociedade",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual general liderou as forças nacionalistas na Guerra Civil Espanhola (1936–1939) e governou a Espanha até 1975?",
+    "option_a": "Francisco Franco",
+    "option_b": "António de Oliveira Salazar",
+    "option_c": "Miguel Primo de Rivera",
+    "option_d": "Benito Mussolini",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual batalha travada entre 1942 e 1943 marcou a grande virada soviética contra a Alemanha nazista na Frente Oriental?",
+    "option_a": "Batalha de Kursk",
+    "option_b": "Cerco de Leningrado",
+    "option_c": "Batalha de Stalingrado",
+    "option_d": "Batalha de El Alamein",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em qual conferência de fevereiro de 1945 Churchill, Roosevelt e Stálin discutiram a divisão da Alemanha e a criação da ONU?",
+    "option_a": "Conferência de Teerã",
+    "option_b": "Conferência de Munique",
+    "option_c": "Conferência de Bretton Woods",
+    "option_d": "Conferência de Yalta",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Como ficou conhecido o plano dos Estados Unidos que financiou a reconstrução econômica da Europa Ocidental após a Segunda Guerra Mundial?",
+    "option_a": "Plano Molotov",
+    "option_b": "Plano Marshall",
+    "option_c": "Aliança para o Progresso",
+    "option_d": "Acordo de Schengen",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual doutrina anunciada em 1947 estabeleceu a política americana de contenção do avanço soviético no mundo?",
+    "option_a": "Doutrina Truman",
+    "option_b": "Doutrina Monroe",
+    "option_c": "Doutrina Eisenhower",
+    "option_d": "Doutrina Brejnev",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em que ano ocorreu a Crise dos Mísseis de Cuba, levando EUA e URSS à iminência de um conflito nuclear?",
+    "option_a": "1959",
+    "option_b": "1968",
+    "option_c": "1962",
+    "option_d": "1956",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Ao longo de qual paralelo geográfico a Península da Coreia foi dividida após a Guerra da Coreia (1950–1953)?",
+    "option_a": "Paralelo 17",
+    "option_b": "Paralelo 45",
+    "option_c": "Paralelo 23",
+    "option_d": "Paralelo 38",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual evento de abril de 1975 marcou o fim definitivo da Guerra do Vietnã e a reunificação do país sob regime comunista?",
+    "option_a": "Ofensiva do Tet",
+    "option_b": "Queda de Saigon",
+    "option_c": "Batalha de Dien Bien Phu",
+    "option_d": "Incidente do Golfo de Tonquim",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual conferência realizada na Indonésia em 1955 reuniu países asiáticos e africanos e impulsionou o Movimento dos Países Não Alinhados?",
+    "option_a": "Conferência de Bandung",
+    "option_b": "Conferência de Genebra",
+    "option_c": "Conferência do Cairo",
+    "option_d": "Conferência de Potsdam",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em que ano a Índia conquistou sua independência do Império Britânico, acompanhada pela criação do Paquistão?",
+    "option_a": "1945",
+    "option_b": "1950",
+    "option_c": "1947",
+    "option_d": "1954",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em qual país vigorou oficialmente, entre 1948 e o início da década de 1990, o regime de segregação racial conhecido como apartheid?",
+    "option_a": "Rodésia",
+    "option_b": "Quênia",
+    "option_c": "Angola",
+    "option_d": "África do Sul",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual movimento reformista ocorrido na Tchecoslováquia em 1968 foi reprimido pela invasão de tropas do Pacto de Varsóvia?",
+    "option_a": "Revolução de Veludo",
+    "option_b": "Primavera de Praga",
+    "option_c": "Revolução Húngara",
+    "option_d": "Movimento Solidariedade",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quais foram as duas políticas de reforma econômica e transparência política lançadas por Mikhail Gorbachev na URSS nos anos 1980?",
+    "option_a": "Perestroika e Glasnost",
+    "option_b": "NEP e Komsomol",
+    "option_c": "Planos Quinquenais e Detente",
+    "option_d": "Ostpolitik e Solidarność",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual período iniciado em 1868 transformou o Japão de um país feudal isolado em uma potência industrial moderna?",
+    "option_a": "Xogunato Tokugawa",
+    "option_b": "Período Heian",
+    "option_c": "Era Meiji",
+    "option_d": "Era Taisho",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual conflito iniciado em 1910 derrubou a longa ditadura de Porfirio Díaz e contou com líderes camponeses como Emiliano Zapata e Pancho Villa?",
+    "option_a": "Guerra Cristera",
+    "option_b": "Guerra dos Mil Dias",
+    "option_c": "Revolução Sandinista",
+    "option_d": "Revolução Mexicana",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual foi o primeiro país da América Latina e o primeiro do mundo liderado por ex-escravizados a conquistar a independência, em 1804?",
+    "option_a": "República Dominicana",
+    "option_b": "Haiti",
+    "option_c": "Jamaica",
+    "option_d": "Cuba",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual líder venezuelano comandou campanhas decisivas pela independência da Venezuela, Colômbia, Equador, Peru e Bolívia?",
+    "option_a": "Simón Bolívar",
+    "option_b": "Bernardo O'Higgins",
+    "option_c": "Antonio José de Sucre",
+    "option_d": "José Martí",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Como ficou conhecida a rebelião nacionalista chinesa ocorrida entre 1899 e 1901 contra a presença imperialista estrangeira e missões cristãs?",
+    "option_a": "Rebelião Taiping",
+    "option_b": "Revolta dos Turbantes Amarelos",
+    "option_c": "Revolta dos Boxers",
+    "option_d": "Movimento Quatro de Maio",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual conflito do século XIX entre a China Qing e o Reino Unido culminou no Tratado de Nanquim e na cessão da ilha de Hong Kong?",
+    "option_a": "Guerra Sino-Japonesa",
+    "option_b": "Revolta de Nian",
+    "option_c": "Guerra dos Três Reinos",
+    "option_d": "Primeira Guerra do Ópio",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual governante do Império do Mali no século XIV ficou célebre por sua imensa riqueza em ouro e por impulsionar o centro de estudos de Timbuktu?",
+    "option_a": "Sundiata Keita",
+    "option_b": "Mansa Musa",
+    "option_c": "Askia Maomé",
+    "option_d": "Shaka Zulu",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "O que marcou o Grande Cisma do Oriente, ocorrido no ano de 1054?",
+    "option_a": "A divisão entre a Igreja Católica Romana e a Igreja Ortodoxa",
+    "option_b": "A transferência do papado de Roma para Avignon",
+    "option_c": "A separação da Igreja Anglicana",
+    "option_d": "O surgimento do protestantismo luterano",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual tratado de 843 dividiu o Império Carolíngio em três reinos entre os netos de Carlos Magno?",
+    "option_a": "Tratado de Mersen",
+    "option_b": "Paz de Augsburgo",
+    "option_c": "Tratado de Verdun",
+    "option_d": "Concordata de Worms",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual rei dos francos foi coroado Imperador dos Romanos pelo Papa Leão III no dia de Natal do ano 800?",
+    "option_a": "Clóvis I",
+    "option_b": "Pepino, o Breve",
+    "option_c": "Carlos Martel",
+    "option_d": "Carlos Magno",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "A conquista de qual reino mouro, em 1492, encerrou o longo processo da Reconquista Cristã na Península Ibérica?",
+    "option_a": "Córdoba",
+    "option_b": "Granada",
+    "option_c": "Toledo",
+    "option_d": "Sevilha",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em qual batalha de junho de 1815 Napoleão Bonaparte sofreu sua derrota definitiva diante das forças britânicas e prussianas?",
+    "option_a": "Batalha de Waterloo",
+    "option_b": "Batalha de Austerlitz",
+    "option_c": "Batalha de Trafalgar",
+    "option_d": "Batalha de Leipzig",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual conferência diplomática realizada entre 1814 e 1815 redesenhou o mapa da Europa após a queda de Napoleão, buscando restaurar as monarquias?",
+    "option_a": "Conferência de Potsdam",
+    "option_b": "Congresso de Paris",
+    "option_c": "Congresso de Viena",
+    "option_d": "Liga dos Três Imperadores",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Como ficou conhecida a onda de revoluções liberais, democráticas e nacionalistas que varreu diversos países europeus em 1848?",
+    "option_a": "Restauração Francesa",
+    "option_b": "Grande Terror",
+    "option_c": "Belle Époque",
+    "option_d": "Primavera dos Povos",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual líder revolucionário italiano comandou a 'Expedição dos Mil' (Camisas Vermelhas) durante o processo de unificação da Itália?",
+    "option_a": "Vítor Emanuel II",
+    "option_b": "Giuseppe Garibaldi",
+    "option_c": "Camillo Benso, Conde de Cavour",
+    "option_d": "Giuseppe Mazzini",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual estadista prussiano, conhecido como o 'Chanceler de Ferro', conduziu a unificação da Alemanha em 1871?",
+    "option_a": "Otto von Bismarck",
+    "option_b": "Helmuth von Moltke",
+    "option_c": "Guilherme I",
+    "option_d": "Frederico II",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual experiência revolucionária operária governou brevemente a capital francesa entre março e maio de 1871?",
+    "option_a": "Frente Popular",
+    "option_b": "Diretório Francês",
+    "option_c": "Comuna de Paris",
+    "option_d": "Convenção Jacobina",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual conferência realizada entre 1884 e 1885 formalizou as regras para a partilha colonial da África entre as potências europeias?",
+    "option_a": "Conferência de Genebra",
+    "option_b": "Conferência de Haia",
+    "option_c": "Conferência de Londres",
+    "option_d": "Conferência de Berlim",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quais fontes de energia e setores industriais caracterizaram principalmente a Segunda Revolução Industrial na segunda metade do século XIX?",
+    "option_a": "Carvão mineral, ferro fundido e máquina a vapor",
+    "option_b": "Eletricidade, petróleo, aço e indústria química",
+    "option_c": "Energia hidráulica, tecelagem artesanal e madeira",
+    "option_d": "Energia nuclear, microeletrônica e biotecnologia",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual aliança militar liderada pela União Soviética foi criada em 1955 em resposta ao rearmamento da Alemanha Ocidental na OTAN?",
+    "option_a": "Pacto de Varsóvia",
+    "option_b": "Comecon",
+    "option_c": "Kominform",
+    "option_d": "Tratado de Amizade Sino-Soviético",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual revolução ocorrida em 1911 na China pôs fim a mais de dois mil anos de regime imperial ao derrubar a dinastia Qing?",
+    "option_a": "Revolução Cultural",
+    "option_b": "Grande Salto Adiante",
+    "option_c": "Revolução Xinhai",
+    "option_d": "Longa Marcha",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual conjunto de tratados assinados em 1713 encerrou a Guerra da Sucessão Espanhola e redefiniu o equilíbrio de poder na Europa?",
+    "option_a": "Paz de Augsburgo",
+    "option_b": "Tratado de Ryswick",
+    "option_c": "Tratado de Aix-la-Chapelle",
+    "option_d": "Tratado de Utrecht",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Em qual batalha de 732 o líder franco Carlos Martel deteve o avanço dos exércitos muçulmanos na Europa Ocidental?",
+    "option_a": "Batalha de Adrianópolis",
+    "option_b": "Batalha de Poitiers",
+    "option_c": "Batalha de Hastings",
+    "option_d": "Batalha de Las Navas de Tolosa",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Como é chamada a migração do profeta Maomé de Meca para Medina em 622, que marca o início do calendário islâmico?",
+    "option_a": "Hégira",
+    "option_b": "Jihad",
+    "option_c": "Zakat",
+    "option_d": "Ramadã",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "De qual dinastia helenística fundada após a morte de Alexandre, o Grande, fazia parte a rainha Cleópatra VII?",
+    "option_a": "Dinastia Selêucida",
+    "option_b": "Dinastia Antigónida",
+    "option_c": "Dinastia Ptolemaica",
+    "option_d": "Dinastia Aquemênida",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual instituição de saber do mundo antigo, ligada ao Museu, abrigava centenas de milhares de rolos de papiro no Egito helenístico?",
+    "option_a": "Academia de Platão",
+    "option_b": "Liceu de Aristóteles",
+    "option_c": "Biblioteca de Nínive",
+    "option_d": "Biblioteca de Alexandria",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual guerra ocorrida entre 431 a.C. e 404 a.C. opôs a Liga de Delos, liderada por Atenas, e a Liga do Peloponeso, liderada por Esparta?",
+    "option_a": "Guerras Médicas",
+    "option_b": "Guerra do Peloponeso",
+    "option_c": "Guerra de Corinto",
+    "option_d": "Guerra Social",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual foi a primeira grande compilação escrita de leis da República Romana, elaborada por volta de 450 a.C.?",
+    "option_a": "Lei das Doze Tábuas",
+    "option_b": "Lei Licínia-Sêxtia",
+    "option_c": "Édito de Caracala",
+    "option_d": "Lex Hortensia",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Além de Júlio César e Pompeu, quem completava o Primeiro Triunvirato formado em Roma em 60 a.C.?",
+    "option_a": "Lépido",
+    "option_b": "Cícero",
+    "option_c": "Marco Licínio Crasso",
+    "option_d": "Catão, o Jovem",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quais irmãos romanos, no cargo de tribunos da plebe no século II a.C., propuseram reformas agrárias e distribuição de terras públicas?",
+    "option_a": "Irmãos Cipião",
+    "option_b": "Irmãos Rômulo e Remo",
+    "option_c": "Irmãos Flávio",
+    "option_d": "Irmãos Graco",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Como se chamava o sistema de cordões coloridos com nós utilizado pelos incas para registros numéricos e administração do império?",
+    "option_a": "Códice",
+    "option_b": "Quipu",
+    "option_c": "Chinampa",
+    "option_d": "Mita",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Quem liderou a Revolta de Vila Rica em 1720 contra a criação das Casas de Fundição na capitania de Minas Gerais?",
+    "option_a": "Felipe dos Santos",
+    "option_b": "Manuel Beckman",
+    "option_c": "Bento Manuel Ribeiro",
+    "option_d": "Domingos Jorge Velho",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual conflito colonial ocorrido entre 1710 e 1711 em Pernambuco opôs os senhores de engenho de Olinda aos comerciantes de Recife?",
+    "option_a": "Guerra dos Emboabas",
+    "option_b": "Revolta de Beckman",
+    "option_c": "Guerra dos Mascates",
+    "option_d": "Revolução Pernambucana",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual conflito ocorrido entre 1707 e 1709 envolveu bandeirantes paulistas e forasteiros pela posse das minas de ouro em Minas Gerais?",
+    "option_a": "Guerra Guaranítica",
+    "option_b": "Guerra dos Bárbaros",
+    "option_c": "Revolta de Filipe dos Santos",
+    "option_d": "Guerra dos Emboabas",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual guerra ocorrida entre 1754 e 1756 resultou da resistência indígena à entrega dos Sete Povos das Missões a Portugal?",
+    "option_a": "Guerra do Contestado",
+    "option_b": "Guerra Guaranítica",
+    "option_c": "Guerra do Acre",
+    "option_d": "Guerra da Tríplice Aliança",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual medida aduaneira de 1844 elevou as tarifas de importação no Brasil imperial, estimulando a implantação das primeiras fábricas?",
+    "option_a": "Tarifa Alves Branco",
+    "option_b": "Bill Aberdeen",
+    "option_c": "Lei de Terras",
+    "option_d": "Abertura dos Portos",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Como ficou conhecida a crise financeira e especulativa provocada pela política de emissão monetária de Rui Barbosa nos primeiros anos da República?",
+    "option_a": "Funding Loan",
+    "option_b": "Convênio de Taubaté",
+    "option_c": "Encilhamento",
+    "option_d": "Queima do Café",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual movimento tenentista marchou cerca de 25 mil quilômetros pelo interior do Brasil entre 1925 e 1927 em oposição à República Velha?",
+    "option_a": "Revolta Paulista de 1924",
+    "option_b": "Revolta dos 18 do Forte",
+    "option_c": "Aliança Nacional Libertadora",
+    "option_d": "Coluna Prestes",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual lei sancionada em agosto de 1979 durante o governo Figueiredo permitiu o retorno de exilados políticos e perdoou crimes conexos da ditadura?",
+    "option_a": "Lei Falcão",
+    "option_b": "Lei da Anistia",
+    "option_c": "Lei de Segurança Nacional",
+    "option_d": "Emenda Dante de Oliveira",
+    "correct_option": "B"
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem comandou a expedição portuguesa que chegou ao litoral do Brasil em abril de 1500?",
+    "option_a": "Pedro Álvares Cabral",
+    "option_b": "Vasco da Gama",
+    "option_c": "Bartolomeu Dias",
+    "option_d": "Martim Afonso de Sousa",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano foi proclamada a República no Brasil?",
+    "option_a": "1822",
+    "option_b": "1889",
+    "option_c": "1888",
+    "option_d": "1930",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem assinou a Lei Áurea, abolindo oficialmente a escravidão no Brasil em 1888?",
+    "option_a": "Dom Pedro II",
+    "option_b": "Marechal Deodoro da Fonseca",
+    "option_c": "Princesa Isabel",
+    "option_d": "José Bonifácio",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual personagem histórico ficou conhecido como Tiradentes e foi executado em 1792 pela Inconfidência Mineira?",
+    "option_a": "Tomás Antônio Gonzaga",
+    "option_b": "Cláudio Manuel da Costa",
+    "option_c": "Felipe dos Santos",
+    "option_d": "Joaquim José da Silva Xavier",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem foi o primeiro presidente da República do Brasil?",
+    "option_a": "Marechal Deodoro da Fonseca",
+    "option_b": "Floriano Peixoto",
+    "option_c": "Prudente de Morais",
+    "option_d": "Campos Sales",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem foi o primeiro presidente eleito por voto direto no Brasil após o fim da ditadura militar em 1985?",
+    "option_a": "Tancredo Neves",
+    "option_b": "Fernando Collor de Mello",
+    "option_c": "José Sarney",
+    "option_d": "Itamar Franco",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano Brasília foi inaugurada como a nova capital do Brasil?",
+    "option_a": "1954",
+    "option_b": "1964",
+    "option_c": "1960",
+    "option_d": "1958",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual presidente brasileiro promulgou a Consolidação das Leis do Trabalho (CLT) em 1943?",
+    "option_a": "Juscelino Kubitschek",
+    "option_b": "Eurico Gaspar Dutra",
+    "option_c": "João Goulart",
+    "option_d": "Getúlio Vargas",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual navegador genovês liderou a expedição patrocinada pela Espanha que chegou à América em 1492?",
+    "option_a": "Cristóvão Colombo",
+    "option_b": "Américo Vespúcio",
+    "option_c": "Fernão de Magalhães",
+    "option_d": "Vasco Núñez de Balboa",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual civilização antiga construiu as grandes pirâmides de Gizé?",
+    "option_a": "Mesopotâmica",
+    "option_b": "Egípcia",
+    "option_c": "Assíria",
+    "option_d": "Fenícia",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual líder romano deu origem ao nome do mês de julho?",
+    "option_a": "Marco Antônio",
+    "option_b": "Nero",
+    "option_c": "Júlio César",
+    "option_d": "Otávio Augusto",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em qual país europeu teve início a Revolução Industrial no século XVIII?",
+    "option_a": "França",
+    "option_b": "Alemanha",
+    "option_c": "Holanda",
+    "option_d": "Inglaterra",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "A Queda da Bastilha, em 14 de julho de 1789, marcou o início de qual evento histórico?",
+    "option_a": "Revolução Francesa",
+    "option_b": "Revolução Russa",
+    "option_c": "Guerra dos Cem Anos",
+    "option_d": "Comuna de Paris",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual general francês se coroou imperador em 1804 e foi derrotado em definitivo na Batalha de Waterloo?",
+    "option_a": "Luís XIV",
+    "option_b": "Napoleão Bonaparte",
+    "option_c": "Charles de Gaulle",
+    "option_d": "Maximilien de Robespierre",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano ocorreu a queda do Muro de Berlim?",
+    "option_a": "1979",
+    "option_b": "1991",
+    "option_c": "1989",
+    "option_d": "1985",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Como ficou conhecido o conflito geopolítico e ideológico entre Estados Unidos e União Soviética após a Segunda Guerra Mundial?",
+    "option_a": "Guerra dos Trinta Anos",
+    "option_b": "Bipolaridade de Versalhes",
+    "option_c": "Conflito do Atlântico",
+    "option_d": "Guerra Fria",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual cidade japonesa foi atingida pela primeira bomba atômica lançada em guerra, em agosto de 1945?",
+    "option_a": "Hiroshima",
+    "option_b": "Nagasaki",
+    "option_c": "Tóquio",
+    "option_d": "Kyoto",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano terminou oficialmente a Segunda Guerra Mundial?",
+    "option_a": "1943",
+    "option_b": "1945",
+    "option_c": "1944",
+    "option_d": "1946",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual país asiático construiu uma grande muralha ao longo de séculos para proteger suas fronteiras ao norte?",
+    "option_a": "Japão",
+    "option_b": "Coreia",
+    "option_c": "China",
+    "option_d": "Mongólia",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em qual civilização antiga surgiram os primeiros Jogos Olímpicos registrados?",
+    "option_a": "Romana",
+    "option_b": "Egípcia",
+    "option_c": "Persa",
+    "option_d": "Grega",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual líder do movimento pelos direitos civis nos Estados Unidos pronunciou o famoso discurso 'Eu Tenho um Sonho' em 1963?",
+    "option_a": "Martin Luther King Jr.",
+    "option_b": "Malcolm X",
+    "option_c": "Frederick Douglass",
+    "option_d": "John F. Kennedy",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual líder sul-africano lutou contra o regime do apartheid e tornou-se presidente de seu país em 1994?",
+    "option_a": "Desmond Tutu",
+    "option_b": "Nelson Mandela",
+    "option_c": "Steve Biko",
+    "option_d": "Thabo Mbeki",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual líder indiano ficou mundialmente conhecido por defender a resistência pacífica e a desobediência civil contra o domínio britânico?",
+    "option_a": "Jawaharlal Nehru",
+    "option_b": "Subhas Chandra Bose",
+    "option_c": "Mahatma Gandhi",
+    "option_d": "Rabindranath Tagore",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual navegador português comandou a primeira frota europeia a chegar à Índia por via marítima, contornando a África?",
+    "option_a": "Diogo Cão",
+    "option_b": "Gil Eanes",
+    "option_c": "Afonso de Albuquerque",
+    "option_d": "Vasco da Gama",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano a missão Apollo 11 levou os primeiros seres humanos à Lua?",
+    "option_a": "1969",
+    "option_b": "1961",
+    "option_c": "1972",
+    "option_d": "1965",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem foi o primeiro ser humano a viajar para o espaço sideral, em 1961?",
+    "option_a": "Neil Armstrong",
+    "option_b": "Iuri Gagarin",
+    "option_c": "Buzz Aldrin",
+    "option_d": "John Glenn",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual cidade romana antiga foi soterrada pela erupção do vulcão Vesúvio em 79 d.C.?",
+    "option_a": "Cartago",
+    "option_b": "Siracusa",
+    "option_c": "Pompeia",
+    "option_d": "Ostia",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual jovem faraó egípcio teve seu túmulo descoberto quase intacto por Howard Carter em 1922?",
+    "option_a": "Ramsés II",
+    "option_b": "Quéops",
+    "option_c": "Aquenáton",
+    "option_d": "Tutancâmon",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual célebre rainha do Egito manteve alianças políticas com Júlio César e Marco Antônio?",
+    "option_a": "Cleópatra",
+    "option_b": "Nefertiti",
+    "option_c": "Hatshepsut",
+    "option_d": "Nefertari",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual transatlântico britânico afundou no Oceano Atlântico em 1912 após colidir com um iceberg?",
+    "option_a": "Lusitania",
+    "option_b": "Titanic",
+    "option_c": "Britannic",
+    "option_d": "Queen Mary",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual era a língua oficial falada e escrita na administração do Império Romano?",
+    "option_a": "Grego antigo",
+    "option_b": "Aramaico",
+    "option_c": "Latim",
+    "option_d": "Etrusco",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual título era utilizado para designar os governantes máximos do Egito Antigo?",
+    "option_a": "Czar",
+    "option_b": "Sultão",
+    "option_c": "Xá",
+    "option_d": "Faraó",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Como eram chamados os guerreiros do Japão feudal que seguiam o código de honra do bushido?",
+    "option_a": "Samurais",
+    "option_b": "Espartanos",
+    "option_c": "Templários",
+    "option_d": "Janízaros",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "De qual região da Europa os povos vikings eram originários?",
+    "option_a": "Península Ibérica",
+    "option_b": "Escandinávia",
+    "option_c": "Bálcãs",
+    "option_d": "Ilhas Britânicas",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual artista e polímata italiano do Renascimento pintou a 'Mona Lisa' e 'A Última Ceia'?",
+    "option_a": "Michelangelo",
+    "option_b": "Rafael Sanzio",
+    "option_c": "Leonardo da Vinci",
+    "option_d": "Donatello",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem introduziu a prensa de tipos móveis na Europa no século XV, revolucionando a difusão de livros?",
+    "option_a": "Galileu Galilei",
+    "option_b": "Erasmo de Roterdã",
+    "option_c": "Nicolau Copérnico",
+    "option_d": "Johannes Gutenberg",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano a Família Real Portuguesa desembarcou no Brasil, fugindo das tropas de Napoleão?",
+    "option_a": "1808",
+    "option_b": "1815",
+    "option_c": "1821",
+    "option_d": "1789",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual imperador governou o Brasil por quase cinco décadas durante o Segundo Reinado?",
+    "option_a": "Dom Pedro I",
+    "option_b": "Dom Pedro II",
+    "option_c": "Dom João VI",
+    "option_d": "Dom Miguel",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual tratado assinado em 1494 dividiu as terras recém-descobertas entre Portugal e Espanha?",
+    "option_a": "Tratado de Madri",
+    "option_b": "Tratado de Utrecht",
+    "option_c": "Tratado de Tordesilhas",
+    "option_d": "Tratado de Methuen",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual foi o primeiro produto natural explorado intensivamente pelos portugueses no litoral brasileiro?",
+    "option_a": "Café",
+    "option_b": "Algodão",
+    "option_c": "Borracha",
+    "option_d": "Pau-brasil",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual cultura agrícola foi a base da economia colonial do Nordeste brasileiro nos séculos XVI e XVII?",
+    "option_a": "Cana-de-açúcar",
+    "option_b": "Soja",
+    "option_c": "Trigo",
+    "option_d": "Cacau",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual atividade econômica impulsionou o rápido povoamento de Minas Gerais no século XVIII?",
+    "option_a": "Pecuária extensiva",
+    "option_b": "Mineração de ouro",
+    "option_c": "Cultivo de café",
+    "option_d": "Extração de látex",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual cidade foi a primeira capital do Brasil durante o período colonial, a partir de 1549?",
+    "option_a": "Rio de Janeiro",
+    "option_b": "Recife",
+    "option_c": "Salvador",
+    "option_d": "São Vicente",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Para qual cidade a capital do Brasil colonial foi transferida em 1763?",
+    "option_a": "São Paulo",
+    "option_b": "Ouro Preto",
+    "option_c": "Belém",
+    "option_d": "Rio de Janeiro",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual líder do Quilombo dos Palmares tornou-se o maior símbolo da resistência negra à escravidão no Brasil?",
+    "option_a": "Zumbi dos Palmares",
+    "option_b": "André Rebouças",
+    "option_c": "João Cândido",
+    "option_d": "Luiz Gama",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual país europeu colonizou a maior parte dos atuais países da América Latina de língua hispânica?",
+    "option_a": "França",
+    "option_b": "Espanha",
+    "option_c": "Inglaterra",
+    "option_d": "Holanda",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual foi o maior conflito armado da América do Sul no século XIX, ocorrido entre 1864 e 1870?",
+    "option_a": "Guerra da Cisplatina",
+    "option_b": "Guerra do Pacífico",
+    "option_c": "Guerra do Paraguai",
+    "option_d": "Guerra de Canudos",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano teve início a Primeira Guerra Mundial?",
+    "option_a": "1911",
+    "option_b": "1917",
+    "option_c": "1918",
+    "option_d": "1914",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "A invasão de qual país pela Alemanha nazista, em 1º de setembro de 1939, deu início à Segunda Guerra Mundial na Europa?",
+    "option_a": "Polônia",
+    "option_b": "França",
+    "option_c": "Áustria",
+    "option_d": "Bélgica",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual base naval americana no Havaí foi atacada pelo Japão em dezembro de 1941?",
+    "option_a": "Midway",
+    "option_b": "Pearl Harbor",
+    "option_c": "Guam",
+    "option_d": "San Diego",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Como ficou conhecido o grande desembarque das forças aliadas na Normandia, em 6 de junho de 1944?",
+    "option_a": "Operação Barbarossa",
+    "option_b": "Dia V",
+    "option_c": "Dia D",
+    "option_d": "Batalha do Bulge",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual organização internacional foi fundada em 1945 com o objetivo de manter a paz e a cooperação entre os países?",
+    "option_a": "OTAN",
+    "option_b": "Liga das Nações",
+    "option_c": "União Europeia",
+    "option_d": "Organização das Nações Unidas",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem foi o primeiro presidente dos Estados Unidos da América?",
+    "option_a": "George Washington",
+    "option_b": "Thomas Jefferson",
+    "option_c": "Benjamin Franklin",
+    "option_d": "John Adams",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual presidente dos Estados Unidos governou durante a Guerra Civil Americana e decretou o fim da escravidão no país?",
+    "option_a": "Theodore Roosevelt",
+    "option_b": "Abraham Lincoln",
+    "option_c": "Ulysses S. Grant",
+    "option_d": "Andrew Jackson",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano os Estados Unidos proclamaram sua independência do Reino Unido?",
+    "option_a": "1789",
+    "option_b": "1773",
+    "option_c": "1776",
+    "option_d": "1783",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual revolução de 1917 derrubou a monarquia czarista e levou à criação da União Soviética?",
+    "option_a": "Revolução Chinesa",
+    "option_b": "Revolução Mexicana",
+    "option_c": "Revolução Gloriosa",
+    "option_d": "Revolução Russa",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem foi o principal líder dos bolcheviques e o primeiro chefe de governo da Rússia Soviética?",
+    "option_a": "Vladimir Lênin",
+    "option_b": "Josef Stálin",
+    "option_c": "Mikhail Gorbachev",
+    "option_d": "Nikita Khrushchev",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual líder comunista proclamou a fundação da República Popular da China em 1949?",
+    "option_a": "Deng Xiaoping",
+    "option_b": "Mao Tsé-Tung",
+    "option_c": "Sun Yat-sen",
+    "option_d": "Chiang Kai-shek",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem liderou a Revolução Cubana de 1959 ao lado de Che Guevara e governou Cuba por quase meio século?",
+    "option_a": "Fulgencio Batista",
+    "option_b": "Hugo Chávez",
+    "option_c": "Fidel Castro",
+    "option_d": "Salvador Allende",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem foi a primeira mulher a receber um Prêmio Nobel, em 1903, por suas pesquisas sobre radioatividade?",
+    "option_a": "Rosalind Franklin",
+    "option_b": "Ada Lovelace",
+    "option_c": "Florence Nightingale",
+    "option_d": "Marie Curie",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual religião tornou-se a fé oficial do Império Romano no final do século IV d.C.?",
+    "option_a": "Cristianismo",
+    "option_b": "Zoroastrismo",
+    "option_c": "Islamismo",
+    "option_d": "Budismo",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Como ficou conhecida a pandemia de peste bubônica que dizimou grande parte da população europeia no século XIV?",
+    "option_a": "Gripe Espanhola",
+    "option_b": "Peste Negra",
+    "option_c": "Praga de Justiniano",
+    "option_d": "Cólera Asiática",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual movimento cultural e artístico europeu dos séculos XIV a XVI valorizou o humanismo e a cultura greco-romana?",
+    "option_a": "Barroco",
+    "option_b": "Romantismo",
+    "option_c": "Renascimento",
+    "option_d": "Escolástica",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual corrente filosófica do século XVIII defendia o uso da razão, a ciência e a crítica ao absolutismo?",
+    "option_a": "Mercantilismo",
+    "option_b": "Positivismo",
+    "option_c": "Existencialismo",
+    "option_d": "Iluminismo",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual sistema econômico, político e social predominou na Europa Ocidental durante a Idade Média?",
+    "option_a": "Feudalismo",
+    "option_b": "Capitalismo industrial",
+    "option_c": "Socialismo",
+    "option_d": "Anarquismo",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Como ficaram conhecidas as expedições militares cristãs medievais para controlar Jerusalém e a Terra Santa?",
+    "option_a": "Guerras Púnicas",
+    "option_b": "Cruzadas",
+    "option_c": "Inquisição",
+    "option_d": "Reconquista",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual famoso anfiteatro de Roma recebia combates de gladiadores e espetáculos públicos na Antiguidade?",
+    "option_a": "Partenon",
+    "option_b": "Panteão",
+    "option_c": "Coliseu",
+    "option_d": "Acrópole",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual cidade-Estado da Grécia Antiga era célebre por sua rigorosa formação militar?",
+    "option_a": "Atenas",
+    "option_b": "Corinto",
+    "option_c": "Tebas",
+    "option_d": "Esparta",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual cidade-Estado grega é considerada o berço da democracia na Antiguidade?",
+    "option_a": "Atenas",
+    "option_b": "Esparta",
+    "option_c": "Micenas",
+    "option_d": "Olímpia",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual rei da Macedônia formou um vasto império no século IV a.C., conquistando a Pérsia e chegando até a Índia?",
+    "option_a": "Ciro, o Grande",
+    "option_b": "Alexandre, o Grande",
+    "option_c": "Dario I",
+    "option_d": "Leônidas I",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Segundo a tradição clássica, qual artifício foi usado pelos gregos para entrar na cidade murada de Troia?",
+    "option_a": "Túnel subterrâneo",
+    "option_b": "Catapulta gigante",
+    "option_c": "Cavalo de madeira",
+    "option_d": "Bloqueio naval",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual civilização pré-colombiana teve Tenochtitlán como sua grandiosa capital, onde hoje fica a Cidade do México?",
+    "option_a": "Inca",
+    "option_b": "Maia",
+    "option_c": "Olmeca",
+    "option_d": "Asteca",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual mercador e viajante veneziano do século XIII ficou famoso por relatar sua longa jornada pela Ásia e pela China?",
+    "option_a": "Marco Polo",
+    "option_b": "Américo Vespúcio",
+    "option_c": "Giovanni da Verrazzano",
+    "option_d": "Matteo Ricci",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual navegador português iniciou, em 1519, a primeira expedição de circum-navegação do globo terrestre?",
+    "option_a": "Bartolomeu Dias",
+    "option_b": "Fernão de Magalhães",
+    "option_c": "Gaspar Corte-Real",
+    "option_d": "Duarte Pacheco Pereira",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano foi promulgada a atual Constituição Federal do Brasil?",
+    "option_a": "1985",
+    "option_b": "1990",
+    "option_c": "1988",
+    "option_d": "1982",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Como se chamou o grande movimento popular brasileiro de 1983 e 1984 que exigia eleições presidenciais diretas?",
+    "option_a": "Caras-Pintadas",
+    "option_b": "Campanha da Legalidade",
+    "option_c": "Marcha da Família",
+    "option_d": "Diretas Já",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano ocorreu o golpe que instaurou o regime militar no Brasil?",
+    "option_a": "1964",
+    "option_b": "1968",
+    "option_c": "1961",
+    "option_d": "1974",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual plano econômico implementado em 1994 estabilizou a moeda brasileira e conteve a hiperinflação?",
+    "option_a": "Plano Cruzado",
+    "option_b": "Plano Real",
+    "option_c": "Plano Collor",
+    "option_d": "Plano Verão",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual sociólogo e ministro da Fazenda liderou a implantação do Plano Real e foi eleito presidente do Brasil em 1994?",
+    "option_a": "Itamar Franco",
+    "option_b": "Tancredo Neves",
+    "option_c": "Fernando Henrique Cardoso",
+    "option_d": "José Sarney",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual costureira afro-americana tornou-se ícone dos direitos civis em 1955 ao recusar ceder seu assento em um ônibus no Alabama?",
+    "option_a": "Harriet Tubman",
+    "option_b": "Angela Davis",
+    "option_c": "Maya Angelou",
+    "option_d": "Rosa Parks",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual cientista inglês publicou 'Principia' em 1687, formulando as leis do movimento e a gravitação universal?",
+    "option_a": "Isaac Newton",
+    "option_b": "Robert Hooke",
+    "option_c": "Michael Faraday",
+    "option_d": "Edmund Halley",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual naturalista inglês publicou 'A Origem das Espécies' em 1859, propondo a evolução por seleção natural?",
+    "option_a": "Gregor Mendel",
+    "option_b": "Charles Darwin",
+    "option_c": "Louis Pasteur",
+    "option_d": "Alexander Fleming",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Quem foi o primeiro astronauta a pisar na superfície da Lua?",
+    "option_a": "Buzz Aldrin",
+    "option_b": "Michael Collins",
+    "option_c": "Neil Armstrong",
+    "option_d": "Alan Shepard",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em qual país atual fica localizada a antiga cidade maia de Chichén Itzá?",
+    "option_a": "Peru",
+    "option_b": "Guatemala",
+    "option_c": "Colômbia",
+    "option_d": "México",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em qual país ocorreu a Revolução dos Cravos em abril de 1974, derrubando uma longa ditadura?",
+    "option_a": "Portugal",
+    "option_b": "Espanha",
+    "option_c": "Grécia",
+    "option_d": "Itália",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual rio foi essencial para a agricultura e o desenvolvimento da civilização do Egito Antigo?",
+    "option_a": "Rio Eufrates",
+    "option_b": "Rio Nilo",
+    "option_c": "Rio Tigre",
+    "option_d": "Rio Jordão",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual região histórica entre os rios Tigre e Eufrates é considerada um dos principais berços da civilização?",
+    "option_a": "Anatólia",
+    "option_b": "Núbia",
+    "option_c": "Mesopotâmia",
+    "option_d": "Macedônia",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Como é chamado o sistema de escrita composto por símbolos e figuras usado no Egito Antigo?",
+    "option_a": "Escrita cuneiforme",
+    "option_b": "Alfabeto fenício",
+    "option_c": "Runas nórdicas",
+    "option_d": "Hieróglifos",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual jovem camponesa francesa liderou tropas durante a Guerra dos Cem Anos e foi queimada na fogueira em 1431?",
+    "option_a": "Joana d'Arc",
+    "option_b": "Maria Antonieta",
+    "option_c": "Catarina de Médici",
+    "option_d": "Leonor da Aquitânia",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual presidente brasileiro deixou uma carta-testamento famosa com a frase 'Saio da vida para entrar na História' em 1954?",
+    "option_a": "Jânio Quadros",
+    "option_b": "Getúlio Vargas",
+    "option_c": "Washington Luís",
+    "option_d": "Café Filho",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano as mulheres conquistaram o direito ao voto no Brasil por meio do Código Eleitoral?",
+    "option_a": "1889",
+    "option_b": "1945",
+    "option_c": "1932",
+    "option_d": "1917",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual país presenteou os Estados Unidos com a Estátua da Liberdade no século XIX?",
+    "option_a": "Reino Unido",
+    "option_b": "Espanha",
+    "option_c": "Itália",
+    "option_d": "França",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual conflito dividiu os Estados Unidos entre os estados da União e os estados Confederados entre 1861 e 1865?",
+    "option_a": "Guerra Civil Americana",
+    "option_b": "Guerra da Independência",
+    "option_c": "Guerra Hispano-Americana",
+    "option_d": "Guerra Anglo-Americana",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano ocorreu a queda do Império Romano do Ocidente, marco tradicional do início da Idade Média?",
+    "option_a": "313 d.C.",
+    "option_b": "476 d.C.",
+    "option_c": "1453 d.C.",
+    "option_d": "800 d.C.",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual presidente dos Estados Unidos renunciou em 1974 em decorrência do escândalo de Watergate?",
+    "option_a": "Lyndon B. Johnson",
+    "option_b": "Jimmy Carter",
+    "option_c": "Richard Nixon",
+    "option_d": "Gerald Ford",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual país europeu foi pioneiro nas Grandes Navegações marítimas no século XV?",
+    "option_a": "Inglaterra",
+    "option_b": "França",
+    "option_c": "Holanda",
+    "option_d": "Portugal",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em qual país europeu teve origem o Renascimento Cultural no século XIV?",
+    "option_a": "Itália",
+    "option_b": "Alemanha",
+    "option_c": "Suíça",
+    "option_d": "Áustria",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual documento assinado na Inglaterra em 1215 passou a limitar o poder absoluto do rei?",
+    "option_a": "Bill of Rights",
+    "option_b": "Magna Carta",
+    "option_c": "Édito de Nantes",
+    "option_d": "Declaração dos Direitos",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual país asiático era o destino principal das caravanas europeias na antiga Rota da Seda?",
+    "option_a": "Tailândia",
+    "option_b": "Vietnã",
+    "option_c": "China",
+    "option_d": "Camboja",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Qual movimento armado paulista de 1932 exigia a convocação de uma Assembleia Constituinte no Brasil?",
+    "option_a": "Revolta da Chibata",
+    "option_b": "Coluna Prestes",
+    "option_c": "Intentona Comunista",
+    "option_d": "Revolução Constitucionalista",
+    "correct_option": "D"
+  }
+]

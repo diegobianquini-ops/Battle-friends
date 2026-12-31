@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o planeta mais próximo do Sol no Sistema Solar?",
+    "option_a": "Mercúrio",
+    "option_b": "Vênus",
+    "option_c": "Marte",
+    "option_d": "Terra",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a fórmula química da água?",
+    "option_a": "CO2",
+    "option_b": "H2O",
+    "option_c": "O2",
+    "option_d": "NaCl",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual órgão do corpo humano é responsável por bombear o sangue?",
+    "option_a": "Pulmão",
+    "option_b": "Fígado",
+    "option_c": "Coração",
+    "option_d": "Rim",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual gás as plantas absorvem principalmente da atmosfera para realizar a fotossíntese?",
+    "option_a": "Oxigênio",
+    "option_b": "Nitrogênio",
+    "option_c": "Hidrogênio",
+    "option_d": "Gás carbônico",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o maior planeta do Sistema Solar?",
+    "option_a": "Júpiter",
+    "option_b": "Saturno",
+    "option_c": "Urano",
+    "option_d": "Netuno",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Quantos ossos tem aproximadamente o corpo humano adulto?",
+    "option_a": "106",
+    "option_b": "206",
+    "option_c": "306",
+    "option_d": "406",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o satélite natural da Terra?",
+    "option_a": "Fobos",
+    "option_b": "Titã",
+    "option_c": "Lua",
+    "option_d": "Europa",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual vitamina o corpo humano produz principalmente com a exposição à luz solar?",
+    "option_a": "Vitamina A",
+    "option_b": "Vitamina B12",
+    "option_c": "Vitamina C",
+    "option_d": "Vitamina D",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o estado físico da água a 0 °C sob pressão atmosférica normal ao congelar?",
+    "option_a": "Sólido",
+    "option_b": "Gasoso",
+    "option_c": "Plasma",
+    "option_d": "Supercrítico",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual planeta é conhecido como o 'Planeta Vermelho'?",
+    "option_a": "Vênus",
+    "option_b": "Marte",
+    "option_c": "Júpiter",
+    "option_d": "Mercúrio",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o maior órgão externo do corpo humano?",
+    "option_a": "Fígado",
+    "option_b": "Intestino",
+    "option_c": "Pele",
+    "option_d": "Pulmão",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual metal é líquido à temperatura ambiente?",
+    "option_a": "Ferro",
+    "option_b": "Alumínio",
+    "option_c": "Cobre",
+    "option_d": "Mercúrio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do processo pelo qual as plantas produzem seu próprio alimento usando luz?",
+    "option_a": "Fotossíntese",
+    "option_b": "Fermentação",
+    "option_c": "Decomposição",
+    "option_d": "Evaporação",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual animal é o maior mamífero existente na Terra?",
+    "option_a": "Elefante-africano",
+    "option_b": "Baleia-azul",
+    "option_c": "Girafa",
+    "option_d": "Orca",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual força mantém os planetas em órbita ao redor do Sol?",
+    "option_a": "Magnetismo",
+    "option_b": "Atrito",
+    "option_c": "Gravidade",
+    "option_d": "Empuxo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o símbolo químico do oxigênio na tabela periódica?",
+    "option_a": "Ox",
+    "option_b": "Og",
+    "option_c": "Os",
+    "option_d": "O",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Quantos planetas principais existem atualmente reconhecidos no Sistema Solar?",
+    "option_a": "8",
+    "option_b": "7",
+    "option_c": "9",
+    "option_d": "10",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual parte do olho humano dá a cor aos olhos?",
+    "option_a": "Retina",
+    "option_b": "Íris",
+    "option_c": "Córnea",
+    "option_d": "Cristalino",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o gás mais abundante na atmosfera da Terra?",
+    "option_a": "Oxigênio",
+    "option_b": "Gás carbônico",
+    "option_c": "Nitrogênio",
+    "option_d": "Argônio",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual inseto é famoso por produzir mel a partir do néctar das flores?",
+    "option_a": "Vespa",
+    "option_b": "Formiga",
+    "option_c": "Libélula",
+    "option_d": "Abelha",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual planeta do Sistema Solar é mais famoso por seus grandes anéis visíveis?",
+    "option_a": "Saturno",
+    "option_b": "Marte",
+    "option_c": "Vênus",
+    "option_d": "Mercúrio",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a unidade básica estrutural e funcional de todos os seres vivos?",
+    "option_a": "Átomo",
+    "option_b": "Célula",
+    "option_c": "Molécula",
+    "option_d": "Tecido",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual instrumento médico é usado para ouvir os batimentos cardíacos e a respiração?",
+    "option_a": "Termômetro",
+    "option_b": "Microscópio",
+    "option_c": "Estetoscópio",
+    "option_d": "Otoscópio",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a estrela localizada no centro do Sistema Solar?",
+    "option_a": "Sírius",
+    "option_b": "Polaris",
+    "option_c": "Alpha Centauri",
+    "option_d": "Sol",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual órgão do corpo humano é o principal responsável pela respiração?",
+    "option_a": "Pulmão",
+    "option_b": "Estômago",
+    "option_c": "Baço",
+    "option_d": "Pâncreas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "O sal de cozinha comum é composto principalmente por cloreto de sódio, cuja fórmula é:",
+    "option_a": "KCl",
+    "option_b": "NaCl",
+    "option_c": "CaCO3",
+    "option_d": "HCl",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual destes animais é um mamífero que pode voar?",
+    "option_a": "Pinguim",
+    "option_b": "Avestruz",
+    "option_c": "Morcego",
+    "option_d": "Esquilo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "A quantos graus Celsius a água pura entra em ebulição ao nível do mar?",
+    "option_a": "50 °C",
+    "option_b": "80 °C",
+    "option_c": "90 °C",
+    "option_d": "100 °C",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da galáxia onde fica o Sistema Solar?",
+    "option_a": "Via Láctea",
+    "option_b": "Andrômeda",
+    "option_c": "Triângulo",
+    "option_d": "Sombrero",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual sentido humano é captado principalmente pelas papilas gustativas da língua?",
+    "option_a": "Olfato",
+    "option_b": "Paladar",
+    "option_c": "Audição",
+    "option_d": "Tato",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Como são chamados os animais que se alimentam exclusivamente de vegetais?",
+    "option_a": "Carnívoros",
+    "option_b": "Onívoros",
+    "option_c": "Herbívoros",
+    "option_d": "Detritívoros",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual mineral é essencial para fortalecer os ossos e os dentes?",
+    "option_a": "Chumbo",
+    "option_b": "Ouro",
+    "option_c": "Prata",
+    "option_d": "Cálcio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual instrumento é usado para observar objetos muito pequenos, invisíveis a olho nu?",
+    "option_a": "Microscópio",
+    "option_b": "Telescópio",
+    "option_c": "Periscópio",
+    "option_d": "Binóculo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o símbolo químico do ferro?",
+    "option_a": "Fr",
+    "option_b": "Fe",
+    "option_c": "F",
+    "option_d": "Fi",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual parte da planta geralmente absorve água e sais minerais do solo?",
+    "option_a": "Flor",
+    "option_b": "Folha",
+    "option_c": "Raiz",
+    "option_d": "Fruto",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a unidade de medida mais usada para indicar a temperatura no Brasil?",
+    "option_a": "Kelvin",
+    "option_b": "Fahrenheit",
+    "option_c": "Joule",
+    "option_d": "Grau Celsius",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual tipo de célula sanguínea é responsável pelo transporte de oxigênio no corpo?",
+    "option_a": "Glóbulos vermelhos",
+    "option_b": "Plaquetas",
+    "option_c": "Neurônios",
+    "option_d": "Condrócitos",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual fenômeno atmosférico ocorre quando a água das nuvens cai em forma de gotas?",
+    "option_a": "Neblina",
+    "option_b": "Chuva",
+    "option_c": "Geada",
+    "option_d": "Orvalho",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o maior bioma exclusivamente brasileiro, conhecido pela grande floresta tropical?",
+    "option_a": "Pampa",
+    "option_b": "Caatinga",
+    "option_c": "Amazônia",
+    "option_d": "Cerrado",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual planeta é o mais quente do Sistema Solar devido ao seu intenso efeito estufa?",
+    "option_a": "Mercúrio",
+    "option_b": "Marte",
+    "option_c": "Júpiter",
+    "option_d": "Vênus",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual cientista ficou famoso por formular a teoria da gravitação universal e as leis do movimento?",
+    "option_a": "Isaac Newton",
+    "option_b": "Louis Pasteur",
+    "option_c": "Charles Darwin",
+    "option_d": "Gregor Mendel",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o órgão humano responsável por filtrar o sangue e produzir a urina?",
+    "option_a": "Estômago",
+    "option_b": "Rim",
+    "option_c": "Pâncreas",
+    "option_d": "Vesícula biliar",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o animal terrestre mais rápido em corridas curtas?",
+    "option_a": "Leão",
+    "option_b": "Cavalo",
+    "option_c": "Guepardo",
+    "option_d": "Antílope",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o símbolo químico do ouro?",
+    "option_a": "Or",
+    "option_b": "Ou",
+    "option_c": "Ag",
+    "option_d": "Au",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Como se chama o conjunto de todos os ossos do corpo humano?",
+    "option_a": "Esqueleto",
+    "option_b": "Musculatura",
+    "option_c": "Derme",
+    "option_d": "Cartilagem",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual vitamina é encontrada em grande quantidade em frutas cítricas como laranja e acerola?",
+    "option_a": "Vitamina K",
+    "option_b": "Vitamina C",
+    "option_c": "Vitamina D",
+    "option_d": "Vitamina E",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "O que os ímãs atraem naturalmente com mais facilidade?",
+    "option_a": "Plástico",
+    "option_b": "Madeira",
+    "option_c": "Ferro",
+    "option_d": "Vidro",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual camada da atmosfera terrestre nos protege de grande parte da radiação ultravioleta do Sol?",
+    "option_a": "Camada de nitrogênio",
+    "option_b": "Camada de hidrogênio",
+    "option_c": "Camada de hélio",
+    "option_d": "Camada de ozônio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o pigmento verde responsável pela absorção de luz nas plantas?",
+    "option_a": "Clorofila",
+    "option_b": "Hemoglobina",
+    "option_c": "Melanina",
+    "option_d": "Queratina",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Quantos dias dura aproximadamente uma volta completa da Terra em torno do Sol?",
+    "option_a": "30 dias",
+    "option_b": "365 dias",
+    "option_c": "180 dias",
+    "option_d": "730 dias",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do movimento da Terra em torno de seu próprio eixo?",
+    "option_a": "Translação",
+    "option_b": "Precessão",
+    "option_c": "Rotação",
+    "option_d": "Orbitação",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual destes animais é um anfíbio?",
+    "option_a": "Lagarto",
+    "option_b": "Tartaruga",
+    "option_c": "Pombo",
+    "option_d": "Sapo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a unidade de medida mais usada no cotidiano para indicar a capacidade de uma garrafa de água?",
+    "option_a": "Litro",
+    "option_b": "Watt",
+    "option_c": "Volt",
+    "option_d": "Hertz",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o órgão principal do sistema nervoso central protegido pelo crânio?",
+    "option_a": "Fígado",
+    "option_b": "Cérebro",
+    "option_c": "Pulmão",
+    "option_d": "Baço",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Como são chamados os organismos microscópicos causadores da gripe e do resfriado?",
+    "option_a": "Fungos",
+    "option_b": "Protozoários",
+    "option_c": "Vírus",
+    "option_d": "Algas",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a principal fonte de energia renovável que vem diretamente dos raios do Sol?",
+    "option_a": "Energia eólica",
+    "option_b": "Energia nuclear",
+    "option_c": "Energia geotérmica",
+    "option_d": "Energia solar",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do tubo muscular que leva o alimento da boca até o estômago?",
+    "option_a": "Esôfago",
+    "option_b": "Traqueia",
+    "option_c": "Uretra",
+    "option_d": "Laringe",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual elemento químico é representado pelo símbolo 'C' na tabela periódica?",
+    "option_a": "Cálcio",
+    "option_b": "Carbono",
+    "option_c": "Cobre",
+    "option_d": "Cloro",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual estação do ano sucede o verão no ciclo anual das estações?",
+    "option_a": "Inverno",
+    "option_b": "Primavera",
+    "option_c": "Outono",
+    "option_d": "Estiagem",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do fenômeno em que o som reflete em uma superfície e volta aos nossos ouvidos?",
+    "option_a": "Refração",
+    "option_b": "Difração",
+    "option_c": "Polarização",
+    "option_d": "Eco",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o processo médico usado para prevenir doenças infecciosas estimulando o sistema imunológico?",
+    "option_a": "Vacinação",
+    "option_b": "Anestesia",
+    "option_c": "Diálise",
+    "option_d": "Radiografia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual animal marinho tem oito braços com ventosas e costuma soltar tinta para se defender?",
+    "option_a": "Estrela-do-mar",
+    "option_b": "Polvo",
+    "option_c": "Cavalo-marinho",
+    "option_d": "Água-viva",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a principal função dos dentes incisivos na boca humana?",
+    "option_a": "Triturar grãos",
+    "option_b": "Produzir saliva",
+    "option_c": "Cortar alimentos",
+    "option_d": "Deglutir líquidos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual gás é essencial para a respiração da maioria dos seres humanos e animais terrestres?",
+    "option_a": "Hélio",
+    "option_b": "Metano",
+    "option_c": "Monóxido de carbono",
+    "option_d": "Oxigênio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "O que significa a sigla DNA em biologia?",
+    "option_a": "Ácido desoxirribonucleico",
+    "option_b": "Dióxido natural de azoto",
+    "option_c": "Derivado nuclear atômico",
+    "option_d": "Ácido dinucleico ativo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da mudança de estado físico quando a água líquida vira vapor?",
+    "option_a": "Fusão",
+    "option_b": "Vaporização",
+    "option_c": "Solidificação",
+    "option_d": "Condensação",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual árvore brasileira dá o fruto conhecido como açaí?",
+    "option_a": "Seringueira",
+    "option_b": "Araucária",
+    "option_c": "Açaizeiro",
+    "option_d": "Jatobá",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual aparelho é utilizado para medir a temperatura corporal de uma pessoa?",
+    "option_a": "Barômetro",
+    "option_b": "Esfigmomanômetro",
+    "option_c": "Oxímetro",
+    "option_d": "Termômetro",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o maior osso do corpo humano?",
+    "option_a": "Fêmur",
+    "option_b": "Úmero",
+    "option_c": "Tíbia",
+    "option_d": "Costela",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual energia é gerada aproveitando a força dos ventos?",
+    "option_a": "Energia maremotriz",
+    "option_b": "Energia eólica",
+    "option_c": "Energia biomassa",
+    "option_d": "Energia hidráulica",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do fenômeno em que a Lua bloqueia a luz do Sol, projetando sombra sobre a Terra?",
+    "option_a": "Aurora boreal",
+    "option_b": "Maré alta",
+    "option_c": "Eclipse solar",
+    "option_d": "Solstício",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual grupo de animais inclui cobras, jacarés e tartarugas?",
+    "option_a": "Anfíbios",
+    "option_b": "Mamíferos",
+    "option_c": "Aves",
+    "option_d": "Répteis",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual substância é usada pelos seres humanos para adoçar alimentos e é produzida principalmente a partir da cana-de-açúcar?",
+    "option_a": "Sacarose",
+    "option_b": "Ureia",
+    "option_c": "Celulose",
+    "option_d": "Amônia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a principal função das plaquetas no sangue humano?",
+    "option_a": "Transportar oxigênio",
+    "option_b": "Auxiliar na coagulação do sangue",
+    "option_c": "Produzir hormônios digestivos",
+    "option_d": "Regular a temperatura corporal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual destas cores NÃO faz parte das sete cores tradicionais do arco-íris?",
+    "option_a": "Verde",
+    "option_b": "Violeta",
+    "option_c": "Preto",
+    "option_d": "Laranja",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "O que é reciclagem na ecologia e na gestão ambiental?",
+    "option_a": "Queimar todo o lixo doméstico",
+    "option_b": "Enterrar plástico no mar",
+    "option_c": "Misturar resíduos hospitalares com orgânicos",
+    "option_d": "Reprocessar materiais usados para fabricar novos produtos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do movimento da Terra que origina as estações do ano em conjunto com a inclinação do eixo terrestre?",
+    "option_a": "Translação",
+    "option_b": "Rotação",
+    "option_c": "Erosão",
+    "option_d": "Tectonismo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o principal componente líquido do sangue, responsável por transportar nutrientes e células?",
+    "option_a": "Bile",
+    "option_b": "Plasma",
+    "option_c": "Linfa",
+    "option_d": "Muco",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual unidade é usada no Sistema Internacional para medir a massa de um objeto?",
+    "option_a": "Litro",
+    "option_b": "Metro",
+    "option_c": "Quilograma",
+    "option_d": "Segundo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual animal põe ovos apesar de ser um mamífero?",
+    "option_a": "Canguru",
+    "option_b": "Tamanduá",
+    "option_c": "Capivara",
+    "option_d": "Ornitorrinco",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o símbolo químico do hidrogênio?",
+    "option_a": "H",
+    "option_b": "Hg",
+    "option_c": "He",
+    "option_d": "Hi",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual órgão humano produz a bile, importante para a digestão de gorduras?",
+    "option_a": "Coração",
+    "option_b": "Fígado",
+    "option_c": "Pulmão",
+    "option_d": "Rim",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual bioma brasileiro é uma grande planície alagável famosa pela rica fauna de jacarés, tuiuiús e onças?",
+    "option_a": "Caatinga",
+    "option_b": "Pampa",
+    "option_c": "Pantanal",
+    "option_d": "Mata Atlântica",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da linha imaginária que divide a Terra em Hemisfério Norte e Hemisfério Sul?",
+    "option_a": "Meridiano de Greenwich",
+    "option_b": "Trópico de Câncer",
+    "option_c": "Trópico de Capricórnio",
+    "option_d": "Linha do Equador",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a principal função dos glóbulos brancos (leucócitos) no organismo?",
+    "option_a": "Defender o corpo contra infecções",
+    "option_b": "Armazenar gordura",
+    "option_c": "Conduzir impulsos elétricos nos nervos",
+    "option_d": "Produzir suor",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual material é um bom condutor de eletricidade usado em fios residenciais?",
+    "option_a": "Borracha",
+    "option_b": "Cobre",
+    "option_c": "Porcelana",
+    "option_d": "Madeira seca",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Como são chamados os animais que nascem do desenvolvimento de ovos fora do corpo da mãe?",
+    "option_a": "Vivíparos",
+    "option_b": "Herbívoros",
+    "option_c": "Ovíparos",
+    "option_d": "Marsupiais",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual gás torna os balões de festa capazes de flutuar no ar por ser muito leve e não inflamável?",
+    "option_a": "Oxigênio",
+    "option_b": "Gás carbônico",
+    "option_c": "Nitrogênio",
+    "option_d": "Hélio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Quantos dentes permanentes possui normalmente um ser humano adulto, incluindo os sisos?",
+    "option_a": "32",
+    "option_b": "20",
+    "option_c": "24",
+    "option_d": "40",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da transformação da lagarta em borboleta?",
+    "option_a": "Polinização",
+    "option_b": "Metamorfose",
+    "option_c": "Germinação",
+    "option_d": "Hibernação",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual exame médico utiliza raios X para gerar imagens dos ossos?",
+    "option_a": "Eletrocardiograma",
+    "option_b": "Hemograma",
+    "option_c": "Radiografia",
+    "option_d": "Endoscopia",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o planeta mais distante do Sol entre os oito planetas do Sistema Solar?",
+    "option_a": "Urano",
+    "option_b": "Saturno",
+    "option_c": "Júpiter",
+    "option_d": "Netuno",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual destes alimentos é uma fonte natural rica em fibras e carboidratos complexos?",
+    "option_a": "Aveia",
+    "option_b": "Água mineral",
+    "option_c": "Sal marinho",
+    "option_d": "Óleo refinado",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do fenômeno luminoso que permite enxergarmos nossa imagem em um espelho plano?",
+    "option_a": "Refração",
+    "option_b": "Reflexão",
+    "option_c": "Absorção",
+    "option_d": "Dispersão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual doença é causada pela deficiência de insulina ou pela incapacidade do corpo de utilizá-la adequadamente, elevando a glicose no sangue?",
+    "option_a": "Anemia",
+    "option_b": "Asma",
+    "option_c": "Diabetes",
+    "option_d": "Osteoporose",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do processo de transferência de pólen das anteras para o estigma das flores?",
+    "option_a": "Fototropismo",
+    "option_b": "Transpiração",
+    "option_c": "Decomposição",
+    "option_d": "Polinização",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do grande grupo de animais vertebrados que possuem penas e bico?",
+    "option_a": "Aves",
+    "option_b": "Anfíbios",
+    "option_c": "Peixes",
+    "option_d": "Répteis",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual parte do corpo humano conecta os músculos aos ossos?",
+    "option_a": "Alvéolos",
+    "option_b": "Tendões",
+    "option_c": "Neurônios",
+    "option_d": "Brônquios",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a principal fonte de energia usada pelas usinas hidrelétricas?",
+    "option_a": "Queima de carvão",
+    "option_b": "Fissão nuclear",
+    "option_c": "Movimento da água",
+    "option_d": "Calor do solo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual planeta anão localizado além de Netuno foi reclassificado pela União Astronômica Internacional em 2006?",
+    "option_a": "Makemake",
+    "option_b": "Éris",
+    "option_c": "Ceres",
+    "option_d": "Plutão",
+    "correct_option": "D"
+  }
+]

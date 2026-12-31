@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual linguagem de programação é executada nativamente nos navegadores web para criar interatividade em páginas?",
+    "option_a": "JavaScript",
+    "option_b": "C++",
+    "option_c": "SQL",
+    "option_d": "Kotlin",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual protocolo é responsável por traduzir nomes de domínio, como 'exemplo.com', em endereços IP?",
+    "option_a": "HTTP",
+    "option_b": "DNS",
+    "option_c": "SMTP",
+    "option_d": "FTP",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Quem criou o kernel Linux em 1991?",
+    "option_a": "Richard Stallman",
+    "option_b": "Ken Thompson",
+    "option_c": "Linus Torvalds",
+    "option_d": "Dennis Ritchie",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa adquiriu o GitHub em 2018 por 7,5 bilhões de dólares?",
+    "option_a": "Google",
+    "option_b": "IBM",
+    "option_c": "Amazon",
+    "option_d": "Microsoft",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em bancos de dados relacionais, para que serve a linguagem SQL?",
+    "option_a": "Consultar e manipular dados armazenados em tabelas",
+    "option_b": "Estilizar elementos visuais de uma página web",
+    "option_c": "Compilar código-fonte para processadores ARM",
+    "option_d": "Gerenciar pacotes de áudio em streaming",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual tipo de ataque cibernético sequestra os arquivos da vítima por criptografia e exige pagamento de resgate?",
+    "option_a": "Spyware",
+    "option_b": "Ransomware",
+    "option_c": "Adware",
+    "option_d": "Keylogger",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da arquitetura de processadores usada na maioria dos smartphones modernos e nos Macs com chips da linha Apple Silicon?",
+    "option_a": "x86-64",
+    "option_b": "MIPS",
+    "option_c": "ARM",
+    "option_d": "SPARC",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual sigla representa a folha de estilos usada para definir cores, fontes e layout em páginas HTML?",
+    "option_a": "XML",
+    "option_b": "JSON",
+    "option_c": "PHP",
+    "option_d": "CSS",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual jogo de console é o mais vendido da história até hoje, somando todas as suas versões?",
+    "option_a": "Minecraft",
+    "option_b": "Tetris",
+    "option_c": "Grand Theft Auto V",
+    "option_d": "Mario Kart 8",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em inteligência artificial, o que significa a sigla 'LLM'?",
+    "option_a": "Low Latency Memory",
+    "option_b": "Large Language Model",
+    "option_c": "Linear Logic Machine",
+    "option_d": "Local Learning Module",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa desenvolve a família de processadores Ryzen?",
+    "option_a": "Intel",
+    "option_b": "Qualcomm",
+    "option_c": "AMD",
+    "option_d": "Broadcom",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é a porta TCP padrão utilizada pelo protocolo HTTPS?",
+    "option_a": "21",
+    "option_b": "25",
+    "option_c": "80",
+    "option_d": "443",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em qual ano o primeiro iPhone foi apresentado por Steve Jobs?",
+    "option_a": "2007",
+    "option_b": "2004",
+    "option_c": "2009",
+    "option_d": "2011",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual linguagem de programação, criada pela JetBrains, foi adotada oficialmente pelo Google como preferencial para desenvolvimento Android?",
+    "option_a": "Dart",
+    "option_b": "Kotlin",
+    "option_c": "Rust",
+    "option_d": "TypeScript",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "O que significa a sigla 'VPN'?",
+    "option_a": "Verified Protocol Network",
+    "option_b": "Virtual Packet Node",
+    "option_c": "Virtual Private Network",
+    "option_d": "Variable Port Navigation",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do supercomputador de xadrez da IBM que derrotou o campeão mundial Garry Kasparov em 1997?",
+    "option_a": "Watson",
+    "option_b": "AlphaGo",
+    "option_c": "Summit",
+    "option_d": "Deep Blue",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "O que significa a sigla 'API' no desenvolvimento de software?",
+    "option_a": "Application Programming Interface",
+    "option_b": "Automated Process Integration",
+    "option_c": "Advanced Protocol Index",
+    "option_d": "Applied Program Instruction",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual tecnologia de tela utiliza diodos orgânicos emissores de luz, permitindo pixels individuais que se apagam para gerar preto verdadeiro?",
+    "option_a": "TN LCD",
+    "option_b": "OLED",
+    "option_c": "IPS LCD",
+    "option_d": "CRT",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual código de status HTTP indica que a página ou recurso solicitado não foi encontrado no servidor?",
+    "option_a": "200",
+    "option_b": "301",
+    "option_c": "404",
+    "option_d": "500",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa taiwanesa é a maior fabricante terceirizada de semicondutores (foundry) do mundo, produzindo chips para Apple, NVIDIA e AMD?",
+    "option_a": "Foxconn",
+    "option_b": "MediaTek",
+    "option_c": "ASUS",
+    "option_d": "TSMC",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Quem é frequentemente reconhecida como a primeira programadora da história por seu trabalho na Máquina Analítica de Charles Babbage?",
+    "option_a": "Ada Lovelace",
+    "option_b": "Grace Hopper",
+    "option_c": "Margaret Hamilton",
+    "option_d": "Hedy Lamarr",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual tecnologia de contêineres popularizada em 2013 empacota aplicações e suas dependências de forma portátil?",
+    "option_a": "Ansible",
+    "option_b": "Docker",
+    "option_c": "Terraform",
+    "option_d": "Jenkins",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual protocolo é utilizado principalmente para o envio de e-mails entre servidores?",
+    "option_a": "SNMP",
+    "option_b": "DHCP",
+    "option_c": "SMTP",
+    "option_d": "SSH",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual console da Sony foi o primeiro da marca a usar mídia óptica em formato Blu-ray para jogos?",
+    "option_a": "PlayStation 1",
+    "option_b": "PlayStation 2",
+    "option_c": "PSP",
+    "option_d": "PlayStation 3",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em engenharia de software, o que faz o sistema Git?",
+    "option_a": "Gerencia o controle de versão distribuído do código-fonte",
+    "option_b": "Substitui o sistema operacional do servidor",
+    "option_c": "Executa consultas em bancos NoSQL",
+    "option_d": "Renderiza modelos 3D em tempo real",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do ataque em que múltiplos dispositivos comprometidos sobrecarregam um servidor com tráfego para tirá-lo do ar?",
+    "option_a": "SQL Injection",
+    "option_b": "DDoS",
+    "option_c": "Brute Force",
+    "option_d": "Cross-Site Scripting",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa desenvolveu o motor gráfico Unreal Engine?",
+    "option_a": "Unity Technologies",
+    "option_b": "Crytek",
+    "option_c": "Epic Games",
+    "option_d": "Electronic Arts",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual formato leve de troca de dados usa pares chave-valor e deriva da notação de objetos do JavaScript?",
+    "option_a": "YAML",
+    "option_b": "TOML",
+    "option_c": "INI",
+    "option_d": "JSON",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa lançou o programa de inteligência artificial AlphaGo, que venceu Lee Sedol no jogo Go em 2016?",
+    "option_a": "DeepMind",
+    "option_b": "OpenAI",
+    "option_c": "Anthropic",
+    "option_d": "IBM Research",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do conector padrão de rede com fio Ethernet usado em cabos de par trançado?",
+    "option_a": "RJ-11",
+    "option_b": "RJ-45",
+    "option_c": "BNC",
+    "option_d": "S/PDIF",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual linguagem de programação foi criada pela Apple em 2014 para substituir gradualmente o Objective-C?",
+    "option_a": "Dart",
+    "option_b": "Scala",
+    "option_c": "Swift",
+    "option_d": "Go",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "O que significa a sigla 'GPU'?",
+    "option_a": "General Power Unit",
+    "option_b": "Global Packet Utility",
+    "option_c": "Guided Processor Usage",
+    "option_d": "Graphics Processing Unit",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual rede social brasileira fez enorme sucesso nos anos 2000 com comunidades e depoimentos antes de ser encerrada pelo Google em 2014?",
+    "option_a": "Orkut",
+    "option_b": "Fotolog",
+    "option_c": "MySpace",
+    "option_d": "Habbo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual protocolo seguro permite acessar e administrar remotamente a linha de comando de um servidor Linux?",
+    "option_a": "Telnet",
+    "option_b": "SSH",
+    "option_c": "POP3",
+    "option_d": "ICMP",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual cientista britânico propôs em 1950 o famoso teste para avaliar se uma máquina consegue exibir comportamento inteligente indistinguível do humano?",
+    "option_a": "Claude Shannon",
+    "option_b": "John von Neumann",
+    "option_c": "Alan Turing",
+    "option_d": "Gordon Moore",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em hardware, o que significa a sigla 'NVMe', muito usada em SSDs modernos de alta velocidade?",
+    "option_a": "Network Virtual Memory Engine",
+    "option_b": "New Video Media Extension",
+    "option_c": "Nano Voltage Micro Electronics",
+    "option_d": "Non-Volatile Memory Express",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual jogo da FromSoftware venceu o prêmio de Jogo do Ano no The Game Awards de 2022?",
+    "option_a": "Elden Ring",
+    "option_b": "God of War Ragnarök",
+    "option_c": "Stray",
+    "option_d": "Horizon Forbidden West",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é a função do protocolo DHCP em uma rede local?",
+    "option_a": "Criptografar senhas de Wi-Fi",
+    "option_b": "Atribuir endereços IP automaticamente aos dispositivos",
+    "option_c": "Converter vídeo analógico em digital",
+    "option_d": "Compactar pacotes HTTP",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa desenvolveu o superconjunto tipado de JavaScript chamado TypeScript?",
+    "option_a": "Meta",
+    "option_b": "Google",
+    "option_c": "Microsoft",
+    "option_d": "Oracle",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "O que é um 'keylogger' na área de segurança da informação?",
+    "option_a": "Um gerenciador oficial de senhas",
+    "option_b": "Um certificado digital bancário",
+    "option_c": "Um hardware para autenticação biométrica",
+    "option_d": "Um software ou dispositivo que registra as teclas digitadas pelo usuário",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do primeiro navegador web gráfico amplamente popularizado em 1993, criado no NCSA?",
+    "option_a": "Mosaic",
+    "option_b": "Internet Explorer",
+    "option_c": "Opera",
+    "option_d": "Chrome",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa fabrica os processadores móveis da linha Snapdragon?",
+    "option_a": "Samsung",
+    "option_b": "Qualcomm",
+    "option_c": "Intel",
+    "option_d": "NVIDIA",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é a unidade usada para medir a frequência de clock de um processador moderno?",
+    "option_a": "Megabits por segundo",
+    "option_b": "Lumens",
+    "option_c": "Gigahertz",
+    "option_d": "Watts-hora",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa de software corporativo concluiu a aquisição do aplicativo de mensagens Slack em 2021?",
+    "option_a": "Atlassian",
+    "option_b": "Dropbox",
+    "option_c": "Oracle",
+    "option_d": "Salesforce",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em inteligência artificial, o que é o chamado 'overfitting'?",
+    "option_a": "Quando o modelo decora os dados de treino e perde capacidade de generalizar para dados novos",
+    "option_b": "Quando a placa de vídeo excede o limite de energia elétrica",
+    "option_c": "Quando o banco de dados fica sem espaço em disco",
+    "option_d": "Quando a rede neural é treinada sem nenhum rótulo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual sistema de banco de dados relacional de código aberto tem um elefante como mascote?",
+    "option_a": "MongoDB",
+    "option_b": "PostgreSQL",
+    "option_c": "Redis",
+    "option_d": "SQLite",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é a resolução padrão conhecida como 'Full HD'?",
+    "option_a": "1280 x 720 pixels",
+    "option_b": "2560 x 1440 pixels",
+    "option_c": "1920 x 1080 pixels",
+    "option_d": "3840 x 2160 pixels",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa comprou a fabricante de jogos Activision Blizzard em 2023?",
+    "option_a": "Sony",
+    "option_b": "Tencent",
+    "option_c": "Apple",
+    "option_d": "Microsoft",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em segurança digital, o que significa a sigla '2FA'?",
+    "option_a": "Autenticação em dois fatores",
+    "option_b": "Firewall de acesso automático",
+    "option_c": "Arquivo de formato criptografado",
+    "option_d": "Auditoria de fluxo aberto",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa desenvolveu o framework frontend React, amplamente usado em aplicações web?",
+    "option_a": "Google",
+    "option_b": "Meta (Facebook)",
+    "option_c": "Microsoft",
+    "option_d": "Twitter",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "O que significa a sigla 'BIOS' em um computador?",
+    "option_a": "Binary Integrated Operating System",
+    "option_b": "Base Internal Optical Storage",
+    "option_c": "Basic Input/Output System",
+    "option_d": "Bus Interface Optimization Service",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual protocolo de internet é composto por quatro grupos de números separados por pontos na sua versão 4?",
+    "option_a": "MAC",
+    "option_b": "ARP",
+    "option_c": "TLS",
+    "option_d": "IPv4",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual atriz e inventora co-desenvolveu na década de 1940 uma técnica de salto em frequência fundamental para comunicações sem fio?",
+    "option_a": "Hedy Lamarr",
+    "option_b": "Marie Curie",
+    "option_c": "Katherine Johnson",
+    "option_d": "Radia Perlman",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual console portátil da Sony foi lançado em 2004 com mídia em disco UMD?",
+    "option_a": "PlayStation Vita",
+    "option_b": "PSP (PlayStation Portable)",
+    "option_c": "Game Gear",
+    "option_d": "PlayStation Portal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em programação, o que significa a sigla 'ORM'?",
+    "option_a": "Open Runtime Machine",
+    "option_b": "Optical Resource Manager",
+    "option_c": "Object-Relational Mapping",
+    "option_d": "Output Routing Method",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do sistema de arquivos padrão usado atualmente pelo Windows em partições do sistema?",
+    "option_a": "EXT4",
+    "option_b": "APFS",
+    "option_c": "HFS+",
+    "option_d": "NTFS",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa criou o assistente de programação e plataforma de IA Claude?",
+    "option_a": "Anthropic",
+    "option_b": "Cohere",
+    "option_c": "Mistral AI",
+    "option_d": "Perplexity",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual plataforma de microblogging descentralizada usa o protocolo ActivityPub como base?",
+    "option_a": "Bluesky",
+    "option_b": "Mastodon",
+    "option_c": "Nostr",
+    "option_d": "Reddit",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em eletrônica e computação, o que é um transistor?",
+    "option_a": "Um cabo de fibra óptica para longa distância",
+    "option_b": "Um tipo de memória exclusivamente magnética",
+    "option_c": "Um componente semicondutor usado para amplificar ou chavear sinais elétricos",
+    "option_d": "Uma bateria recarregável de íons de lítio",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é a função do comando 'ping' no terminal de redes?",
+    "option_a": "Criptografar um disco rígido inteiro",
+    "option_b": "Reiniciar o roteador Wi-Fi remotamente",
+    "option_c": "Alterar a senha do administrador",
+    "option_d": "Testar a conectividade e o tempo de resposta até um host na rede",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa lançou o jogo The Legend of Zelda: Breath of the Wild em 2017?",
+    "option_a": "Nintendo",
+    "option_b": "Capcom",
+    "option_c": "Square Enix",
+    "option_d": "Bandai Namco",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "O que significa a sigla 'OCR' em processamento de documentos e imagens?",
+    "option_a": "Online Code Repository",
+    "option_b": "Optical Character Recognition",
+    "option_c": "Output Cache Register",
+    "option_d": "Open Cloud Runtime",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual versão da linguagem Python encerrou oficialmente seu suporte em 1º de janeiro de 2020?",
+    "option_a": "Python 1.5",
+    "option_b": "Python 3.0",
+    "option_c": "Python 2.7",
+    "option_d": "Python 3.8",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual tecnologia permite que múltiplos sistemas operacionais rodem isolados sobre um mesmo hardware físico através de um hypervisor?",
+    "option_a": "Overclocking",
+    "option_b": "Ray Tracing",
+    "option_c": "Defragmentação",
+    "option_d": "Virtualização",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual protocolo de segurança substituiu o antigo SSL para proteger conexões HTTPS modernas?",
+    "option_a": "TLS",
+    "option_b": "WEP",
+    "option_c": "FTP",
+    "option_d": "POP3",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do serviço de pagamento instantâneo criado pelo Banco Central do Brasil em 2020?",
+    "option_a": "TED",
+    "option_b": "Pix",
+    "option_c": "DOC",
+    "option_d": "Boleto Express",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa desenvolveu o computador pessoal Macintosh em 1984?",
+    "option_a": "IBM",
+    "option_b": "Commodore",
+    "option_c": "Apple",
+    "option_d": "Atari",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em inteligência artificial generativa, o que significa o termo 'alucinação'?",
+    "option_a": "Quando a placa de vídeo apresenta artefatos visuais na tela",
+    "option_b": "Quando o servidor cai por excesso de usuários",
+    "option_c": "Quando o modelo entra em loop infinito de desligamento",
+    "option_d": "Quando o modelo gera informações falsas ou inventadas com aparência confiante",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual linguagem de programação foi criada por Guido van Rossum e lançada pela primeira vez em 1991?",
+    "option_a": "Python",
+    "option_b": "Ruby",
+    "option_c": "Perl",
+    "option_d": "Lua",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual plataforma de hospedagem e streaming de jogos em nuvem do Google foi encerrada em janeiro de 2023?",
+    "option_a": "Luna",
+    "option_b": "Stadia",
+    "option_c": "GeForce Now",
+    "option_d": "OnLive",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do padrão sem fio que sucedeu o Wi-Fi 5 (802.11ac)?",
+    "option_a": "Wi-Fi 4 (802.11n)",
+    "option_b": "Bluetooth 5.3",
+    "option_c": "Wi-Fi 6 (802.11ax)",
+    "option_d": "Zigbee 3.0",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em bancos de dados, o que é Redis?",
+    "option_a": "Um navegador web focado em privacidade",
+    "option_b": "Um compilador para linguagem C",
+    "option_c": "Um sistema de arquivos distribuído para vídeos",
+    "option_d": "Um armazenamento de estrutura de dados em memória muito usado como cache",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual técnica gráfica simula o comportamento físico da luz em tempo real em jogos modernos?",
+    "option_a": "Ray Tracing",
+    "option_b": "Pixel Art",
+    "option_c": "Cel Shading",
+    "option_d": "V-Sync",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o significado da sigla 'IoT'?",
+    "option_a": "Input/Output Terminal",
+    "option_b": "Internet of Things (Internet das Coisas)",
+    "option_c": "Internal Optical Transmission",
+    "option_d": "Integrated Operating Tool",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual ferramenta de orquestração de contêineres foi originalmente criada pelo Google e doada à CNCF?",
+    "option_a": "Docker Swarm",
+    "option_b": "Nomad",
+    "option_c": "Kubernetes",
+    "option_d": "Vagrant",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do chip de segurança usado em computadores modernos e exigido oficialmente pelo Windows 11?",
+    "option_a": "CMOS 1.0",
+    "option_b": "PCIe 5.0",
+    "option_c": "SATA III",
+    "option_d": "TPM 2.0",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa desenvolveu a linguagem de programação Rust originalmente?",
+    "option_a": "Mozilla",
+    "option_b": "Oracle",
+    "option_c": "Apple",
+    "option_d": "IBM",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em redes sociais, o que o termo 'engajamento' geralmente mede?",
+    "option_a": "A velocidade da conexão do servidor",
+    "option_b": "As interações do público com publicações, como curtidas, comentários e compartilhamentos",
+    "option_c": "O tamanho em megabytes de cada vídeo enviado",
+    "option_d": "A quantidade de anúncios bloqueados pelo usuário",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual famosa linguagem de programação brasileira foi criada na PUC-Rio em 1993 e é muito usada em jogos como World of Warcraft e Roblox?",
+    "option_a": "Elixir",
+    "option_b": "Crystal",
+    "option_c": "Lua",
+    "option_d": "Zig",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "O que é um 'firewall' em segurança de redes?",
+    "option_a": "Um cabo blindado contra interferências eletromagnéticas",
+    "option_b": "Um software para aumentar o FPS em jogos",
+    "option_c": "Um formato de imagem vetorial",
+    "option_d": "Um sistema que monitora e filtra o tráfego de rede com base em regras de segurança",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual protocolo de rede é responsável por garantir entrega ordenada e confiável de pacotes na internet?",
+    "option_a": "TCP",
+    "option_b": "UDP",
+    "option_c": "ARP",
+    "option_d": "ICMP",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa criou o jogo Cyberpunk 2077 e a série The Witcher?",
+    "option_a": "Bethesda",
+    "option_b": "CD Projekt Red",
+    "option_c": "BioWare",
+    "option_d": "Square Enix",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do formato de arquivo de áudio sem perdas desenvolvido pela Xiph.Org Foundation como alternativa aberta ao MP3?",
+    "option_a": "AAC",
+    "option_b": "WMA",
+    "option_c": "FLAC",
+    "option_d": "MIDI",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "O que significa a sigla 'SaaS' no mercado de computação em nuvem?",
+    "option_a": "System as a Server",
+    "option_b": "Storage and Application Security",
+    "option_c": "Server Access and Support",
+    "option_d": "Software as a Service",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual componente de um smartphone mede a orientação e a rotação do aparelho para girar a tela ou controlar jogos?",
+    "option_a": "Giroscópio",
+    "option_b": "Barômetro",
+    "option_c": "Termistor",
+    "option_d": "Fotodiodo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa criou o sistema operacional ChromeOS?",
+    "option_a": "Microsoft",
+    "option_b": "Google",
+    "option_c": "Canonical",
+    "option_d": "Red Hat",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em inteligência artificial, o que é um 'dataset'?",
+    "option_a": "O cabo que conecta servidores em um rack",
+    "option_b": "A taxa de atualização de um monitor gamer",
+    "option_c": "Um conjunto estruturado de dados usado para treinar, validar ou testar modelos",
+    "option_d": "Um comando de terminal para apagar diretórios",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa desenvolveu o serviço de mapas colaborativos e trânsito em tempo real Waze antes de vendê-lo ao Google em 2013?",
+    "option_a": "TomTom",
+    "option_b": "Garmin",
+    "option_c": "Nokia",
+    "option_d": "Waze Mobile",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é a principal diferença entre armazenamento volátil (RAM) e não volátil (SSD/HD)?",
+    "option_a": "A memória volátil perde os dados quando o dispositivo é desligado",
+    "option_b": "A memória volátil só funciona em notebooks",
+    "option_c": "A memória não volátil não pode ser lida pelo processador",
+    "option_d": "A memória volátil armazena apenas arquivos de imagem",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual vulnerabilidade web ocorre quando entradas de usuário maliciosas alteram comandos enviados a um banco de dados?",
+    "option_a": "CSRF",
+    "option_b": "SQL Injection",
+    "option_c": "Clickjacking",
+    "option_d": "ARP Spoofing",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa desenvolveu o mecanismo de busca DuckDuckGo, conhecido pelo foco em privacidade?",
+    "option_a": "Mozilla Corporation",
+    "option_b": "Proton AG",
+    "option_c": "Duck Duck Go, Inc.",
+    "option_d": "Brave Software",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual foi o primeiro console doméstico da Microsoft?",
+    "option_a": "Xbox 360",
+    "option_b": "Xbox One",
+    "option_c": "Xbox Series S",
+    "option_d": "Xbox (original, lançado em 2001)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "O que significa a sigla 'LCD' em telas e monitores?",
+    "option_a": "Liquid Crystal Display",
+    "option_b": "Light Cathode Diode",
+    "option_c": "Linear Color Driver",
+    "option_d": "Low Contrast Device",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual navegador foi desenvolvido a partir de um projeto cofundado por Brendan Eich, criador do JavaScript?",
+    "option_a": "Vivaldi",
+    "option_b": "Brave",
+    "option_c": "Edge",
+    "option_d": "Safari",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Em redes de computadores, o que faz um endereço MAC?",
+    "option_a": "Identifica apenas sites hospedados nos EUA",
+    "option_b": "Define a velocidade contratada com a operadora",
+    "option_c": "Identifica de forma única a interface de rede física de um dispositivo",
+    "option_d": "Substitui a senha do roteador sem fio",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual empresa criou a família de modelos abertos de inteligência artificial chamada Llama?",
+    "option_a": "Google",
+    "option_b": "Microsoft",
+    "option_c": "OpenAI",
+    "option_d": "Meta",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual linguagem de programação foi desenvolvida pelo Google em 2009 por Robert Griesemer, Rob Pike e Ken Thompson?",
+    "option_a": "Go (Golang)",
+    "option_b": "Kotlin",
+    "option_c": "Carbon",
+    "option_d": "Dart",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual tecnologia móvel substituiu o chip físico plástico por um perfil digital programável direto no aparelho?",
+    "option_a": "MicroSD",
+    "option_b": "eSIM",
+    "option_c": "IrDA",
+    "option_d": "WAP",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da distribuição Linux baseada em Debian mantida pela empresa Canonical?",
+    "option_a": "Fedora",
+    "option_b": "Arch Linux",
+    "option_c": "Ubuntu",
+    "option_d": "openSUSE",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual jogo indie criado por Eric Barone (ConcernedApe) coloca o jogador no controle de uma fazenda herdada do avô?",
+    "option_a": "Terraria",
+    "option_b": "Hollow Knight",
+    "option_c": "Celeste",
+    "option_d": "Stardew Valley",
+    "correct_option": "D"
+  }
+]

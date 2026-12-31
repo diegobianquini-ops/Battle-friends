@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"O Rei Leão\" (1994), qual é o nome do tio vilão de Simba?",
+    "option_a": "Mufasa",
+    "option_b": "Scar",
+    "option_c": "Zazu",
+    "option_d": "Rafiki",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual ator interpreta Jack Dawson no filme \"Titanic\" (1997)?",
+    "option_a": "Brad Pitt",
+    "option_b": "Matt Damon",
+    "option_c": "Leonardo DiCaprio",
+    "option_d": "Tom Cruise",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"Friends\", qual é o nome da cafeteria onde os personagens costumam se reunir?",
+    "option_a": "Central Perk",
+    "option_b": "Luke's Diner",
+    "option_c": "MacLaren's",
+    "option_d": "Monk's Café",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Toy Story\", qual é o brinquedo protagonista que é um caubói?",
+    "option_a": "Buzz Lightyear",
+    "option_b": "Sr. Cabeça de Batata",
+    "option_c": "Rex",
+    "option_d": "Woody",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da escola de magia frequentada por Harry Potter?",
+    "option_a": "Beauxbatons",
+    "option_b": "Durmstrang",
+    "option_c": "Hogwarts",
+    "option_d": "Ilvermorny",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Tropa de Elite\" (2007), quem interpreta o Capitão Nascimento?",
+    "option_a": "Wagner Moura",
+    "option_b": "Lázaro Ramos",
+    "option_c": "Selton Mello",
+    "option_d": "Rodrigo Santoro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual personagem da série \"Chaves\" mora na casa de número 71?",
+    "option_a": "Seu Madruga",
+    "option_b": "Dona Clotilde",
+    "option_c": "Dona Florinda",
+    "option_d": "Professor Girafales",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Star Wars\", qual é a famosa frase dita por Darth Vader ao revelar sua paternidade a Luke Skywalker (em português)?",
+    "option_a": "Que a Força esteja com você",
+    "option_b": "Eu sou o seu mestre",
+    "option_c": "Venha para o lado sombrio",
+    "option_d": "Eu sou seu pai",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na animação \"Procurando Nemo\", qual é a espécie de peixe de Nemo e Marlin?",
+    "option_a": "Peixe-palhaço",
+    "option_b": "Peixe-espada",
+    "option_c": "Baiacu",
+    "option_d": "Cavalo-marinho",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"O Auto da Compadecida\" (2000), quais são os dois protagonistas inseparáveis interpretados por Matheus Nachtergaele e Selton Mello?",
+    "option_a": "João Grilo e Chicó",
+    "option_b": "Zé Pequeno e Bené",
+    "option_c": "Severino e Cangaceiro",
+    "option_d": "Lampião e Corisco",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual série sul-coreana da Netflix ficou mundialmente famosa por jogos infantis mortais e macacões rosa?",
+    "option_a": "All of Us Are Dead",
+    "option_b": "Round 6",
+    "option_c": "Alice in Borderland",
+    "option_d": "A Lição",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Vingadores\", qual herói utiliza um escudo circular feito de vibranium?",
+    "option_a": "Homem de Ferro",
+    "option_b": "Thor",
+    "option_c": "Capitão América",
+    "option_d": "Gavião Arqueiro",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual animação da Disney apresenta a canção \"Livre Estou\" (\"Let It Go\")?",
+    "option_a": "Enrolados",
+    "option_b": "Valente",
+    "option_c": "Moana",
+    "option_d": "Frozen",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"Breaking Bad\", qual disciplina Walter White lecionava antes de entrar no mundo do crime?",
+    "option_a": "Física",
+    "option_b": "Química",
+    "option_c": "Biologia",
+    "option_d": "Matemática",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Minha Mãe é uma Peça\", quem interpreta a personagem Dona Hermínia?",
+    "option_a": "Fábio Porchat",
+    "option_b": "Leandro Hassum",
+    "option_c": "Paulo Gustavo",
+    "option_d": "Marcelo Adnet",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do ogro verde que vive em um pântano na animação da DreamWorks lançada em 2001?",
+    "option_a": "Shrek",
+    "option_b": "Sulley",
+    "option_c": "Hulk",
+    "option_d": "Fiona",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Stranger Things\", como se chama o mundo paralelo sombrio habitado por monstros como o Demogorgon?",
+    "option_a": "Terra Média",
+    "option_b": "Submundo",
+    "option_c": "Mundo Invertido",
+    "option_d": "Dimensão X",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual carro funciona como máquina do tempo na trilogia \"De Volta para o Futuro\"?",
+    "option_a": "Ford Mustang",
+    "option_b": "DeLorean",
+    "option_c": "Chevrolet Camaro",
+    "option_d": "Porsche 911",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do filme brasileiro de 2002 dirigido por Fernando Meirelles sobre o crime organizado em uma favela do Rio de Janeiro?",
+    "option_a": "Carandiru",
+    "option_b": "Central do Brasil",
+    "option_c": "Ônibus 174",
+    "option_d": "Cidade de Deus",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"La Casa de Papel\", qual máscara os assaltantes usam durante os roubos?",
+    "option_a": "Salvador Dalí",
+    "option_b": "Pablo Picasso",
+    "option_c": "Guy Fawkes",
+    "option_d": "Frida Kahlo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Matrix\" (1999), qual cor de pílula Neo escolhe tomar para descobrir a verdade?",
+    "option_a": "Azul",
+    "option_b": "Verde",
+    "option_c": "Vermelha",
+    "option_d": "Amarela",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual família animada amarela mora na cidade fictícia de Springfield?",
+    "option_a": "Os Flintstones",
+    "option_b": "Os Simpsons",
+    "option_c": "Uma Família da Pesada",
+    "option_d": "Os Jetsons",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"O Senhor dos Anéis\", qual criatura é obcecada pelo Um Anel e o chama de \"Meu Precioso\"?",
+    "option_a": "Gandalf",
+    "option_b": "Legolas",
+    "option_c": "Saruman",
+    "option_d": "Gollum",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do ratinho que sonha em se tornar chef de cozinha em \"Ratatouille\"?",
+    "option_a": "Remy",
+    "option_b": "Stuart",
+    "option_c": "Jerry",
+    "option_d": "Mickey",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual filme de Steven Spielberg de 1993 mostra um parque temático povoado por dinossauros clonados?",
+    "option_a": "King Kong",
+    "option_b": "Jurassic Park",
+    "option_c": "Godzilla",
+    "option_d": "Avatar",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"The Office\" (EUA), quem é o gerente regional da filial de Scranton nas primeiras sete temporadas?",
+    "option_a": "Dwight Schrute",
+    "option_b": "Jim Halpert",
+    "option_c": "Michael Scott",
+    "option_d": "Andy Bernard",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Avatar\" (2009), qual é a cor da pele do povo Na'vi do planeta Pandora?",
+    "option_a": "Verde",
+    "option_b": "Roxa",
+    "option_c": "Prateada",
+    "option_d": "Azul",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual atriz brasileira interpretou Dora em \"Central do Brasil\" (1998)?",
+    "option_a": "Fernanda Montenegro",
+    "option_b": "Sônia Braga",
+    "option_c": "Glória Pires",
+    "option_d": "Marieta Severo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Os Incríveis\", qual é o poder de Violeta Pêra?",
+    "option_a": "Supervelocidade",
+    "option_b": "Invisibilidade e campos de força",
+    "option_c": "Elasticidade",
+    "option_d": "Controlar o gelo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual série médica de longa duração acompanha a rotina de Meredith Grey em Seattle?",
+    "option_a": "House",
+    "option_b": "The Good Doctor",
+    "option_c": "Grey's Anatomy",
+    "option_d": "Plantão Médico (ER)",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Piratas do Caribe\", qual é o nome do capitão interpretado por Johnny Depp?",
+    "option_a": "Hector Barbossa",
+    "option_b": "Will Turner",
+    "option_c": "Davy Jones",
+    "option_d": "Jack Sparrow",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na animação \"Divertida Mente\" (2015), quais são as cinco emoções originais na mente de Riley?",
+    "option_a": "Alegria, Tristeza, Raiva, Medo e Nojinho",
+    "option_b": "Alegria, Ansiedade, Raiva, Medo e Inveja",
+    "option_c": "Alegria, Tristeza, Vergonha, Tédio e Nojinho",
+    "option_d": "Amor, Tristeza, Raiva, Coragem e Medo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual super-herói da DC Comics é conhecido como o \"Homem-Morcego\" e protege Gotham City?",
+    "option_a": "Superman",
+    "option_b": "Batman",
+    "option_c": "Flash",
+    "option_d": "Aquaman",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Game of Thrones\", qual família nobre tem como lema \"O Inverno Está Chegando\"?",
+    "option_a": "Lannister",
+    "option_b": "Targaryen",
+    "option_c": "Stark",
+    "option_d": "Baratheon",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual personagem de \"Todo Mundo Odeia o Chris\" sempre diz \"Caramba, meu irmão!\" ou \"Não preciso disso, meu marido tem dois empregos\"?",
+    "option_a": "Tanya",
+    "option_b": "Senhorita Morello",
+    "option_c": "Peaches",
+    "option_d": "Rochelle",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Up: Altas Aventuras\", como Carl Fredricksen faz sua casa voar?",
+    "option_a": "Com milhares de balões coloridos",
+    "option_b": "Com turbinas de avião",
+    "option_c": "Com um dirigível mágico",
+    "option_d": "Com hélices gigantes",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual ator interpreta Dominic Toretto na franquia \"Velozes e Furiosos\"?",
+    "option_a": "Dwayne Johnson",
+    "option_b": "Vin Diesel",
+    "option_c": "Jason Statham",
+    "option_d": "Paul Walker",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da filha mórbida da Família Addams que ganhou série própria na Netflix interpretada por Jenna Ortega?",
+    "option_a": "Mortícia",
+    "option_b": "Enid",
+    "option_c": "Wandinha",
+    "option_d": "Sabrina",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Aladdin\" (1992), quem libera o Gênio ao esfregar um objeto mágico?",
+    "option_a": "Jafar",
+    "option_b": "Sultão",
+    "option_c": "Jasmine",
+    "option_d": "Aladdin",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o verdadeiro nome do Homem-Aranha na trilogia protagonizada por Tobey Maguire e na de Tom Holland?",
+    "option_a": "Peter Parker",
+    "option_b": "Miles Morales",
+    "option_c": "Bruce Wayne",
+    "option_d": "Clark Kent",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Forrest Gump\" (1994), a mãe de Forrest compara a vida a quê?",
+    "option_a": "Uma corrida de obstáculos",
+    "option_b": "Uma caixa de chocolates",
+    "option_c": "Uma viagem de trem",
+    "option_d": "Um livro aberto",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual criatura amarela e falante acompanha Ash Ketchum em \"Pokémon\"?",
+    "option_a": "Charmander",
+    "option_b": "Bulbasaur",
+    "option_c": "Pikachu",
+    "option_d": "Squirtle",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual filme de 2023 dirigido por Greta Gerwig foi estrelado por Margot Robbie como a famosa boneca da Mattel?",
+    "option_a": "Polly Pocket",
+    "option_b": "Bratz",
+    "option_c": "Monster High",
+    "option_d": "Barbie",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"Brooklyn Nine-Nine\", em qual cidade fica a 99ª delegacia?",
+    "option_a": "Nova York",
+    "option_b": "Chicago",
+    "option_c": "Los Angeles",
+    "option_d": "Boston",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Monstros S.A.\", o que gerava energia para a cidade de Monstrópolis no início do filme?",
+    "option_a": "Risos de adultos",
+    "option_b": "Gritos de susto de crianças",
+    "option_c": "Lágrimas de monstros",
+    "option_d": "Raios de tempestade",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da espada brilhante usada pelos Jedi e Sith em \"Star Wars\"?",
+    "option_a": "Tridente de plasma",
+    "option_b": "Bastão de energia",
+    "option_c": "Sabre de luz",
+    "option_d": "Lâmina estelar",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"O Poderoso Chefão\" (1972), qual é o sobrenome da família mafiosa protagonista?",
+    "option_a": "Soprano",
+    "option_b": "Tattaglia",
+    "option_c": "Barzini",
+    "option_d": "Corleone",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual animal marinho é o vilão central do filme \"Tubarão\" (1975), de Steven Spielberg?",
+    "option_a": "Um tubarão-branco",
+    "option_b": "Uma orca",
+    "option_c": "Um polvo gigante",
+    "option_d": "Um crocodilo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Carros\" (2006), qual é o nome do carro de corrida vermelho protagonista?",
+    "option_a": "Mate",
+    "option_b": "Relâmpago McQueen",
+    "option_c": "Doc Hudson",
+    "option_d": "Chick Hicks",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual série da HBO acompanha Joel e Ellie atravessando os Estados Unidos após uma pandemia causada por um fungo?",
+    "option_a": "The Walking Dead",
+    "option_b": "Station Eleven",
+    "option_c": "The Last of Us",
+    "option_d": "Sweet Tooth",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"A Bela e a Fera\", o que a Fera precisa fazer antes que a última pétala da rosa caia?",
+    "option_a": "Derrotar um dragão",
+    "option_b": "Construir uma biblioteca",
+    "option_c": "Encontrar um tesouro",
+    "option_d": "Amar e ser correspondido",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do personagem de Rowan Atkinson que quase nunca fala e usa terno de tweed com gravata fina?",
+    "option_a": "Mr. Bean",
+    "option_b": "Johnny English",
+    "option_c": "Charlie Chaplin",
+    "option_d": "Inspector Clouseau",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Homem de Ferro\" (2008), qual ator interpretou Tony Stark pela primeira vez nos cinemas?",
+    "option_a": "Chris Evans",
+    "option_b": "Robert Downey Jr.",
+    "option_c": "Mark Ruffalo",
+    "option_d": "Chris Hemsworth",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"How I Met Your Mother\", quem passa a série contando aos filhos como conheceu a mãe deles?",
+    "option_a": "Barney Stinson",
+    "option_b": "Marshall Eriksen",
+    "option_c": "Ted Mosby",
+    "option_d": "Robin Scherbatsky",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é a cor do carro Bumblebee na maioria dos filmes da franquia \"Transformers\"?",
+    "option_a": "Azul",
+    "option_b": "Vermelho",
+    "option_c": "Prata",
+    "option_d": "Amarelo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"E.T. - O Extraterrestre\", o que o alienígena quer fazer repetindo a frase \"E.T. telefone, minha casa\"?",
+    "option_a": "Ligar para seu planeta para voltar para casa",
+    "option_b": "Pedir uma pizza",
+    "option_c": "Avisar a polícia local",
+    "option_d": "Sintonizar uma rádio terrestre",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual desenho animado da Disney tem uma protagonista polinésia que navega pelo oceano com o semideus Maui?",
+    "option_a": "Raya e o Último Dragão",
+    "option_b": "Moana",
+    "option_c": "Encanto",
+    "option_d": "Mulan",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"The Big Bang Theory\", qual é a profissão de Sheldon Cooper e Leonard Hofstadter?",
+    "option_a": "Médicos",
+    "option_b": "Advogados",
+    "option_c": "Físicos",
+    "option_d": "Arquitetos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Se Eu Fosse Você\" (2006), Tony Ramos e Glória Pires interpretam um casal que passa por qual situação inusitada?",
+    "option_a": "Viajam para o século XIX",
+    "option_b": "Ficam invisíveis",
+    "option_c": "Ganham superpoderes",
+    "option_d": "Trocam de corpo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual vilão roxo da Marvel reúne as Joias do Infinito na Manopla do Infinito?",
+    "option_a": "Thanos",
+    "option_b": "Loki",
+    "option_c": "Ultron",
+    "option_d": "Duende Verde",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"O Mágico de Oz\" (1939), de que cor são os sapatinhos mágicos de Dorothy no filme?",
+    "option_a": "Prateados",
+    "option_b": "Vermelhos (rubi)",
+    "option_c": "Dourados",
+    "option_d": "Azuis",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual personagem da série \"Chaves\" está sempre chorando na parede dizendo \"Gentalha, gentalha!\" quando imita sua mãe?",
+    "option_a": "Nhonho",
+    "option_b": "Godinez",
+    "option_c": "Quico",
+    "option_d": "Chaves",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Madagascar\" (2005), qual animal é o personagem Alex?",
+    "option_a": "Uma zebra",
+    "option_b": "Uma girafa",
+    "option_c": "Um hipopótamo",
+    "option_d": "Um leão",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual prêmio máximo do cinema norte-americano tem formato de estatueta dourada?",
+    "option_a": "Oscar",
+    "option_b": "Emmy",
+    "option_c": "Grammy",
+    "option_d": "Tony",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"A Era do Gelo\", qual animal pré-histórico é o personagem Sid?",
+    "option_a": "Um mamute",
+    "option_b": "Uma preguiça",
+    "option_c": "Um tigre-dentes-de-sabre",
+    "option_d": "Um esquilo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual atriz interpreta Hermione Granger nos filmes de \"Harry Potter\"?",
+    "option_a": "Natalie Portman",
+    "option_b": "Keira Knightley",
+    "option_c": "Emma Watson",
+    "option_d": "Emma Stone",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"The Walking Dead\", qual tipo de criatura ameaça os sobreviventes?",
+    "option_a": "Vampiros",
+    "option_b": "Alienígenas",
+    "option_c": "Lobisomens",
+    "option_d": "Zumbis",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Rocky: Um Lutador\" (1976), qual esporte Rocky Balboa pratica?",
+    "option_a": "Boxe",
+    "option_b": "Judô",
+    "option_c": "Basquete",
+    "option_d": "Atletismo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual animação da Pixar conta a história de Miguel, um garoto mexicano apaixonado por música que vai para a Terra dos Mortos?",
+    "option_a": "Encanto",
+    "option_b": "Viva: A Vida é uma Festa",
+    "option_c": "Festa no Céu",
+    "option_d": "Soul",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do cachorro falante e medroso que resolve mistérios com Salsicha e seus amigos?",
+    "option_a": "Pluto",
+    "option_b": "Coragem",
+    "option_c": "Scooby-Doo",
+    "option_d": "Snoopy",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Jogos Vorazes\", qual arma Katniss Everdeen domina com maestria?",
+    "option_a": "Espada",
+    "option_b": "Lança",
+    "option_c": "Pistola",
+    "option_d": "Arco e flecha",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual filme da Pixar acompanha um robô compactador de lixo que fica sozinho na Terra?",
+    "option_a": "WALL-E",
+    "option_b": "Robôs",
+    "option_c": "Operação Big Hero",
+    "option_d": "O Gigante de Ferro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"Bridgerton\", qual cidade britânica serve de cenário principal para os bailes da alta sociedade?",
+    "option_a": "Edimburgo",
+    "option_b": "Londres",
+    "option_c": "Liverpool",
+    "option_d": "Manchester",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Meu Malvado Favorito\", como se chamam as pequenas criaturas amarelas que trabalham para Gru?",
+    "option_a": "Smurfs",
+    "option_b": "Oompa-Loompas",
+    "option_c": "Minions",
+    "option_d": "Ewoks",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual ator interpreta Neo em \"Matrix\" e John Wick na franquia de ação homônima?",
+    "option_a": "Liam Neeson",
+    "option_b": "Hugh Jackman",
+    "option_c": "Tom Hardy",
+    "option_d": "Keanu Reeves",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"O Diabo Veste Prada\" (2006), qual atriz interpreta a temida editora Miranda Priestly?",
+    "option_a": "Meryl Streep",
+    "option_b": "Anne Hathaway",
+    "option_c": "Sandra Bullock",
+    "option_d": "Nicole Kidman",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual série brasileira de ficção científica da Netflix se passa em um futuro distópico onde jovens de 20 anos passam pelo \"Processo\"?",
+    "option_a": "Sintonia",
+    "option_b": "3%",
+    "option_c": "Cidade Invisível",
+    "option_d": "Bom Dia, Verônica",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"As Branquelas\" (2004), qual dupla de agentes do FBI se disfarça de duas irmãs ricas?",
+    "option_a": "Will Smith e Martin Lawrence",
+    "option_b": "Eddie Murphy e Chris Rock",
+    "option_c": "Shawn e Marlon Wayans",
+    "option_d": "Jackie Chan e Chris Tucker",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do boneco assassino possuído pela alma de um criminoso na franquia \"Brinquedo Assassino\"?",
+    "option_a": "Annabelle",
+    "option_b": "Jigsaw",
+    "option_c": "Slappy",
+    "option_d": "Chucky",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Kung Fu Panda\", qual é o nome do panda que sonha em se tornar o Dragão Guerreiro?",
+    "option_a": "Po",
+    "option_b": "Shifu",
+    "option_c": "Tai Lung",
+    "option_d": "Oogway",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"Peaky Blinders\", em qual país se passa a história da família Shelby?",
+    "option_a": "Estados Unidos",
+    "option_b": "Inglaterra",
+    "option_c": "Irlanda do Norte",
+    "option_d": "Austrália",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual filme de Christopher Nolan de 2010 gira em torno de ladrões que invadem os sonhos das pessoas?",
+    "option_a": "Interestelar",
+    "option_b": "Amnésia",
+    "option_c": "A Origem",
+    "option_d": "Tenet",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"A Pequena Sereia\", qual é o nome do caranguejo compositor da corte do Rei Tritão?",
+    "option_a": "Linguado",
+    "option_b": "Sabidão",
+    "option_c": "Zazu",
+    "option_d": "Sebastião",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual atriz interpreta a Mulher-Maravilha nos filmes lançados em 2017 e 2020?",
+    "option_a": "Gal Gadot",
+    "option_b": "Scarlett Johansson",
+    "option_c": "Brie Larson",
+    "option_d": "Zendaya",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Como Treinar o Seu Dragão\", qual é o nome do dragão Fúria da Noite amigo de Soluço?",
+    "option_a": "Tempestade",
+    "option_b": "Banguela",
+    "option_c": "Bafo",
+    "option_d": "Melequento",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual filme nacional de 2019 dirigido por Kleber Mendonça Filho e Juliano Dornelles se passa em um povoado fictício no sertão nordestino que some do mapa?",
+    "option_a": "Aquarius",
+    "option_b": "Que Horas Ela Volta?",
+    "option_c": "Bacurau",
+    "option_d": "O Som ao Redor",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Top Gun\" (1986), qual ator interpreta o piloto Pete \"Maverick\" Mitchell?",
+    "option_a": "Mel Gibson",
+    "option_b": "Harrison Ford",
+    "option_c": "Val Kilmer",
+    "option_d": "Tom Cruise",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Na série \"The Crown\", qual monarca britânica é o foco central da narrativa ao longo das décadas?",
+    "option_a": "Rainha Elizabeth II",
+    "option_b": "Rainha Vitória",
+    "option_c": "Rainha Elizabeth I",
+    "option_d": "Rainha Mary",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Encanto\" (2021), qual membro da família Madrigal é proibido de ser mencionado na famosa música \"Não Falamos do...\"?",
+    "option_a": "Camilo",
+    "option_b": "Bruno",
+    "option_c": "Félix",
+    "option_d": "Agustín",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual ator interpreta Wolverine nos filmes dos \"X-Men\" desde 2000?",
+    "option_a": "Ryan Reynolds",
+    "option_b": "Christian Bale",
+    "option_c": "Hugh Jackman",
+    "option_d": "Ben Affleck",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Pânico\" (1996), qual é o apelido do assassino mascarado que liga para as vítimas perguntando sobre filmes de terror?",
+    "option_a": "Leatherface",
+    "option_b": "Michael Myers",
+    "option_c": "Jason Voorhees",
+    "option_d": "Ghostface",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual filme da Disney apresenta a história de uma jovem chinesa que se disfarça de homem para ir à guerra no lugar do pai?",
+    "option_a": "Mulan",
+    "option_b": "Pocahontas",
+    "option_c": "Branca de Neve",
+    "option_d": "Cinderela",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Crepúsculo\" (2008), Edward Cullen é um membro de qual tipo de criatura sobrenatural?",
+    "option_a": "Lobisomem",
+    "option_b": "Vampiro",
+    "option_c": "Bruxo",
+    "option_d": "Fantasma",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do ator que interpreta o pai de Chris (Julius) na série \"Todo Mundo Odeia o Chris\"?",
+    "option_a": "Tyler James Williams",
+    "option_b": "Chris Rock",
+    "option_c": "Terry Crews",
+    "option_d": "Kevin Hart",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Esqueceram de Mim\" (1990), para onde a família McCallister viaja quando deixa Kevin para trás no primeiro filme?",
+    "option_a": "Londres",
+    "option_b": "Roma",
+    "option_c": "Miami",
+    "option_d": "Paris",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual famoso filme de 1994 da Disney tem a música \"Ciclo Sem Fim\" na abertura?",
+    "option_a": "O Rei Leão",
+    "option_b": "Tarzan",
+    "option_c": "Hércules",
+    "option_d": "Mogli",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Pantera Negra\" (2018), qual é o nome do reino africano fictício avançado tecnologicamente?",
+    "option_a": "Genosha",
+    "option_b": "Wakanda",
+    "option_c": "Asgard",
+    "option_d": "Sokovia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual ator interpreta o protagonista da clássica série \"Um Maluco no Pedaço\"?",
+    "option_a": "Eddie Murphy",
+    "option_b": "Jamie Foxx",
+    "option_c": "Will Smith",
+    "option_d": "Martin Lawrence",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Em \"Shrek\", qual animal falante se torna o melhor amigo do ogro?",
+    "option_a": "Um gato",
+    "option_b": "Um porco",
+    "option_c": "Um lobo",
+    "option_d": "Um burro",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual diretor é famoso por ter criado filmes como \"Jurassic Park\", \"E.T. - O Extraterrestre\" e \"A Lista de Schindler\"?",
+    "option_a": "James Cameron",
+    "option_b": "George Lucas",
+    "option_c": "Ridley Scott",
+    "option_d": "Steven Spielberg",
+    "correct_option": "D"
+  }
+]

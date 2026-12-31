@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do processo metabólico em que a glicose é quebrada em duas moléculas de piruvato no citosol, gerando saldo líquido de 2 ATPs?",
+    "option_a": "Glicólise",
+    "option_b": "Ciclo de Krebs",
+    "option_c": "Beta-oxidação",
+    "option_d": "Gliconeogênese",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual física austro-sueca desempenhou papel fundamental na explicação teórica da fissão nuclear em 1938-1939 junto com Otto Frisch?",
+    "option_a": "Emmy Noether",
+    "option_b": "Lise Meitner",
+    "option_c": "Chien-Shiung Wu",
+    "option_d": "Irène Joliot-Curie",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Na tabela periódica, qual elemento químico tem símbolo 'W'?",
+    "option_a": "Vanádio",
+    "option_b": "Bismuto",
+    "option_c": "Tungstênio",
+    "option_d": "Zircônio",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do ponto de Lagrange onde opera o Telescópio Espacial James Webb em órbita ao redor do Sol?",
+    "option_a": "L1 do sistema Terra-Lua",
+    "option_b": "L4 do sistema Sol-Terra",
+    "option_c": "L5 do sistema Terra-Lua",
+    "option_d": "L2 do sistema Sol-Terra",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual par de nervos cranianos é o décimo par (NC X), responsável por grande parte da inervação parassimpática de órgãos torácicos e abdominais?",
+    "option_a": "Nervo vago",
+    "option_b": "Nervo trigêmeo",
+    "option_c": "Nervo troclear",
+    "option_d": "Nervo hipoglosso",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual equação da termodinâmica química relaciona variação da energia livre de Gibbs (ΔG), entalpia (ΔH), temperatura (T) e entropia (ΔS) a temperatura e pressão constantes?",
+    "option_a": "ΔG = ΔH + TΔS",
+    "option_b": "ΔG = ΔH - TΔS",
+    "option_c": "ΔG = TΔS - ΔH",
+    "option_d": "ΔG = ΔH / TΔS",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual constante física fundamental vale aproximadamente 6,626 × 10^-34 J·s?",
+    "option_a": "Constante de Boltzmann",
+    "option_b": "Constante de Avogadro",
+    "option_c": "Constante de Planck",
+    "option_d": "Constante de Faraday",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual enzima sintetiza uma fita de DNA usando uma fita de RNA como molde nos retrovírus?",
+    "option_a": "RNA polimerase II",
+    "option_b": "DNA helicase",
+    "option_c": "Topoisomerase I",
+    "option_d": "Transcriptase reversa",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Como é chamado o limite máximo de massa (cerca de 1,44 massas solares) que uma estrela anã branca pode suportar antes de colapsar pela degenerescência eletrônica?",
+    "option_a": "Limite de Chandrasekhar",
+    "option_b": "Limite de Roche",
+    "option_c": "Raio de Schwarzschild",
+    "option_d": "Limite de Eddington",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual estrutura do néfron realiza a filtração inicial do plasma sanguíneo para formar o filtrado glomerular?",
+    "option_a": "Alça de Henle",
+    "option_b": "Glomérulo renal",
+    "option_c": "Ducto coletor",
+    "option_d": "Pelve renal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da síndrome de imunodeficiência primária rara ou do princípio que impede dois férmions idênticos de ocuparem exatamente o mesmo estado quântico simultaneamente?",
+    "option_a": "Princípio da Correspondência",
+    "option_b": "Efeito Casimir",
+    "option_c": "Princípio da Exclusão de Pauli",
+    "option_d": "Teorema de Bell",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Na classificação ecológica proposta por G. E. Hutchinson, o conjunto de condições ambientais e recursos em que uma espécie pode sobreviver sem a presença de competidores é chamado de:",
+    "option_a": "Nicho realizado",
+    "option_b": "Biótopo efetivo",
+    "option_c": "Clímax edáfico",
+    "option_d": "Nicho fundamental",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual ácido carboxílico é encontrado naturalmente no veneno de muitas formigas e dá nome à classe mais simples dos ácidos carboxílicos?",
+    "option_a": "Ácido fórmico (metanoico)",
+    "option_b": "Ácido butírico",
+    "option_c": "Ácido propanoico",
+    "option_d": "Ácido benzoico",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual físico brasileiro foi um dos coautores do trabalho que descobriu o méson pi (píon) nos raios cósmicos em 1947?",
+    "option_a": "Mário Schenberg",
+    "option_b": "César Lattes",
+    "option_c": "José Leite Lopes",
+    "option_d": "Gleiser Marcelo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual proteína estrutural forma a maior parte da matriz extracelular dos tendões, ligamentos e derme nos mamíferos?",
+    "option_a": "Actina",
+    "option_b": "Tubulina",
+    "option_c": "Colágeno",
+    "option_d": "Miosina",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do fenômeno astronômico em que um corpo que orbita outro se aproxima além da distância crítica em que as forças de maré superam sua autogravidade, podendo se desintegrar?",
+    "option_a": "Paradoxo de Olbers",
+    "option_b": "Efeito Yarkovsky",
+    "option_c": "Resonância de Kozai",
+    "option_d": "Limite de Roche",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Na eletrofisiologia cardíaca, qual estrutura anatômica atua como o marcapasso natural primário do coração humano?",
+    "option_a": "Nó sinoatrial",
+    "option_b": "Feixe de His",
+    "option_c": "Fibras de Purkinje",
+    "option_d": "Valva mitral",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o valor aproximado da constante de Avogadro?",
+    "option_a": "1,602 × 10^-19 mol^-1",
+    "option_b": "6,022 × 10^23 mol^-1",
+    "option_c": "8,314 × 10^2 mol^-1",
+    "option_d": "9,806 × 10^5 mol^-1",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual classe de imunoglobulinas (anticorpos) predomina nas secreções mucosas, como saliva, lágrimas e leite materno?",
+    "option_a": "IgE",
+    "option_b": "IgD",
+    "option_c": "IgA",
+    "option_d": "IgM",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da técnica de edição genética derivada de um sistema de defesa bacteriano descoberto com participação decisiva de Emmanuelle Charpentier e Jennifer Doudna?",
+    "option_a": "PCR quantitativa",
+    "option_b": "Eletroforese capilar",
+    "option_c": "Southern blot",
+    "option_d": "CRISPR-Cas9",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual partícula elementar media a interação nuclear forte entre quarks no Modelo Padrão da física de partículas?",
+    "option_a": "Glúon",
+    "option_b": "Bóson W",
+    "option_c": "Fóton",
+    "option_d": "Neutrino do múon",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual elemento químico recebeu esse nome em referência à cidade sueca de Ytterby, junto com itérbio, térbio e érbio?",
+    "option_a": "Escândio",
+    "option_b": "Ítrio",
+    "option_c": "Lantânio",
+    "option_d": "Hólmio",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do pequeno espaço entre dois neurônios onde ocorre a transmissão química ou elétrica do impulso nervoso?",
+    "option_a": "Nódulo de Ranvier",
+    "option_b": "Bainha de mielina",
+    "option_c": "Fenda sináptica",
+    "option_d": "Corpo de Nissl",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual tipo de supernova ocorre quando uma anã branca em sistema binário acumula matéria e ultrapassa seu limite de estabilidade, explodindo com luminosidade bastante uniforme?",
+    "option_a": "Supernova tipo II",
+    "option_b": "Supernova tipo Ib",
+    "option_c": "Hipernova tipo Ic",
+    "option_d": "Supernova tipo Ia",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da enzima responsável por fixar o CO2 atmosférico na ribulose-1,5-bisfosfato durante o ciclo de Calvin da fotossíntese?",
+    "option_a": "RuBisCO",
+    "option_b": "Catalase",
+    "option_c": "Nitrogenase",
+    "option_d": "ATP sintase",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Em óptica física, qual experimento histórico de 1801 demonstrou a natureza ondulatória da luz por meio de franjas de interferência?",
+    "option_a": "Experimento de Michelson-Morley",
+    "option_b": "Experimento da dupla fenda de Young",
+    "option_c": "Experimento de Rutherford",
+    "option_d": "Experimento de Stern-Gerlach",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual vitamina do complexo B tem o nome químico 'cobalamina' por conter um átomo de cobalto em sua estrutura?",
+    "option_a": "Vitamina B1",
+    "option_b": "Vitamina B6",
+    "option_c": "Vitamina B12",
+    "option_d": "Vitamina B9",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do fenômeno em que espécies não aparentadas evoluem características semelhantes por viverem em ambientes parecidos?",
+    "option_a": "Irradiação adaptativa",
+    "option_b": "Deriva genética",
+    "option_c": "Especiação simpátrica",
+    "option_d": "Evolução convergente",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o número atômico do elemento químico ouro (Au)?",
+    "option_a": "79",
+    "option_b": "47",
+    "option_c": "82",
+    "option_d": "74",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual área do córtex cerebral humano, localizada geralmente no lobo frontal esquerdo, é associada principalmente à produção da fala articulada?",
+    "option_a": "Área de Wernicke",
+    "option_b": "Área de Broca",
+    "option_c": "Giro fusiforme",
+    "option_d": "Córtex entorrinal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é a principal reação nuclear que gera energia no núcleo do Sol atualmente?",
+    "option_a": "Fissão do urânio-235",
+    "option_b": "Ciclo triplo-alfa",
+    "option_c": "Cadeia próton-próton",
+    "option_d": "Captura neutrônica rápida",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual doença autoimune destrói progressivamente a bainha de mielina dos axônios no sistema nervoso central?",
+    "option_a": "Doença de Huntington",
+    "option_b": "Miastenia gravis",
+    "option_c": "Síndrome de Marfan",
+    "option_d": "Esclerose múltipla",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Na mecânica dos fluidos, qual teorema relaciona pressão estática, velocidade do escoamento e altura em um fluido ideal incompressível em regime estacionário?",
+    "option_a": "Equação de Bernoulli",
+    "option_b": "Lei de Stokes",
+    "option_c": "Lei de Fourier",
+    "option_d": "Lei de Fick",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da transição em química em que um sistema passa diretamente do estado gasoso para o sólido, também chamada de ressublimação?",
+    "option_a": "Fusão fracionada",
+    "option_b": "Deposição",
+    "option_c": "Ebulição nucleada",
+    "option_d": "Destilação azeotrópica",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual pesquisadora britânica obteve a célebre 'Fotografia 51' por difração de raios X, essencial para desvendar a dupla hélice do DNA?",
+    "option_a": "Barbara McClintock",
+    "option_b": "Dorothy Hodgkin",
+    "option_c": "Rosalind Franklin",
+    "option_d": "Gerty Cori",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual conceito ecológico descreve o papel desempenhado por organismos capazes de modificar fisicamente o habitat, como castores construindo represas ou corais formando recifes?",
+    "option_a": "Espécie indicadora",
+    "option_b": "Espécie pioneira",
+    "option_c": "Espécie exótica invasora",
+    "option_d": "Engenheiro de ecossistema",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da lua geologicamente mais ativa do Sistema Solar, repleta de vulcões de enxofre causados pelo aquecimento de maré de Júpiter?",
+    "option_a": "Io",
+    "option_b": "Calisto",
+    "option_c": "Fobos",
+    "option_d": "Caronte",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o principal neurotransmissor excitatório do sistema nervoso central de mamíferos?",
+    "option_a": "GABA",
+    "option_b": "Glutamato",
+    "option_c": "Glicina",
+    "option_d": "Melatonina",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual lei da termodinâmica proíbe a construção de um moto-perpétuo de segunda espécie, afirmando que a entropia de um sistema isolado nunca diminui?",
+    "option_a": "Lei Zero da Termodinâmica",
+    "option_b": "Primeira Lei da Termodinâmica",
+    "option_c": "Segunda Lei da Termodinâmica",
+    "option_d": "Terceira Lei da Termodinâmica",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual ácido forte é formado pela dissolução de dióxido de enxofre oxidado em água na atmosfera, contribuindo fortemente para a chuva ácida?",
+    "option_a": "Ácido fosfórico",
+    "option_b": "Ácido fluorídrico",
+    "option_c": "Ácido bórico",
+    "option_d": "Ácido sulfúrico",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual processo celular degrada organelas danificadas e proteínas velhas dentro de vacúolos autofágicos fundidos a lisossomos?",
+    "option_a": "Autofagia",
+    "option_b": "Pinocitose",
+    "option_c": "Exocitose",
+    "option_d": "Citocinese",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual grande telescópio de ondas gravitacionais fez em 2015 a primeira detecção direta de ondas gravitacionais geradas pela fusão de dois buracos negros?",
+    "option_a": "ALMA",
+    "option_b": "LIGO",
+    "option_c": "VLT",
+    "option_d": "Arecibo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual exame laboratorial amplifica milhões de cópias de um segmento específico de DNA por meio de ciclos térmicos com DNA polimerase termoestável?",
+    "option_a": "ELISA",
+    "option_b": "Western blot",
+    "option_c": "PCR",
+    "option_d": "Cintilografia",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Em química quântica, qual regra afirma que orbitais degenerados devem ser preenchidos primeiro com um elétron cada e com spins paralelos antes de ocorrer emparelhamento?",
+    "option_a": "Regra do octeto",
+    "option_b": "Princípio de Le Chatelier",
+    "option_c": "Lei de Raoult",
+    "option_d": "Regra de Hund",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual estrutura do ouvido interno humano contém as células ciliadas responsáveis por converter vibrações mecânicas em sinais elétricos auditivos?",
+    "option_a": "Cóclea",
+    "option_b": "Bigorna",
+    "option_c": "Estribo",
+    "option_d": "Martelo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da radiação eletromagnética remanescente do Universo primordial, descoberta em 1965 por Arno Penzias e Robert Wilson?",
+    "option_a": "Radiação Cherenkov",
+    "option_b": "Radiação cósmica de fundo em micro-ondas",
+    "option_c": "Radiação síncrotron",
+    "option_d": "Radiação de Hawking",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual conceito ecológico mede a fração da radiação solar incidente que uma superfície planetária reflete de volta para o espaço?",
+    "option_a": "Emissividade",
+    "option_b": "Entalpia",
+    "option_c": "Albedo",
+    "option_d": "Turbidez",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual medicamento clássico derivado originalmente da casca do salgueiro tem como nome químico ácido acetilsalicílico?",
+    "option_a": "Paracetamol",
+    "option_b": "Ibuprofeno",
+    "option_c": "Dipirona",
+    "option_d": "Aspirina",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual partícula elementar neutra foi prevista teoricamente por Wolfgang Pauli em 1930 para preservar a conservação de energia e momento no decaimento beta?",
+    "option_a": "Neutrino",
+    "option_b": "Pósitron",
+    "option_c": "Quark top",
+    "option_d": "Bóson Z",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual técnica de separação de misturas utiliza diferenças na afinidade dos componentes entre uma fase estacionária e uma fase móvel?",
+    "option_a": "Decantação",
+    "option_b": "Cromatografia",
+    "option_c": "Levigação",
+    "option_d": "Sublimação fracionada",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual hormônio secretado pelo córtex adrenal regula principalmente a reabsorção de sódio e a excreção de potássio nos rins?",
+    "option_a": "Vasopressina",
+    "option_b": "Glucagon",
+    "option_c": "Aldosterona",
+    "option_d": "Ocitocina",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual lei da genética mendeliana trata da separação independente dos pares de alelos situados em cromossomos diferentes durante a formação dos gametas?",
+    "option_a": "Lei da Dominância Completa",
+    "option_b": "Primeira Lei de Mendel",
+    "option_c": "Princípio de Hardy-Weinberg",
+    "option_d": "Segunda Lei de Mendel",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do fenômeno físico em que um material perde completamente sua resistência elétrica abaixo de uma temperatura crítica?",
+    "option_a": "Supercondutividade",
+    "option_b": "Ferromagnetismo",
+    "option_c": "Piezoeletricidade",
+    "option_d": "Termoluminescência",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o maior reservatório de carbono na superfície e subsuperfície rasa ativa dos oceanos e rochas da Terra, considerando rochas sedimentares carbonáticas?",
+    "option_a": "Atmosfera",
+    "option_b": "Litosfera",
+    "option_c": "Biomassa florestal",
+    "option_d": "Criosfera",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual gás nobre possui número atômico 54 e é usado em lâmpadas de flash de alta intensidade e propulsores iônicos espaciais?",
+    "option_a": "Criptônio",
+    "option_b": "Radônio",
+    "option_c": "Xenônio",
+    "option_d": "Argônio",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é a unidade no Sistema Internacional para fluxo luminoso?",
+    "option_a": "Candela",
+    "option_b": "Lux",
+    "option_c": "Weber",
+    "option_d": "Lúmen",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual patologia clínica resulta da produção insuficiente ou ausência do hormônio antidiurético (vasopressina) ou da insensibilidade renal a ele?",
+    "option_a": "Diabetes insipidus",
+    "option_b": "Síndrome de Cushing",
+    "option_c": "Doença de Graves",
+    "option_d": "Acromegalia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Em astronomia, o que indica aproximadamente um parsec?",
+    "option_a": "1 ano-luz",
+    "option_b": "3,26 anos-luz",
+    "option_c": "10 unidades astronômicas",
+    "option_d": "32,6 anos-luz",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual grupo funcional orgânico é caracterizado por um átomo de oxigênio ligado entre dois átomos de carbono (R-O-R')?",
+    "option_a": "Éster",
+    "option_b": "Cetona",
+    "option_c": "Éter",
+    "option_d": "Aldeído",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual proteína plasmática sintetizada pelo fígado é convertida em fibrina pela trombina na etapa final da coagulação sanguínea?",
+    "option_a": "Transferrina",
+    "option_b": "Ferritina",
+    "option_c": "Mioglobina",
+    "option_d": "Fibrinogênio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual tipo de decaimento radioativo ocorre quando um núcleo atômico emite um núcleo de hélio-4 (2 prótons e 2 nêutrons)?",
+    "option_a": "Decaimento alfa",
+    "option_b": "Decaimento beta menos",
+    "option_c": "Emissão gama",
+    "option_d": "Captura eletrônica",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual complexo enzimático localizado na membrana interna mitocondrial sintetiza ATP aproveitando o gradiente eletroquímico de prótons?",
+    "option_a": "Citocromo P450",
+    "option_b": "ATP sintase",
+    "option_c": "Piruvato quinase",
+    "option_d": "Hexoquinase",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual camada atmosférica terrestre concentra grande parte dos meteoroides que se vaporizam ao entrar na atmosfera e apresenta as menores temperaturas?",
+    "option_a": "Troposfera",
+    "option_b": "Estratosfera",
+    "option_c": "Mesosfera",
+    "option_d": "Exosfera",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da hipótese ecológica segundo a qual um predador de topo pode regular indiretamente a abundância de produtores primários ao controlar herbívoros?",
+    "option_a": "Sucessão secundária",
+    "option_b": "Exclusão competitiva",
+    "option_c": "Efeito Allee",
+    "option_d": "Cascata trófica",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o símbolo químico do antimônio?",
+    "option_a": "Sb",
+    "option_b": "Am",
+    "option_c": "At",
+    "option_d": "An",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual exame diagnóstico utiliza ressonância de núcleos de hidrogênio em campos magnéticos intensos sem usar radiação ionizante?",
+    "option_a": "Tomografia computadorizada",
+    "option_b": "Ressonância magnética",
+    "option_c": "PET-CT",
+    "option_d": "Fluoroscopia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual partícula subatômica foi observada experimentalmente em 2012 no LHC do CERN, confirmando o mecanismo responsável por dar massa a partículas elementares como os bósons W e Z?",
+    "option_a": "Gráviton",
+    "option_b": "Táquion",
+    "option_c": "Bóson de Higgs",
+    "option_d": "Axion",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da região esférica hipotética muito além do Cinturão de Kuiper considerada a fonte principal dos cometas de longo período?",
+    "option_a": "Nuvem de Magalhães",
+    "option_b": "Divisão de Cassini",
+    "option_c": "Braço de Órion",
+    "option_d": "Nuvem de Oort",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual enzima digestiva secretada no estômago na forma inativa de pepsinogênio é ativada pelo pH ácido para iniciar a hidrólise de proteínas?",
+    "option_a": "Pepsina",
+    "option_b": "Amilase",
+    "option_c": "Maltase",
+    "option_d": "Lactase",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Na teoria ácido-base de Brønsted-Lowry, como é definida uma base?",
+    "option_a": "Espécie doadora de prótons (H+)",
+    "option_b": "Espécie receptora de prótons (H+)",
+    "option_c": "Espécie receptora de elétrons exclusivamente",
+    "option_d": "Espécie que libera apenas íons hidrônio",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da menor unidade funcional contrátil de uma fibra muscular estriada?",
+    "option_a": "Axônio",
+    "option_b": "Sarcolema",
+    "option_c": "Sarcômero",
+    "option_d": "Osteócito",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual fenômeno eletromagnético descrito pela Lei de Faraday explica o funcionamento básico dos geradores e transformadores?",
+    "option_a": "Efeito Zeeman",
+    "option_b": "Efeito Hall",
+    "option_c": "Polarização dielétrica",
+    "option_d": "Indução eletromagnética",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual protozoário flagelado é o agente etiológico da doença de Chagas?",
+    "option_a": "Trypanosoma cruzi",
+    "option_b": "Plasmodium falciparum",
+    "option_c": "Leishmania infantum",
+    "option_d": "Toxoplasma gondii",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome dado a átomos de um mesmo elemento químico que possuem o mesmo número de prótons, mas números diferentes de nêutrons?",
+    "option_a": "Isóbaros",
+    "option_b": "Isótopos",
+    "option_c": "Isótonos",
+    "option_d": "Alótropos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Em biologia evolutiva, o que são estruturas homólogas entre duas espécies diferentes?",
+    "option_a": "Estruturas sem função em qualquer organismo vivo",
+    "option_b": "Estruturas idênticas causadas apenas por mutações recentes",
+    "option_c": "Estruturas com origem embrionária e ancestralidade comum",
+    "option_d": "Estruturas que surgem apenas por evolução convergente",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual astrofísica britânica descobriu em 1967 os primeiros pulsares ao detectar sinais periódicos de rádio?",
+    "option_a": "Vera Rubin",
+    "option_b": "Henrietta Swan Leavitt",
+    "option_c": "Cecilia Payne-Gaposchkin",
+    "option_d": "Jocelyn Bell Burnell",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o pH aproximado normal do sangue arterial humano em um indivíduo saudável?",
+    "option_a": "7,35 a 7,45",
+    "option_b": "6,10 a 6,35",
+    "option_c": "7,80 a 8,10",
+    "option_d": "5,50 a 6,00",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual grandeza física é medida em Tesla (T) no Sistema Internacional?",
+    "option_a": "Fluxo elétrico",
+    "option_b": "Densidade de fluxo magnético",
+    "option_c": "Capacitância elétrica",
+    "option_d": "Indutância elétrica",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual processo biológico vegetal utiliza o floema para transportar compostos orgânicos, como a sacarose, das fontes fotossintéticas para drenos como raízes e frutos?",
+    "option_a": "Gutação",
+    "option_b": "Fotólise da água",
+    "option_c": "Translocação",
+    "option_d": "Vernalização",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual reação química clássica de laboratório aquece um éster na presença de uma base forte, como NaOH, produzindo sabão e glicerol quando parte de triglicerídeos?",
+    "option_a": "Esterificação de Fischer",
+    "option_b": "Halogenação radicalar",
+    "option_c": "Ozonólise",
+    "option_d": "Saponificação",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual doença genética autossômica recessiva afeta canais de cloreto (gene CFTR), provocando muco espesso nos pulmões e pâncreas?",
+    "option_a": "Fibrose cística",
+    "option_b": "Síndrome de Down",
+    "option_c": "Distrofia muscular de Duchenne",
+    "option_d": "Doença de Tay-Sachs",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual princípio da química afirma que, se um sistema em equilíbrio sofre uma perturbação externa, ele tende a se ajustar para minimizar essa perturbação?",
+    "option_a": "Lei de Hess",
+    "option_b": "Princípio de Le Chatelier",
+    "option_c": "Lei de Dalton",
+    "option_d": "Lei de Graham",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do desvio gravitacional da luz emitida por objetos distantes ao passar perto de grandes concentrações de massa, como aglomerados de galáxias?",
+    "option_a": "Deslocamento de Wien",
+    "option_b": "Efeito Compton",
+    "option_c": "Lente gravitacional",
+    "option_d": "Precessão de Larmor",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual estrutura embrionária ou adulta no sistema circulatório conecta a artéria pulmonar à aorta no feto, fechando-se normalmente após o nascimento?",
+    "option_a": "Válvula tricúspide",
+    "option_b": "Seio coronário",
+    "option_c": "Veia cava inferior",
+    "option_d": "Canal arterial",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da zona de transição ecológica entre dois biomas ou comunidades distintas, frequentemente com elevada diversidade?",
+    "option_a": "Ecótono",
+    "option_b": "Biótopo",
+    "option_c": "Biocenose",
+    "option_d": "Edafossistema",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual propriedade coligativa explica por que adicionar sal à água diminui sua temperatura de congelamento?",
+    "option_a": "Tonoscopia",
+    "option_b": "Crioscopia",
+    "option_c": "Ebulioscopia",
+    "option_d": "Osmometria",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do efeito quântico em que elétrons são emitidos de um material metálico quando atingido por luz de frequência acima de um limiar mínimo?",
+    "option_a": "Efeito Stark",
+    "option_b": "Efeito Tunneling",
+    "option_c": "Efeito fotoelétrico",
+    "option_d": "Efeito Meissner",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual hormônio produzido pelas células beta das ilhotas pancreáticas é secretado em quantidade equimolar à insulina (a partir da pró-insulina) e serve como marcador clínico de produção endógena de insulina?",
+    "option_a": "Somatostatina",
+    "option_b": "Grelina",
+    "option_c": "Leptina",
+    "option_d": "Peptídeo C",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual sequência de bases no DNA ou RNA mensageiro atua tipicamente como códon de iniciação da tradução em eucariotos (codificando metionina)?",
+    "option_a": "AUG",
+    "option_b": "UAA",
+    "option_c": "UGA",
+    "option_d": "UAG",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da linha no diagrama de fases em que sólido, líquido e gás de uma substância pura coexistem em equilíbrio?",
+    "option_a": "Ponto crítico",
+    "option_b": "Ponto triplo",
+    "option_c": "Ponto eutético",
+    "option_d": "Ponto isoelétrico",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual astrônoma norte-americana apresentou na década de 1970 evidências observacionais decisivas da matéria escura por meio das curvas de rotação de galáxias espirais?",
+    "option_a": "Annie Jump Cannon",
+    "option_b": "Maria Mitchell",
+    "option_c": "Vera Rubin",
+    "option_d": "Nancy Grace Roman",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da enzima hepática ou processo em que grupos amino são removidos de aminoácidos formando amônia posteriormente convertida em ureia?",
+    "option_a": "Transesterificação",
+    "option_b": "Fosforilação oxidativa",
+    "option_c": "Glicogenólise",
+    "option_d": "Desaminação oxidativa",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual fenômeno atmosférico-oceânico periódico envolve o aquecimento anômalo das águas superficiais do Oceano Pacífico Equatorial Central e Oriental?",
+    "option_a": "El Niño",
+    "option_b": "La Niña",
+    "option_c": "Dipolo do Atlântico negativo",
+    "option_d": "Oscilação Antártica",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Em eletromagnetismo, qual é o nome da lei que afirma que a força eletromotriz induzida sempre se opõe à variação do fluxo magnético que a produziu?",
+    "option_a": "Lei de Biot-Savart",
+    "option_b": "Lei de Lenz",
+    "option_c": "Lei de Coulomb",
+    "option_d": "Lei de Ampère",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual grupo de plantas avasculares inclui os musgos e hepáticas?",
+    "option_a": "Pteridófitas",
+    "option_b": "Gimnospermas",
+    "option_c": "Briófitas",
+    "option_d": "Cianofíceas",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da proteína motora que caminha ao longo dos microtúbulos em direção à extremidade positiva, transportando vesículas no interior celular?",
+    "option_a": "Dineína",
+    "option_b": "Clatrina",
+    "option_c": "Integrina",
+    "option_d": "Cinesina",
+    "correct_option": "D"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o número de oxidação do enxofre no ácido sulfúrico (H2SO4)?",
+    "option_a": "+6",
+    "option_b": "+4",
+    "option_c": "-2",
+    "option_d": "+2",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual tipo de célula da glia forma a bainha de mielina nos axônios do sistema nervoso periférico?",
+    "option_a": "Astrócitos",
+    "option_b": "Células de Schwann",
+    "option_c": "Oligodendrócitos",
+    "option_d": "Micróglia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual planeta do Sistema Solar tem a menor densidade média, sendo menor que a da água líquida (cerca de 0,69 g/cm³)?",
+    "option_a": "Urano",
+    "option_b": "Júpiter",
+    "option_c": "Saturno",
+    "option_d": "Netuno",
+    "correct_option": "C"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do distúrbio ácido-básico caracterizado por pH arterial abaixo de 7,35 acompanhado de elevação primária da PaCO2 por hipoventilação alveolar?",
+    "option_a": "Alcalose metabólica",
+    "option_b": "Acidose metabólica",
+    "option_c": "Alcalose respiratória",
+    "option_d": "Acidose respiratória",
+    "correct_option": "D"
+  }
+]

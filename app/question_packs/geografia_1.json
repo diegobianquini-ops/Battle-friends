@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do Brasil?",
+    "option_a": "Brasília",
+    "option_b": "Rio de Janeiro",
+    "option_c": "São Paulo",
+    "option_d": "Belo Horizonte",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Em qual região do Brasil está localizado o estado da Bahia?",
+    "option_a": "Norte",
+    "option_b": "Nordeste",
+    "option_c": "Sudeste",
+    "option_d": "Centro-Oeste",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o maior estado do Brasil em área territorial?",
+    "option_a": "Pará",
+    "option_b": "Mato Grosso",
+    "option_c": "Amazonas",
+    "option_d": "Minas Gerais",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o menor estado do Brasil em área territorial?",
+    "option_a": "Alagoas",
+    "option_b": "Rio de Janeiro",
+    "option_c": "Espírito Santo",
+    "option_d": "Sergipe",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado de Minas Gerais?",
+    "option_a": "Uberlândia",
+    "option_b": "Belo Horizonte",
+    "option_c": "Juiz de Fora",
+    "option_d": "Ouro Preto",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado do Rio Grande do Sul?",
+    "option_a": "Caxias do Sul",
+    "option_b": "Pelotas",
+    "option_c": "Porto Alegre",
+    "option_d": "Gramado",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado do Paraná?",
+    "option_a": "Londrina",
+    "option_b": "Maringá",
+    "option_c": "Foz do Iguaçu",
+    "option_d": "Curitiba",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado de Pernambuco?",
+    "option_a": "Recife",
+    "option_b": "Olinda",
+    "option_c": "Caruaru",
+    "option_d": "Petrolina",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado do Ceará?",
+    "option_a": "Sobral",
+    "option_b": "Fortaleza",
+    "option_c": "Juazeiro do Norte",
+    "option_d": "Caucaia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado do Amazonas?",
+    "option_a": "Parintins",
+    "option_b": "Itacoatiara",
+    "option_c": "Manaus",
+    "option_d": "Tefé",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado do Pará?",
+    "option_a": "Santarém",
+    "option_b": "Marabá",
+    "option_c": "Ananindeua",
+    "option_d": "Belém",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado de Goiás?",
+    "option_a": "Goiânia",
+    "option_b": "Anápolis",
+    "option_c": "Aparecida de Goiânia",
+    "option_d": "Caldas Novas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado de Santa Catarina?",
+    "option_a": "Joinville",
+    "option_b": "Florianópolis",
+    "option_c": "Blumenau",
+    "option_d": "Balneário Camboriú",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado do Espírito Santo?",
+    "option_a": "Vila Velha",
+    "option_b": "Serra",
+    "option_c": "Vitória",
+    "option_d": "Guarapari",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do estado da Bahia?",
+    "option_a": "Feira de Santana",
+    "option_b": "Ilhéus",
+    "option_c": "Porto Seguro",
+    "option_d": "Salvador",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual estado brasileiro é o mais populoso do país?",
+    "option_a": "São Paulo",
+    "option_b": "Minas Gerais",
+    "option_c": "Rio de Janeiro",
+    "option_d": "Bahia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual oceano banha todo o litoral brasileiro?",
+    "option_a": "Oceano Pacífico",
+    "option_b": "Oceano Atlântico",
+    "option_c": "Oceano Índico",
+    "option_d": "Oceano Ártico",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a sigla oficial do estado do Rio Grande do Norte?",
+    "option_a": "RG",
+    "option_b": "RR",
+    "option_c": "RN",
+    "option_d": "RO",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual região brasileira reúne os estados do Paraná, Santa Catarina e Rio Grande do Sul?",
+    "option_a": "Sudeste",
+    "option_b": "Centro-Oeste",
+    "option_c": "Nordeste",
+    "option_d": "Sul",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual país sul-americano NÃO faz fronteira com o Brasil?",
+    "option_a": "Chile",
+    "option_b": "Bolívia",
+    "option_c": "Peru",
+    "option_d": "Colômbia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da França?",
+    "option_a": "Lyon",
+    "option_b": "Marselha",
+    "option_c": "Paris",
+    "option_d": "Nice",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da Itália?",
+    "option_a": "Milão",
+    "option_b": "Roma",
+    "option_c": "Veneza",
+    "option_d": "Nápoles",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da Espanha?",
+    "option_a": "Barcelona",
+    "option_b": "Sevilha",
+    "option_c": "Valência",
+    "option_d": "Madri",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital de Portugal?",
+    "option_a": "Lisboa",
+    "option_b": "Porto",
+    "option_c": "Coimbra",
+    "option_d": "Faro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da Alemanha?",
+    "option_a": "Munique",
+    "option_b": "Hamburgo",
+    "option_c": "Frankfurt",
+    "option_d": "Berlim",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do Reino Unido?",
+    "option_a": "Manchester",
+    "option_b": "Liverpool",
+    "option_c": "Londres",
+    "option_d": "Edimburgo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do Japão?",
+    "option_a": "Quioto",
+    "option_b": "Tóquio",
+    "option_c": "Osaka",
+    "option_d": "Hiroshima",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da Argentina?",
+    "option_a": "Buenos Aires",
+    "option_b": "Córdoba",
+    "option_c": "Rosário",
+    "option_d": "Mendoza",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital dos Estados Unidos?",
+    "option_a": "Nova York",
+    "option_b": "Los Angeles",
+    "option_c": "Chicago",
+    "option_d": "Washington, D.C.",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da Rússia?",
+    "option_a": "São Petersburgo",
+    "option_b": "Moscou",
+    "option_c": "Kazan",
+    "option_d": "Sochi",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da China?",
+    "option_a": "Xangai",
+    "option_b": "Hong Kong",
+    "option_c": "Pequim",
+    "option_d": "Cantão",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da Grécia?",
+    "option_a": "Atenas",
+    "option_b": "Tessalônica",
+    "option_c": "Rodes",
+    "option_d": "Esparta",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do Egito?",
+    "option_a": "Alexandria",
+    "option_b": "Luxor",
+    "option_c": "Gizé",
+    "option_d": "Cairo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do México?",
+    "option_a": "Cancún",
+    "option_b": "Cidade do México",
+    "option_c": "Guadalajara",
+    "option_d": "Monterrey",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do Chile?",
+    "option_a": "Valparaíso",
+    "option_b": "Concepción",
+    "option_c": "Santiago",
+    "option_d": "Antofagasta",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do Uruguai?",
+    "option_a": "Montevidéu",
+    "option_b": "Punta del Este",
+    "option_c": "Colônia do Sacramento",
+    "option_d": "Salto",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do Peru?",
+    "option_a": "Cusco",
+    "option_b": "Arequipa",
+    "option_c": "Trujillo",
+    "option_d": "Lima",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da Colômbia?",
+    "option_a": "Medellín",
+    "option_b": "Bogotá",
+    "option_c": "Cáli",
+    "option_d": "Cartagena",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da Coreia do Sul?",
+    "option_a": "Busan",
+    "option_b": "Incheon",
+    "option_c": "Seul",
+    "option_d": "Daegu",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital da Irlanda?",
+    "option_a": "Dublin",
+    "option_b": "Cork",
+    "option_c": "Galway",
+    "option_d": "Belfast",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o maior país do mundo em extensão territorial?",
+    "option_a": "Canadá",
+    "option_b": "China",
+    "option_c": "Estados Unidos",
+    "option_d": "Rússia",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o menor país soberano do mundo em extensão territorial?",
+    "option_a": "Mônaco",
+    "option_b": "Vaticano",
+    "option_c": "Malta",
+    "option_d": "Andorra",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Em qual continente está localizada a maior parte do território do Egito?",
+    "option_a": "Ásia",
+    "option_b": "Europa",
+    "option_c": "África",
+    "option_d": "Oceania",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Em qual continente fica o Japão?",
+    "option_a": "Ásia",
+    "option_b": "Oceania",
+    "option_c": "Europa",
+    "option_d": "América",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual país europeu tem o formato característico de uma bota no mapa?",
+    "option_a": "Espanha",
+    "option_b": "Grécia",
+    "option_c": "Croácia",
+    "option_d": "Itália",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o maior continente do mundo em área territorial?",
+    "option_a": "África",
+    "option_b": "Ásia",
+    "option_c": "América",
+    "option_d": "Europa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual continente é coberto quase totalmente por gelo e não possui países soberanos?",
+    "option_a": "Oceania",
+    "option_b": "Europa",
+    "option_c": "Antártida",
+    "option_d": "Ásia",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Em qual país estão localizadas as ruínas incas de Machu Picchu?",
+    "option_a": "Peru",
+    "option_b": "Bolívia",
+    "option_c": "Equador",
+    "option_d": "Chile",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual país faz fronteira terrestre com os Estados Unidos ao sul?",
+    "option_a": "Canadá",
+    "option_b": "Cuba",
+    "option_c": "Guatemala",
+    "option_d": "México",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual país da Oceania é famoso por abrigar cangurus e coalas na natureza?",
+    "option_a": "Nova Zelândia",
+    "option_b": "Austrália",
+    "option_c": "Fiji",
+    "option_d": "Papua-Nova Guiné",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual país europeu faz fronteira terrestre apenas com a Espanha?",
+    "option_a": "França",
+    "option_b": "Itália",
+    "option_c": "Portugal",
+    "option_d": "Suíça",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o país mais populoso da América do Sul?",
+    "option_a": "Brasil",
+    "option_b": "Colômbia",
+    "option_c": "Argentina",
+    "option_d": "Peru",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Em qual continente ficam países como Nigéria, Quênia e África do Sul?",
+    "option_a": "Ásia",
+    "option_b": "Oceania",
+    "option_c": "América",
+    "option_d": "África",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual país sul-americano faz fronteira com o extremo sul do Rio Grande do Sul, além da Argentina?",
+    "option_a": "Chile",
+    "option_b": "Uruguai",
+    "option_c": "Bolívia",
+    "option_d": "Peru",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Em qual país está localizada a cidade de Nova York?",
+    "option_a": "Canadá",
+    "option_b": "Reino Unido",
+    "option_c": "Estados Unidos",
+    "option_d": "Austrália",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o maior oceano do planeta Terra?",
+    "option_a": "Oceano Pacífico",
+    "option_b": "Oceano Atlântico",
+    "option_c": "Oceano Índico",
+    "option_d": "Oceano Antártico",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual rio tem o maior volume de água do mundo?",
+    "option_a": "Rio Nilo",
+    "option_b": "Rio Mississipi",
+    "option_c": "Rio Yangtzé",
+    "option_d": "Rio Amazonas",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual rio brasileiro é popularmente chamado de 'Velho Chico'?",
+    "option_a": "Rio Paraná",
+    "option_b": "Rio São Francisco",
+    "option_c": "Rio Tocantins",
+    "option_d": "Rio Araguaia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual rio corta a cidade de Paris, na França?",
+    "option_a": "Rio Tâmisa",
+    "option_b": "Rio Reno",
+    "option_c": "Rio Sena",
+    "option_d": "Rio Danúbio",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual rio corta a cidade de Londres, no Reino Unido?",
+    "option_a": "Rio Tâmisa",
+    "option_b": "Rio Sena",
+    "option_c": "Rio Tibre",
+    "option_d": "Rio Tejo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual grande rio africano atravessa o Egito até desaguar no Mar Mediterrâneo?",
+    "option_a": "Rio Congo",
+    "option_b": "Rio Zambeze",
+    "option_c": "Rio Níger",
+    "option_d": "Rio Nilo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual oceano fica entre a América do Sul e a África?",
+    "option_a": "Oceano Pacífico",
+    "option_b": "Oceano Atlântico",
+    "option_c": "Oceano Índico",
+    "option_d": "Oceano Ártico",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual oceano fica ao sul da Ásia e a leste da África?",
+    "option_a": "Oceano Pacífico",
+    "option_b": "Oceano Atlântico",
+    "option_c": "Oceano Índico",
+    "option_d": "Oceano Ártico",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual mar separa o sul da Europa do norte da África?",
+    "option_a": "Mar Mediterrâneo",
+    "option_b": "Mar Negro",
+    "option_c": "Mar do Norte",
+    "option_d": "Mar Báltico",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual rio corta a cidade de São Paulo e corre em direção ao interior do estado?",
+    "option_a": "Rio Paraguai",
+    "option_b": "Rio Doce",
+    "option_c": "Rio Paraíba do Sul",
+    "option_d": "Rio Tietê",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual oceano está localizado ao redor do Polo Norte?",
+    "option_a": "Oceano Antártico",
+    "option_b": "Oceano Ártico",
+    "option_c": "Oceano Índico",
+    "option_d": "Oceano Atlântico",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual canal artificial liga o Oceano Atlântico ao Oceano Pacífico na América Central?",
+    "option_a": "Canal de Suez",
+    "option_b": "Canal da Mancha",
+    "option_c": "Canal do Panamá",
+    "option_d": "Canal de Kiel",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual canal artificial no Egito liga o Mar Mediterrâneo ao Mar Vermelho?",
+    "option_a": "Canal de Suez",
+    "option_b": "Canal do Panamá",
+    "option_c": "Canal de Corinto",
+    "option_d": "Canal da Mancha",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Em qual oceano fica localizado o arquipélago do Havaí?",
+    "option_a": "Oceano Atlântico",
+    "option_b": "Oceano Índico",
+    "option_c": "Oceano Ártico",
+    "option_d": "Oceano Pacífico",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual conjunto famoso de quedas d'água fica na fronteira entre o Brasil e a Argentina?",
+    "option_a": "Cataratas do Niágara",
+    "option_b": "Cataratas do Iguaçu",
+    "option_c": "Cataratas Vitória",
+    "option_d": "Salto Ángel",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a montanha mais alta do mundo acima do nível do mar?",
+    "option_a": "Monte Kilimanjaro",
+    "option_b": "Monte Aconcágua",
+    "option_c": "Monte Everest",
+    "option_d": "Monte Branco",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a maior cordilheira da América do Sul?",
+    "option_a": "Cordilheira dos Andes",
+    "option_b": "Montanhas Rochosas",
+    "option_c": "Alpes",
+    "option_d": "Pirineus",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o maior deserto quente do mundo, localizado no norte da África?",
+    "option_a": "Deserto da Arábia",
+    "option_b": "Deserto do Atacama",
+    "option_c": "Deserto de Gobi",
+    "option_d": "Deserto do Saara",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o ponto mais alto do território brasileiro?",
+    "option_a": "Pico da Bandeira",
+    "option_b": "Pico da Neblina",
+    "option_c": "Pedra da Mina",
+    "option_d": "Monte Roraima",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual famosa cordilheira europeia abrange países como Suíça, Áustria, França e Itália?",
+    "option_a": "Cáucaso",
+    "option_b": "Apeninos",
+    "option_c": "Alpes",
+    "option_d": "Cárpatos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Em qual cordilheira asiática está localizado o Monte Everest?",
+    "option_a": "Himalaia",
+    "option_b": "Andes",
+    "option_c": "Urais",
+    "option_d": "Atlas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a maior floresta tropical do mundo?",
+    "option_a": "Floresta do Congo",
+    "option_b": "Mata Atlântica",
+    "option_c": "Taiga Siberiana",
+    "option_d": "Floresta Amazônica",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual linha imaginária divide a Terra nos hemisférios Norte e Sul?",
+    "option_a": "Meridiano de Greenwich",
+    "option_b": "Linha do Equador",
+    "option_c": "Trópico de Capricórnio",
+    "option_d": "Trópico de Câncer",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual linha imaginária atravessa a Região Sudeste e a Região Sul do Brasil?",
+    "option_a": "Trópico de Câncer",
+    "option_b": "Círculo Polar Antártico",
+    "option_c": "Trópico de Capricórnio",
+    "option_d": "Círculo Polar Ártico",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual meridiano serve como referência de longitude 0° para dividir os hemisférios Leste e Oeste?",
+    "option_a": "Meridiano de Greenwich",
+    "option_b": "Linha do Equador",
+    "option_c": "Trópico de Capricórnio",
+    "option_d": "Linha de Tordesilhas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual fenômeno natural é provocado pelo movimento repentino das placas tectônicas na crosta terrestre?",
+    "option_a": "Furacão",
+    "option_b": "Arco-íris",
+    "option_c": "Maré baixa",
+    "option_d": "Terremoto",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual bioma brasileiro ocupa grande parte do Centro-Oeste com árvores retorcidas e duas estações bem marcadas?",
+    "option_a": "Pampa",
+    "option_b": "Cerrado",
+    "option_c": "Pantanal",
+    "option_d": "Manguezal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual bioma brasileiro é exclusivo do país e predomina no sertão nordestino?",
+    "option_a": "Mata Atlântica",
+    "option_b": "Amazônia",
+    "option_c": "Caatinga",
+    "option_d": "Pampa",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual bioma brasileiro é a maior planície alagável do mundo?",
+    "option_a": "Pantanal",
+    "option_b": "Cerrado",
+    "option_c": "Caatinga",
+    "option_d": "Pampa",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual deserto localizado no norte do Chile é famoso por ser extremamente seco?",
+    "option_a": "Deserto do Saara",
+    "option_b": "Deserto da Arábia",
+    "option_c": "Deserto de Sonora",
+    "option_d": "Deserto do Atacama",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual país tem uma bandeira branca com um círculo vermelho no centro?",
+    "option_a": "Coreia do Sul",
+    "option_b": "Japão",
+    "option_c": "China",
+    "option_d": "Vietnã",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual elemento aparece estampado no centro da bandeira do Canadá?",
+    "option_a": "Uma estrela dourada",
+    "option_b": "Uma águia branca",
+    "option_c": "Uma folha de bordo",
+    "option_d": "Um sol nascente",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Quantas estrelas brancas há no círculo azul da bandeira atual do Brasil?",
+    "option_a": "27 estrelas",
+    "option_b": "25 estrelas",
+    "option_c": "21 estrelas",
+    "option_d": "30 estrelas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual lema está escrito na faixa branca da bandeira do Brasil?",
+    "option_a": "União e Liberdade",
+    "option_b": "Paz e Justiça",
+    "option_c": "Independência ou Morte",
+    "option_d": "Ordem e Progresso",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual astro aparece desenhado no centro da faixa branca da bandeira da Argentina?",
+    "option_a": "Uma lua crescente",
+    "option_b": "Um sol",
+    "option_c": "Um cometa",
+    "option_d": "Cinco estrelas",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Quais são as três cores da bandeira da França?",
+    "option_a": "Verde, branco e vermelho",
+    "option_b": "Preto, vermelho e amarelo",
+    "option_c": "Azul, branco e vermelho",
+    "option_d": "Azul, amarelo e verde",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual país tem uma bandeira com listras vermelhas e brancas e um retângulo azul com 50 estrelas?",
+    "option_a": "Estados Unidos",
+    "option_b": "Reino Unido",
+    "option_c": "Austrália",
+    "option_d": "Libéria",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual tipo de clima predomina na maior parte da Região Amazônica?",
+    "option_a": "Clima polar",
+    "option_b": "Clima desértico",
+    "option_c": "Clima mediterrâneo",
+    "option_d": "Clima equatorial",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o clima predominante no sertão do Nordeste brasileiro?",
+    "option_a": "Clima equatorial",
+    "option_b": "Clima semiárido",
+    "option_c": "Clima subtropical",
+    "option_d": "Clima temperado oceânico",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual região brasileira costuma registrar as menores temperaturas do país no inverno?",
+    "option_a": "Norte",
+    "option_b": "Nordeste",
+    "option_c": "Sul",
+    "option_d": "Centro-Oeste",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é o clima típico do Centro-Oeste brasileiro, com verões chuvosos e invernos secos?",
+    "option_a": "Clima tropical",
+    "option_b": "Clima polar",
+    "option_c": "Clima alpino",
+    "option_d": "Clima subártico",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual movimento da Terra ao redor do próprio eixo origina os dias e as noites?",
+    "option_a": "Translação",
+    "option_b": "Precessão",
+    "option_c": "Nutação",
+    "option_d": "Rotação",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual movimento da Terra ao redor do Sol dura cerca de 365 dias?",
+    "option_a": "Rotação",
+    "option_b": "Translação",
+    "option_c": "Inclinação",
+    "option_d": "Oscilação",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual instrumento usa uma agulha imantada para indicar a direção norte?",
+    "option_a": "Barômetro",
+    "option_b": "Termômetro",
+    "option_c": "Bússola",
+    "option_d": "Anemômetro",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Em qual ponto cardeal o Sol nasce aproximadamente todas as manhãs?",
+    "option_a": "Leste",
+    "option_b": "Oeste",
+    "option_c": "Norte",
+    "option_d": "Sul",
+    "correct_option": "A"
+  }
+]

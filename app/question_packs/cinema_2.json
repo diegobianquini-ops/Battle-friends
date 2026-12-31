@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme sul-coreano venceu o Oscar de Melhor Filme na cerimônia de 2020, tornando-se o primeiro longa em língua não inglesa a conquistar a categoria?",
+    "option_a": "Minari",
+    "option_b": "Parasita",
+    "option_c": "Drive My Car",
+    "option_d": "Oldboy",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Poderoso Chefão\" (1972), quem dirigiu o longa-metragem?",
+    "option_a": "Martin Scorsese",
+    "option_b": "Brian De Palma",
+    "option_c": "Francis Ford Coppola",
+    "option_d": "Sergio Leone",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"Breaking Bad\", qual é o pseudônimo usado por Walter White no mundo das drogas?",
+    "option_a": "Cap'n Cook",
+    "option_b": "Gustavo Fring",
+    "option_c": "Saul Goodman",
+    "option_d": "Heisenberg",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme brasileiro de 2015, dirigido por Anna Muylaert e estrelado por Regina Casé, retrata a história da empregada doméstica Val?",
+    "option_a": "Que Horas Ela Volta?",
+    "option_b": "Aquarius",
+    "option_c": "A Vida Invisível",
+    "option_d": "Hoje Eu Quero Voltar Sozinho",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Pulp Fiction: Tempo de Violência\" (1994), qual ator interpreta Vincent Vega?",
+    "option_a": "Bruce Willis",
+    "option_b": "John Travolta",
+    "option_c": "Samuel L. Jackson",
+    "option_d": "Harvey Keitel",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual estúdio japonês produziu \"A Viagem de Chihiro\" (2001), vencedor do Oscar de Melhor Animação?",
+    "option_a": "Toei Animation",
+    "option_b": "Kyoto Animation",
+    "option_c": "Studio Ghibli",
+    "option_d": "Madhouse",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Iluminado\" (1980), qual é o nome do hotel isolado onde Jack Torrance trabalha como zelador de inverno?",
+    "option_a": "Hotel Bates",
+    "option_b": "Hotel Continental",
+    "option_c": "Hotel Cortez",
+    "option_d": "Hotel Overlook",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual ator interpreta o Coringa em \"Batman: O Cavaleiro das Trevas\" (2008), vencendo um Oscar póstumo pelo papel?",
+    "option_a": "Heath Ledger",
+    "option_b": "Joaquin Phoenix",
+    "option_c": "Jared Leto",
+    "option_d": "Jack Nicholson",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"Succession\", qual é o nome do conglomerado de mídia liderado pela família Roy?",
+    "option_a": "Pierce Global Media",
+    "option_b": "Waystar Royco",
+    "option_c": "Vought International",
+    "option_d": "Lumon Industries",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Cidade de Deus\" (2002), qual é o nome do personagem narrador que sonha em se tornar fotógrafo?",
+    "option_a": "Zé Pequeno",
+    "option_b": "Mané Galinha",
+    "option_c": "Buscapé",
+    "option_d": "Bené",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual atriz venceu o Oscar de Melhor Atriz por \"Tudo em Todo o Lugar ao Mesmo Tempo\" (2022)?",
+    "option_a": "Cate Blanchett",
+    "option_b": "Michelle Williams",
+    "option_c": "Ana de Armas",
+    "option_d": "Michelle Yeoh",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"Dark\" da Netflix, em qual país europeu se passa a história na cidade fictícia de Winden?",
+    "option_a": "Alemanha",
+    "option_b": "Suíça",
+    "option_c": "Áustria",
+    "option_d": "Dinamarca",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Clube da Luta\" (1999), quem interpreta o personagem Tyler Durden?",
+    "option_a": "Edward Norton",
+    "option_b": "Brad Pitt",
+    "option_c": "Jared Leto",
+    "option_d": "Christian Bale",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual compositor criou as icônicas trilhas sonoras de \"Star Wars\", \"Tubarão\", \"Indiana Jones\" e \"Jurassic Park\"?",
+    "option_a": "Hans Zimmer",
+    "option_b": "Ennio Morricone",
+    "option_c": "John Williams",
+    "option_d": "Howard Shore",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Friends\", qual é o nome completo do personagem conhecido como \"Chandler\", cujo nome do meio é motivo de piada?",
+    "option_a": "Chandler Eustace Bing",
+    "option_b": "Chandler Francis Bing",
+    "option_c": "Chandler Archibald Bing",
+    "option_d": "Chandler Muriel Bing",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de ficção científica de 1982, dirigido por Ridley Scott, mostra Rick Deckard caçando replicantes?",
+    "option_a": "Blade Runner",
+    "option_b": "Alien, o Oitavo Passageiro",
+    "option_c": "2001: Uma Odisseia no Espaço",
+    "option_d": "O Exterminador do Futuro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Silêncio dos Inocentes\" (1991), qual atriz interpreta a agente do FBI Clarice Starling?",
+    "option_a": "Sigourney Weaver",
+    "option_b": "Jodie Foster",
+    "option_c": "Michelle Pfeiffer",
+    "option_d": "Susan Sarandon",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual série da Apple TV+ mostra funcionários da Lumon Industries que passaram por uma cirurgia para separar memórias pessoais e profissionais?",
+    "option_a": "Silo",
+    "option_b": "Fundação",
+    "option_c": "Ruptura",
+    "option_d": "Ted Lasso",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Senhor dos Anéis: A Sociedade do Anel\", qual ator interpretou o mago Gandalf?",
+    "option_a": "Christopher Lee",
+    "option_b": "Richard Harris",
+    "option_c": "Michael Gambon",
+    "option_d": "Ian McKellen",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de 2016 venceu o Oscar de Melhor Filme após um erro histórico no anúncio ao vivo, que havia citado \"La La Land\" primeiro?",
+    "option_a": "Moonlight: Sob a Luz do Luar",
+    "option_b": "Manchester à Beira-Mar",
+    "option_c": "A Chegada",
+    "option_d": "Até o Último Homem",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "No filme brasileiro \"O Pagador de Promessas\" (1962), vencedor da Palma de Ouro em Cannes, o protagonista Zé do Burro carrega uma cruz até a igreja de qual santa?",
+    "option_a": "Nossa Senhora Aparecida",
+    "option_b": "Santa Bárbara",
+    "option_c": "Santa Luzia",
+    "option_d": "Nossa Senhora da Conceição",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Stranger Things\", qual é a comida favorita de Eleven (Onze) na primeira temporada?",
+    "option_a": "Panquecas com mel",
+    "option_b": "Batatas fritas",
+    "option_c": "Waffles Eggo",
+    "option_d": "Donuts de chocolate",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual cineasta dirigiu \"Oppenheimer\" (2023), filme vencedor do Oscar de Melhor Filme e Melhor Direção?",
+    "option_a": "Denis Villeneuve",
+    "option_b": "Martin Scorsese",
+    "option_c": "Greta Gerwig",
+    "option_d": "Christopher Nolan",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Toy Story\" (1995), qual foi o marco histórico desse lançamento para o cinema?",
+    "option_a": "Foi o primeiro longa-metragem totalmente animado por computador",
+    "option_b": "Foi a primeira animação indicada ao Oscar de Melhor Filme",
+    "option_c": "Foi o primeiro filme da Disney feito em stop-motion",
+    "option_d": "Foi a primeira animação dublada no Brasil",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"The Bear\", qual tipo de estabelecimento Carmy Berzatto assume após a morte de seu irmão?",
+    "option_a": "Uma pizzaria em Nova York",
+    "option_b": "Uma lanchonete de sanduíches em Chicago",
+    "option_c": "Um bistrô francês em Los Angeles",
+    "option_d": "Uma padaria artesanal em Boston",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Gladiador\" (2000), qual é o nome do general romano interpretado por Russell Crowe?",
+    "option_a": "Commodus",
+    "option_b": "Marco Aurélio",
+    "option_c": "Maximus Decimus Meridius",
+    "option_d": "Aurelius Severus",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual atriz brasileira protagonizou \"Aquarius\" (2016), de Kleber Mendonça Filho, interpretando a jornalista aposentada Clara?",
+    "option_a": "Fernanda Montenegro",
+    "option_b": "Marieta Severo",
+    "option_c": "Dira Paes",
+    "option_d": "Sônia Braga",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Chernobyl\", minissérie da HBO de 2019, qual ator interpreta o cientista soviético Valery Legasov?",
+    "option_a": "Jared Harris",
+    "option_b": "Stellan Skarsgård",
+    "option_c": "Cillian Murphy",
+    "option_d": "Bryan Cranston",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do planeta desértico onde se encontra a especiaria melange na franquia \"Duna\"?",
+    "option_a": "Caladan",
+    "option_b": "Arrakis",
+    "option_c": "Tatooine",
+    "option_d": "Krypton",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Psicose\" (1960), de Alfred Hitchcock, a famosa cena do chuveiro acontece em qual motel?",
+    "option_a": "Motel Overlook",
+    "option_b": "Motel Starlight",
+    "option_c": "Bates Motel",
+    "option_d": "Sunset Motel",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual ator venceu seu primeiro Oscar de Melhor Ator em 2016 por \"O Regresso\"?",
+    "option_a": "Eddie Redmayne",
+    "option_b": "Matt Damon",
+    "option_c": "Michael Fassbender",
+    "option_d": "Leonardo DiCaprio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Homem-Aranha no Aranhaverso\" (2018), quem é o adolescente do Brooklyn que se torna o novo Homem-Aranha?",
+    "option_a": "Miles Morales",
+    "option_b": "Miguel O'Hara",
+    "option_c": "Ben Reilly",
+    "option_d": "Flash Thompson",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"The Boys\", qual é o nome do líder psicopata do grupo Os Sete?",
+    "option_a": "Trem-Bala",
+    "option_b": "Capitão Pátria",
+    "option_c": "Soldier Boy",
+    "option_d": "Profundo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de 1994, dirigido por Frank Darabont e baseado em conto de Stephen King, acompanha Andy Dufresne na prisão de Shawshank?",
+    "option_a": "À Espera de um Milagre",
+    "option_b": "Conta Comigo",
+    "option_c": "Um Sonho de Liberdade",
+    "option_d": "O Nevoeiro",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Lost\", qual número NÃO faz parte da famosa sequência numérica amaldiçoada (4, 8, 15, 16, 23, ...)?",
+    "option_a": "15",
+    "option_b": "23",
+    "option_c": "42",
+    "option_d": "32",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual diretor é o criador de filmes como \"Kill Bill\", \"Bastardos Inglórios\" e \"Era Uma Vez em... Hollywood\"?",
+    "option_a": "Quentin Tarantino",
+    "option_b": "Coen Brothers",
+    "option_c": "Guy Ritchie",
+    "option_d": "David Fincher",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Lisbela e o Prisioneiro\" (2003), quem interpreta o malandro Leléu?",
+    "option_a": "Matheus Nachtergaele",
+    "option_b": "Selton Mello",
+    "option_c": "Lázaro Ramos",
+    "option_d": "Wagner Moura",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual série animada de 2021 da Netflix se passa nas cidades de Piltover e Zaun, baseada no universo de \"League of Legends\"?",
+    "option_a": "Castlevania",
+    "option_b": "Cyberpunk: Mercenários",
+    "option_c": "Arcane",
+    "option_d": "Invencível",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Whiplash: Em Busca da Perfeição\" (2014), qual instrumento musical o protagonista Andrew Neiman toca?",
+    "option_a": "Piano",
+    "option_b": "Saxofone",
+    "option_c": "Trompete",
+    "option_d": "Bateria",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme da Pixar apresenta a história de Joe Gardner, um professor de música de jazz que sofre um acidente e vai para o \"Pré-Vida\"?",
+    "option_a": "Soul",
+    "option_b": "Luca",
+    "option_c": "Dois Irmãos",
+    "option_d": "Red: Crescer é uma Fera",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"The Mandalorian\", qual é o nome verdadeiro do personagem apelidado pelos fãs de \"Baby Yoda\"?",
+    "option_a": "Yaddle",
+    "option_b": "Grogu",
+    "option_c": "Boba",
+    "option_d": "Din Djarin",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do supercomputador de bordo que se rebela contra os astronautas em \"2001: Uma Odisseia no Espaço\"?",
+    "option_a": "JARVIS",
+    "option_b": "Skynet",
+    "option_c": "HAL 9000",
+    "option_d": "TARS",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual comédia romântica de 2004 mostra Jim Carrey e Kate Winslet tentando apagar as memórias um do outro após o término do namoro?",
+    "option_a": "Questão de Tempo",
+    "option_b": "500 Dias com Ela",
+    "option_c": "Antes do Amanhecer",
+    "option_d": "Brilho Eterno de uma Mente sem Lembranças",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Better Call Saul\", qual é o nome verdadeiro do advogado Saul Goodman antes de adotar o nome artístico?",
+    "option_a": "Jimmy McGill",
+    "option_b": "Howard Hamlin",
+    "option_c": "Chuck Wexler",
+    "option_d": "Gene Salamanca",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme brasileiro de 2007 dirigido por José Padilha conquistou o Urso de Ouro no Festival de Berlim em 2008?",
+    "option_a": "Cidade dos Homens",
+    "option_b": "Tropa de Elite",
+    "option_c": "Carandiru",
+    "option_d": "Estômago",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Interestelar\" (2014), qual atriz interpreta a filha de Cooper quando adulta (Murph)?",
+    "option_a": "Anne Hathaway",
+    "option_b": "Emily Blunt",
+    "option_c": "Jessica Chastain",
+    "option_d": "Amy Adams",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual animação japonesa de Makoto Shinkai, lançada em 2016, conta a história de dois adolescentes (Taki e Mitsuha) que trocam de corpo?",
+    "option_a": "O Tempo com Você",
+    "option_b": "A Voz do Silêncio",
+    "option_c": "Suzume",
+    "option_d": "Your Name (Kimi no Na wa)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Os Bons Companheiros\" (1990), qual diretor assinou o clássico sobre a máfia ítalo-americana?",
+    "option_a": "Martin Scorsese",
+    "option_b": "Francis Ford Coppola",
+    "option_c": "Brian De Palma",
+    "option_d": "Sidney Lumet",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"Black Mirror\", qual episódio interativo de 2018 permitia ao espectador escolher o rumo do programador de jogos Stefan?",
+    "option_a": "San Junipero",
+    "option_b": "Bandersnatch",
+    "option_c": "Queda Livre",
+    "option_d": "USS Callister",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Central do Brasil\" (1998), qual cidade nordestina Dora e o menino Josué tentam alcançar à procura do pai dele?",
+    "option_a": "Juazeiro do Norte, Ceará",
+    "option_b": "Petrolina, Pernambuco",
+    "option_c": "Bom Jesus do Norte, Pernambuco",
+    "option_d": "Campina Grande, Paraíba",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual ator interpreta o detetive Rust Cohle na primeira temporada da série \"True Detective\"?",
+    "option_a": "Woody Harrelson",
+    "option_b": "Colin Farrell",
+    "option_c": "Mahershala Ali",
+    "option_d": "Matthew McConaughey",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Grande Hotel Budapeste\" (2014), quem é o diretor famoso pelo estilo simétrico e paletas de cores pastéis?",
+    "option_a": "Wes Anderson",
+    "option_b": "Tim Burton",
+    "option_c": "Paul Thomas Anderson",
+    "option_d": "Edgar Wright",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de 2021 estrelado por Andrew Garfield conta a história real do compositor Jonathan Larson antes de criar o musical \"Rent\"?",
+    "option_a": "La La Land",
+    "option_b": "Tick, Tick... Boom!",
+    "option_c": "O Rei do Show",
+    "option_d": "Rocketman",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"The Last of Us\", qual atriz interpreta Ellie na série da HBO?",
+    "option_a": "Sadie Sink",
+    "option_b": "Millie Bobby Brown",
+    "option_c": "Bella Ramsey",
+    "option_d": "Kaitlyn Dever",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de 1999 dirigido por M. Night Shyamalan ficou célebre pela reviravolta envolvendo o personagem de Bruce Willis e a frase \"Eu vejo pessoas mortas\"?",
+    "option_a": "Corpo Fechado",
+    "option_b": "Sinais",
+    "option_c": "A Vila",
+    "option_d": "O Sexto Sentido",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Os Simpsons\", qual é o nome completo do dono da taberna frequentada por Homer?",
+    "option_a": "Moe Szyslak",
+    "option_b": "Barney Gumble",
+    "option_c": "Ned Flanders",
+    "option_d": "Apu Nahasapeemapetilon",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual longa-metragem brasileiro de 2003 dirigido por Héctor Babenco retrata a vida na antiga Casa de Detenção de São Paulo?",
+    "option_a": "Bicho de Sete Cabeças",
+    "option_b": "Carandiru",
+    "option_c": "Lavoura Arcaica",
+    "option_d": "O Homem que Copiava",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Sherlock\" (série da BBC), quais atores interpretam Sherlock Holmes e John Watson?",
+    "option_a": "Robert Downey Jr. e Jude Law",
+    "option_b": "Jonny Lee Miller e Lucy Liu",
+    "option_c": "Benedict Cumberbatch e Martin Freeman",
+    "option_d": "Henry Cavill e Sam Claflin",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual ator interpreta o protagonista John Keating no clássico \"Sociedade dos Poetas Mortos\" (1989)?",
+    "option_a": "Tom Hanks",
+    "option_b": "Dustin Hoffman",
+    "option_c": "Al Pacino",
+    "option_d": "Robin Williams",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de animação em stop-motion de 2009 foi baseado no livro de Neil Gaiman sobre uma menina que descobre uma porta secreta com outra mãe de olhos de botão?",
+    "option_a": "Coraline e o Mundo Secreto",
+    "option_b": "A Noiva-Cadáver",
+    "option_c": "O Estranho Mundo de Jack",
+    "option_d": "Kubo e as Cordas Mágicas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"Fleabag\", criada e estrelada por Phoebe Waller-Bridge, qual recurso narrativo a protagonista usa constantemente?",
+    "option_a": "Viagem no tempo",
+    "option_b": "Quebra da quarta parede falando direto com a câmera",
+    "option_c": "Narração feita por um animal de estimação",
+    "option_d": "Episódios filmados inteiramente em preto e branco",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"De Volta para o Futuro\" (1985), qual velocidade em milhas por hora o DeLorean precisa atingir para viajar no tempo?",
+    "option_a": "66 mph",
+    "option_b": "77 mph",
+    "option_c": "88 mph",
+    "option_d": "99 mph",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de 2019 dirigido por Todd Phillips deu a Joaquin Phoenix o Oscar de Melhor Ator?",
+    "option_a": "O Mestre",
+    "option_b": "Ela",
+    "option_c": "Johnny & June",
+    "option_d": "Coringa",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Som ao Redor\" (2012), qual cineasta pernambucano estreou na direção de longas de ficção?",
+    "option_a": "Kleber Mendonça Filho",
+    "option_b": "Walter Salles",
+    "option_c": "Karim Aïnouz",
+    "option_d": "Cláudio Assis",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"Família Soprano\" (The Sopranos), quem interpreta o chefe da máfia Tony Soprano?",
+    "option_a": "Ray Liotta",
+    "option_b": "James Gandolfini",
+    "option_c": "Joe Pesci",
+    "option_d": "Robert De Niro",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Mad Max: Estrada da Fúria\" (2015), qual atriz interpreta a Imperatriz Furiosa?",
+    "option_a": "Anya Taylor-Joy",
+    "option_b": "Scarlett Johansson",
+    "option_c": "Charlize Theron",
+    "option_d": "Rebecca Ferguson",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual música do filme \"Titanic\" (1997), cantada por Céline Dion, venceu o Oscar de Melhor Canção Original?",
+    "option_a": "I Will Always Love You",
+    "option_b": "A Thousand Years",
+    "option_c": "Unchained Melody",
+    "option_d": "My Heart Will Go On",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"The Good Place\", quem interpreta a protagonista Eleanor Shellstrop?",
+    "option_a": "Kristen Bell",
+    "option_b": "Anna Kendrick",
+    "option_c": "Aubrey Plaza",
+    "option_d": "Amy Poehler",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de terror dirigido por Jordan Peele em 2017 venceu o Oscar de Melhor Roteiro Original?",
+    "option_a": "Nós",
+    "option_b": "Corra!",
+    "option_c": "Não! Não Olhe!",
+    "option_d": "Hereditário",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Rei Leão\" (1994), quem compôs a trilha sonora instrumental que venceu o Oscar?",
+    "option_a": "Alan Menken",
+    "option_b": "Elton John",
+    "option_c": "Hans Zimmer",
+    "option_d": "Randy Newman",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual comédia brasileira de 2003, estrelada por Lázaro Ramos, acompanha um operador de fotocopiadora em Porto Alegre?",
+    "option_a": "Saneamento Básico, o Filme",
+    "option_b": "Ilha das Flores",
+    "option_c": "Meu Tio Matou um Cara",
+    "option_d": "O Homem que Copiava",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"House of the Dragon\" (A Casa do Dragão), qual é o parentesco da série em relação aos eventos de \"Game of Thrones\"?",
+    "option_a": "É uma prequela ambientada cerca de 200 anos antes",
+    "option_b": "É uma continuação direta 10 anos depois",
+    "option_c": "Se passa exatamente ao mesmo tempo em outro continente",
+    "option_d": "É um reboot sem ligação cronológica",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Os Suspeitos\" (1995), qual é o nome do misterioso criminoso lendário que todos temem?",
+    "option_a": "Anton Chigurh",
+    "option_b": "Keyser Söze",
+    "option_c": "Hans Gruber",
+    "option_d": "John Doe",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual atriz interpretou Wanda Maximoff (Feiticeira Escarlate) em \"WandaVision\"?",
+    "option_a": "Mary-Kate Olsen",
+    "option_b": "Ashley Olsen",
+    "option_c": "Elizabeth Olsen",
+    "option_d": "Florence Pugh",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Os Infiltrados\" (2006), remake de \"Conflitos Internos\" dirigido por Martin Scorsese, em qual cidade a trama se passa?",
+    "option_a": "Nova York",
+    "option_b": "Chicago",
+    "option_c": "Filadélfia",
+    "option_d": "Boston",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual animação de 2023 da Sony Pictures Animation recebeu elogios pela mistura de estilos visuais e traz Miguel O'Hara (Homem-Aranha 2099)?",
+    "option_a": "Homem-Aranha: Através do Aranhaverso",
+    "option_b": "Gato de Botas 2: O Último Pedido",
+    "option_c": "As Tartarugas Ninja: Caos Mutante",
+    "option_d": "Nimona",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"Ted Lasso\", qual esporte o protagonista norte-americano vai treinar na Inglaterra sem ter experiência prévia na modalidade?",
+    "option_a": "Rúgbi",
+    "option_b": "Futebol",
+    "option_c": "Críquete",
+    "option_d": "Hóquei na grama",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"A Forma da Água\" (2017), vencedor do Oscar de Melhor Filme, quem assina a direção?",
+    "option_a": "Alfonso Cuarón",
+    "option_b": "Alejandro González Iñárritu",
+    "option_c": "Guillermo del Toro",
+    "option_d": "Pedro Almodóvar",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual ator interpreta Joel Miller na série \"The Last of Us\" e Din Djarin em \"The Mandalorian\"?",
+    "option_a": "Oscar Isaac",
+    "option_b": "Diego Luna",
+    "option_c": "Wagner Moura",
+    "option_d": "Pedro Pascal",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Os Caçadores da Arca Perdida\" (1981), de qual animal o arqueólogo Indiana Jones tem fobia?",
+    "option_a": "Cobras",
+    "option_b": "Aranhas",
+    "option_c": "Ratos",
+    "option_d": "Morcegos",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual série de ficção científica da HBO tem um parque temático habitado por androides chamados de \"anfitriões\"?",
+    "option_a": "Altered Carbon",
+    "option_b": "Westworld",
+    "option_c": "Ex Machina",
+    "option_d": "Fallout",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Fabuloso Destino de Amélie Poulain\" (2001), em qual cidade francesa a história se passa?",
+    "option_a": "Lyon",
+    "option_b": "Marselha",
+    "option_c": "Paris",
+    "option_d": "Nice",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual ator deu voz ao ogro Shrek na versão original em inglês?",
+    "option_a": "Eddie Murphy",
+    "option_b": "Jack Black",
+    "option_c": "Seth Rogen",
+    "option_d": "Mike Myers",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme brasileiro de 2019 dirigido por Karim Aïnouz venceu a mostra Un Certain Regard no Festival de Cannes?",
+    "option_a": "A Vida Invisível",
+    "option_b": "Praia do Futuro",
+    "option_c": "Madame Satã",
+    "option_d": "Marighella",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Taxi Driver\" (1976), qual frase icônica Travis Bickle (Robert De Niro) diz diante do espelho?",
+    "option_a": "\"Say hello to my little friend!\"",
+    "option_b": "\"You talkin' to me?\"",
+    "option_c": "\"Here's Johnny!\"",
+    "option_d": "\"I'll be back.\"",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual série policial da HBO, criada por David Simon, retrata o tráfico de drogas, a polícia, a imprensa e a política em Baltimore?",
+    "option_a": "Mindhunter",
+    "option_b": "Ozark",
+    "option_c": "The Wire (A Escuta)",
+    "option_d": "Boardwalk Empire",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Bicho de Sete Cabeças\" (2001), qual ator brasileiro interpreta o jovem Neto internado à força em um hospital psiquiátrico?",
+    "option_a": "Selton Mello",
+    "option_b": "Cauã Reymond",
+    "option_c": "Daniel de Oliveira",
+    "option_d": "Rodrigo Santoro",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de animação de 1998 da DreamWorks conta a história bíblica de Moisés e teve a canção \"When You Believe\" premiada no Oscar?",
+    "option_a": "O Príncipe do Egito",
+    "option_b": "José: O Rei dos Sonhos",
+    "option_c": "O Caminho para El Dorado",
+    "option_d": "Sinbad: A Lenda dos Sete Mares",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Se7en: Os Sete Crimes Capitais\" (1995), quem são os dois detetives interpretados por Brad Pitt e Morgan Freeman?",
+    "option_a": "Rust e Marty",
+    "option_b": "Mills e Somerset",
+    "option_c": "Clarice e Jack",
+    "option_d": "Mulder e Scully",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual atriz venceu o Oscar de Melhor Atriz por \"Pobres Criaturas\" (2023), seu segundo Oscar na carreira?",
+    "option_a": "Lily Gladstone",
+    "option_b": "Carey Mulligan",
+    "option_c": "Emma Stone",
+    "option_d": "Sandra Hüller",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Na série \"The Office\" (EUA), em que tipo de produto a empresa Dunder Mifflin trabalha?",
+    "option_a": "Equipamentos médicos",
+    "option_b": "Software corporativo",
+    "option_c": "Móveis de escritório",
+    "option_d": "Papel e suprimentos de escritório",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"A Chegada\" (2016), de Denis Villeneuve, qual é a profissão da protagonista Louise Banks (Amy Adams)?",
+    "option_a": "Linguista",
+    "option_b": "Astrofísica",
+    "option_c": "Engenheira aeroespacial",
+    "option_d": "Bióloga marinha",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual série espanhola da Netflix acompanha alunos bolsistas no luxuoso colégio Las Encinas?",
+    "option_a": "Vis a Vis",
+    "option_b": "Elite",
+    "option_c": "As Telefonistas",
+    "option_d": "Sky Rojo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Estômago\" (2007), filme brasileiro dirigido por Marcos Jorge, qual habilidade leva Raimundo Nonato a ganhar destaque tanto no bar quanto na prisão?",
+    "option_a": "Música",
+    "option_b": "Pintura",
+    "option_c": "Culinária",
+    "option_d": "Xadrez",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme de 2014 estrelado por Jake Gyllenhaal mostra um cinegrafista freelance que registra crimes e acidentes noturnos em Los Angeles?",
+    "option_a": "Zodíaco",
+    "option_b": "Os Suspeitos",
+    "option_c": "Donnie Darko",
+    "option_d": "O Abutre",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"Os Vingadores\" (2012), qual ator substituiu Edward Norton no papel de Bruce Banner / Hulk?",
+    "option_a": "Mark Ruffalo",
+    "option_b": "Eric Bana",
+    "option_c": "Jeremy Renner",
+    "option_d": "Paul Rudd",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual série de fantasia da Netflix adapta os livros do autor polonês Andrzej Sapkowski e traz Geralt de Rívia?",
+    "option_a": "Shadow and Bone",
+    "option_b": "The Witcher",
+    "option_c": "Sandman",
+    "option_d": "A Roda do Tempo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Profissional\" (Léon, 1994), quem interpreta a jovem Mathilda ao lado de Jean Reno?",
+    "option_a": "Winona Ryder",
+    "option_b": "Kirsten Dunst",
+    "option_c": "Natalie Portman",
+    "option_d": "Scarlett Johansson",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual ator interpreta o detetive Benoit Blanc na franquia \"Entre Facas e Segredos\" (Knives Out)?",
+    "option_a": "Pierce Brosnan",
+    "option_b": "Colin Firth",
+    "option_c": "Hugh Grant",
+    "option_d": "Daniel Craig",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Em \"O Rei do Show\" (2017), Hugh Jackman interpreta P.T. Barnum, fundador de qual tipo de espetáculo?",
+    "option_a": "Um circo de atrações",
+    "option_b": "Uma companhia de ópera",
+    "option_c": "Um teatro de marionetes",
+    "option_d": "Uma gravadora de jazz",
+    "correct_option": "A"
+  }
+]

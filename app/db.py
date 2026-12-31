@@ -65,12 +65,22 @@ def seed_if_empty(conn: psycopg.Connection) -> int:
     if count > 0:
         return 0
 
-    seed_path = Path(__file__).with_name("seed_data.json")
-    items = json.loads(seed_path.read_text(encoding="utf-8"))
+    base_dir = Path(__file__).parent
+    pack_files = sorted((base_dir / "question_packs").glob("*.json")) if (base_dir / "question_packs").exists() else []
+    files = pack_files or [base_dir / "seed_data.json"]
+    items = []
+    for path in files:
+        items.extend(json.loads(path.read_text(encoding="utf-8")))
     cat_ids: dict[str, int] = {}
+    seen_prompts: set[str] = set()
     inserted = 0
 
     for item in items:
+        prompt = item["prompt"].strip()
+        norm = prompt.lower()
+        if norm in seen_prompts:
+            continue
+        seen_prompts.add(norm)
         cat_name = item["category"].strip()
         if cat_name not in cat_ids:
             row = conn.execute(
@@ -87,12 +97,12 @@ def seed_if_empty(conn: psycopg.Connection) -> int:
             (
                 cat_ids[cat_name],
                 int(item["difficulty"]),
-                item["prompt"],
-                item["option_a"],
-                item["option_b"],
-                item["option_c"],
-                item["option_d"],
-                item["correct_option"].upper(),
+                prompt,
+                item["option_a"].strip(),
+                item["option_b"].strip(),
+                item["option_c"].strip(),
+                item["option_d"].strip(),
+                item["correct_option"].strip().upper(),
             ),
         )
         inserted += 1

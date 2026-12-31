@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual artigo científico publicado em 2017 por pesquisadores do Google introduziu a arquitetura Transformer?",
+    "option_a": "Attention Is All You Need",
+    "option_b": "Deep Residual Learning for Image Recognition",
+    "option_c": "Computing Machinery and Intelligence",
+    "option_d": "A Mathematical Theory of Communication",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual foi a primeira mensagem de texto enviada pela ARPANET em 29 de outubro de 1969, antes da queda do sistema?",
+    "option_a": "HELLO",
+    "option_b": "LO",
+    "option_c": "PING",
+    "option_d": "TEST",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em sistemas distribuídos, quais são os três requisitos que o Teorema CAP afirma não serem simultaneamente garantíveis?",
+    "option_a": "Confiabilidade, Autenticação e Performance",
+    "option_b": "Criptografia, Atomicidade e Persistência",
+    "option_c": "Consistência, Disponibilidade e Tolerância a Particionamento",
+    "option_d": "Cache, Alocação e Paralelismo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Quem inventou o algoritmo de roteamento Spanning Tree Protocol (STP), essencial para evitar loops em redes Ethernet?",
+    "option_a": "Vint Cerf",
+    "option_b": "Bob Metcalfe",
+    "option_c": "Donald Knuth",
+    "option_d": "Radia Perlman",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual algoritmo de criptografia assimétrica publicado em 1977 recebe as iniciais de seus três criadores: Rivest, Shamir e Adleman?",
+    "option_a": "RSA",
+    "option_b": "AES",
+    "option_c": "SHA",
+    "option_d": "DES",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual engenheira da NASA liderou a divisão de engenharia de software responsável pelo sistema de voo das missões Apollo?",
+    "option_a": "Grace Hopper",
+    "option_b": "Margaret Hamilton",
+    "option_c": "Annie Easley",
+    "option_d": "Frances Allen",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual artigo seminal publicado por Claude Shannon em 1948 fundou a Teoria da Informação e popularizou o termo 'bit'?",
+    "option_a": "A Lógica Booleana Aplicada",
+    "option_b": "O Princípio da Incerteza Digital",
+    "option_c": "A Mathematical Theory of Communication",
+    "option_d": "Sobre Números Computáveis",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual problema clássico em grafos é resolvido pelo algoritmo criado por Edsger Dijkstra em 1956?",
+    "option_a": "Busca de componentes fortemente conexos",
+    "option_b": "Árvore geradora mínima em grafos não direcionados",
+    "option_c": "Ordenação topológica de grafos acíclicos",
+    "option_d": "Caminho mínimo a partir de uma única origem com arestas de peso não negativo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual sistema de arquivos moderno para Linux e FreeBSD, originalmente criado na Sun Microsystems, combina gerenciamento de volumes e verificação de integridade ponta a ponta?",
+    "option_a": "ZFS",
+    "option_b": "FAT32",
+    "option_c": "exFAT",
+    "option_d": "ISO 9660",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual foi o nome do microprocessador de 4 bits lançado pela Intel em 1971, considerado o primeiro microprocessador comercial em um único chip?",
+    "option_a": "Intel 8086",
+    "option_b": "Intel 4004",
+    "option_c": "Intel 8008",
+    "option_d": "Intel 80286",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em bancos de dados transacionais, o que significam as letras da sigla ACID?",
+    "option_a": "Access, Control, Index, Data",
+    "option_b": "Asynchronous, Consistent, Indexed, Distributed",
+    "option_c": "Atomicity, Consistency, Isolation, Durability",
+    "option_d": "Authentication, Compression, Integrity, Delivery",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual vulnerabilidade de execução especulativa em processadores modernos foi revelada em janeiro de 2018 juntamente com a falha Spectre?",
+    "option_a": "Heartbleed",
+    "option_b": "Shellshock",
+    "option_c": "Log4Shell",
+    "option_d": "Meltdown",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual formato binário portátil de instruções para a web sucedeu projetos como asm.js e tornou-se recomendação oficial do W3C em 2019?",
+    "option_a": "WebAssembly (Wasm)",
+    "option_b": "ActiveX",
+    "option_c": "Java Applet",
+    "option_d": "Adobe Flash SWF",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual foi o primeiro console de videogame doméstico comercial da história, lançado pela Magnavox em 1972?",
+    "option_a": "Atari 2600",
+    "option_b": "Magnavox Odyssey",
+    "option_c": "Fairchild Channel F",
+    "option_d": "ColecoVision",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual protocolo de transporte baseado em UDP serve como base para o HTTP/3?",
+    "option_a": "SCTP",
+    "option_b": "SPDY",
+    "option_c": "QUIC",
+    "option_d": "WebSocket",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Quem criou a linguagem de programação C nos Laboratórios Bell no início da década de 1970?",
+    "option_a": "Bjarne Stroustrup",
+    "option_b": "James Gosling",
+    "option_c": "Niklaus Wirth",
+    "option_d": "Dennis Ritchie",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em teoria da computação, qual é a complexidade de tempo média do algoritmo Quicksort para ordenar n elementos?",
+    "option_a": "O(n log n)",
+    "option_b": "O(n)",
+    "option_c": "O(log n)",
+    "option_d": "O(2^n)",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual organização sem fins lucrativos lançou o projeto Let's Encrypt em 2015/2016 para democratizar certificados TLS gratuitos e automatizados?",
+    "option_a": "Electronic Frontier Foundation isoladamente",
+    "option_b": "ISRG (Internet Security Research Group)",
+    "option_c": "ICANN",
+    "option_d": "IETF",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual empresa holandesa detém praticamente o monopólio mundial na fabricação de máquinas de litografia ultravioleta extrema (EUV) para chips avançados?",
+    "option_a": "Philips Semiconductors",
+    "option_b": "NXP",
+    "option_c": "ASML",
+    "option_d": "STMicroelectronics",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do protocolo de roteamento externo que conecta diferentes Sistemas Autônomos (AS) na espinha dorsal da internet?",
+    "option_a": "OSPF",
+    "option_b": "RIP",
+    "option_c": "EIGRP",
+    "option_d": "BGP",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual cientista da computação e contra-almirante da Marinha dos EUA criou o primeiro compilador (A-0) e influenciou a linguagem COBOL?",
+    "option_a": "Grace Hopper",
+    "option_b": "Barbara Liskov",
+    "option_c": "Shafi Goldwasser",
+    "option_d": "Jean Sammet",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é a quantidade exata de bits de um endereço IPv6?",
+    "option_a": "64 bits",
+    "option_b": "128 bits",
+    "option_c": "256 bits",
+    "option_d": "32 bits",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em aprendizado profundo (Deep Learning), qual método usa a regra da cadeia do cálculo para ajustar os pesos da rede propagando o erro da saída para as camadas anteriores?",
+    "option_a": "K-Means Clustering",
+    "option_b": "Monte Carlo Tree Search",
+    "option_c": "Backpropagation",
+    "option_d": "Principal Component Analysis",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual jogo de 1993 criado pela id Software popularizou o gênero de tiro em primeira pessoa e teve seu motor programado principalmente por John Carmack?",
+    "option_a": "Half-Life",
+    "option_b": "Duke Nukem 3D",
+    "option_c": "Unreal",
+    "option_d": "Doom",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual técnica de aprendizado por reforço foi combinada ao chat humano em modelos como o InstructGPT para alinhar respostas às preferências humanas?",
+    "option_a": "RLHF (Reinforcement Learning from Human Feedback)",
+    "option_b": "GAN (Generative Adversarial Network)",
+    "option_c": "SVM (Support Vector Machine)",
+    "option_d": "ARIMA (AutoRegressive Integrated Moving Average)",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do padrão aberto de conjunto de instruções (ISA) criado na Universidade da Califórnia em Berkeley em 2010, livre de royalties?",
+    "option_a": "ARMv9",
+    "option_b": "RISC-V",
+    "option_c": "PowerPC",
+    "option_d": "Itanium",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual falha crítica de segurança descoberta em 2014 na biblioteca OpenSSL permitia ler trechos da memória do servidor através de requisições heartbeat?",
+    "option_a": "POODLE",
+    "option_b": "Dirty COW",
+    "option_c": "Heartbleed",
+    "option_d": "EternalBlue",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual matemático e cientista da computação criou a linguagem Pascal em 1970?",
+    "option_a": "John Backus",
+    "option_b": "Alan Kay",
+    "option_c": "Anders Hejlsberg",
+    "option_d": "Niklaus Wirth",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual modelo de arquitetura de computadores descreve o armazenamento conjunto de dados e instruções na mesma memória?",
+    "option_a": "Arquitetura de von Neumann",
+    "option_b": "Arquitetura de Harvard",
+    "option_c": "Máquina de Mealy",
+    "option_d": "Arquitetura Dataflow",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em criptografia simétrica, qual algoritmo venceu a competição do NIST em 2000/2001 sob o nome original Rijndael?",
+    "option_a": "Blowfish",
+    "option_b": "AES",
+    "option_c": "Twofish",
+    "option_d": "ChaCha20",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual empresa japonesa fabricou o processador Cell Broadband Engine em parceria com a Sony e a IBM para o PlayStation 3?",
+    "option_a": "Panasonic",
+    "option_b": "Sharp",
+    "option_c": "Toshiba",
+    "option_d": "Fujitsu",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do primeiro domínio '.com' registrado na história, em 15 de março de 1985?",
+    "option_a": "ibm.com",
+    "option_b": "xerox.com",
+    "option_c": "bbn.com",
+    "option_d": "symbolics.com",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual protocolo de autenticação sem senha baseado em criptografia de chave pública foi padronizado pelo W3C e pela FIDO Alliance?",
+    "option_a": "WebAuthn",
+    "option_b": "SAML 1.0",
+    "option_c": "RADIUS",
+    "option_d": "Kerberos v4",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em linguagens funcionais e teoria de tipos, qual linguagem criada por José Valim roda sobre a máquina virtual BEAM do Erlang?",
+    "option_a": "Clojure",
+    "option_b": "Elixir",
+    "option_c": "Haskell",
+    "option_d": "OCaml",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual observação empírica formulada por Gordon Moore em 1965 (e revisada em 1975) previa a duplicação periódica do número de transistores em circuitos integrados?",
+    "option_a": "Lei de Amdahl",
+    "option_b": "Lei de Metcalfe",
+    "option_c": "Lei de Moore",
+    "option_d": "Lei de Little",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual método estatístico ou métrica é padrão em modelos de linguagem para medir o quanto uma distribuição de probabilidade prevista se ajusta a uma amostra de texto?",
+    "option_a": "Entropia de Hamming",
+    "option_b": "Erro Quadrático Médio de Sobel",
+    "option_c": "Coeficiente de Gini",
+    "option_d": "Perplexidade (Perplexity)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual ataque de 2017 explorou a vulnerabilidade EternalBlue do protocolo SMBv1 do Windows para se espalhar globalmente?",
+    "option_a": "WannaCry",
+    "option_b": "Stuxnet",
+    "option_c": "ILOVEYOU",
+    "option_d": "Morris Worm",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual cientista da computação criou a linguagem Erlang em parceria no laboratório da Ericsson na década de 1980?",
+    "option_a": "Martin Odersky",
+    "option_b": "Joe Armstrong",
+    "option_c": "Rich Hickey",
+    "option_d": "Simon Peyton Jones",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do algoritmo de consenso tolerante a falhas de colapso (crash-fault tolerant) projetado por Diego Ongaro e John Ousterhout como alternativa mais compreensível ao Paxos?",
+    "option_a": "Byzantine Agreement",
+    "option_b": "Two-Phase Commit",
+    "option_c": "Raft",
+    "option_d": "Proof of Authority",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual engenheiro inventou o mouse de computador na década de 1960 no Stanford Research Institute?",
+    "option_a": "Ivan Sutherland",
+    "option_b": "Alan Kay",
+    "option_c": "J. C. R. Licklider",
+    "option_d": "Douglas Engelbart",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em gráficos 3D, qual truque famoso no código de Quake III Arena calcula rapidamente o inverso da raiz quadrada usando uma constante hexadecimal?",
+    "option_a": "Fast Inverse Square Root (0x5f3759df)",
+    "option_b": "Algoritmo de Bresenham",
+    "option_c": "Z-Buffering",
+    "option_d": "Phong Shading",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual empresa desenvolveu o protocolo Ethernet na década de 1970 através de Bob Metcalfe e David Boggs?",
+    "option_a": "IBM Research",
+    "option_b": "Xerox PARC",
+    "option_c": "AT&T Bell Labs",
+    "option_d": "DEC (Digital Equipment Corporation)",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em arquitetura de software, qual padrão descrito por Barbara Liskov estabelece que subtipos devem poder substituir seus tipos base sem quebrar propriedades desejadas do programa?",
+    "option_a": "Princípio da Inversão de Dependência",
+    "option_b": "Princípio da Segregação de Interfaces",
+    "option_c": "Princípio da Substituição de Liskov",
+    "option_d": "Princípio Aberto-Fechado",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual foi a arquitetura de redes neurais convolucionais que venceu o desafio ImageNet em 2012 com grande margem, impulsionando a era moderna do Deep Learning?",
+    "option_a": "LeNet-1",
+    "option_b": "YOLO",
+    "option_c": "BERT",
+    "option_d": "AlexNet",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual lei da computação paralela calcula o ganho máximo de velocidade esperado ao melhorar apenas uma fração de um sistema?",
+    "option_a": "Lei de Amdahl",
+    "option_b": "Lei de Conway",
+    "option_c": "Lei de Brooks",
+    "option_d": "Lei de Wirth",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual extensão de conjunto de instruções da Intel e AMD introduziu o suporte a instruções de 64 bits mantendo compatibilidade com x86?",
+    "option_a": "IA-64 (Itanium)",
+    "option_b": "x86-64 (AMD64)",
+    "option_c": "MMX",
+    "option_d": "SSE2",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual estrutura de dados probabilística compacta permite testar rapidamente se um elemento certamente não pertence a um conjunto ou possivelmente pertence?",
+    "option_a": "Árvore AVL",
+    "option_b": "Tabela Hash Perfeita",
+    "option_c": "Filtro de Bloom (Bloom Filter)",
+    "option_d": "Heap Binomial",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual versão do sistema operacional Android teve o primeiro smartphone comercial lançado com ele em 2008 (HTC Dream / T-Mobile G1)?",
+    "option_a": "Android 2.0 Eclair",
+    "option_b": "Android 1.5 Cupcake",
+    "option_c": "Android 2.2 Froyo",
+    "option_d": "Android 1.0",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual mecanismo de memória da linguagem Rust garante segurança de memória em tempo de compilação sem precisar de coletor de lixo (garbage collector)?",
+    "option_a": "Sistema de Ownership e Borrowing (Borrow Checker)",
+    "option_b": "Reference Counting obrigatório em todos os objetos",
+    "option_c": "Coleta de lixo geracional concorrente",
+    "option_d": "Alocação exclusiva em pilha sem heap",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em segurança web, qual ataque faz com que o navegador autenticado de um usuário execute requisições indesejadas em outro site onde ele mantém sessão ativa?",
+    "option_a": "Buffer Overflow",
+    "option_b": "CSRF (Cross-Site Request Forgery)",
+    "option_c": "DNS Cache Poisoning",
+    "option_d": "Directory Traversal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual foi o primeiro sistema operacional Unix desenvolvido originalmente na linguagem assembly antes de ser reescrito em C por Dennis Ritchie e Ken Thompson?",
+    "option_a": "BSD",
+    "option_b": "Solaris",
+    "option_c": "Unix (da Bell Labs)",
+    "option_d": "Minix",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual algoritmo de troca de chaves criptográficas permite que duas partes estabeleçam um segredo compartilhado sobre um canal inseguro?",
+    "option_a": "SHA-256",
+    "option_b": "HMAC",
+    "option_c": "PBKDF2",
+    "option_d": "Diffie-Hellman",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual plataforma de prototipagem eletrônica de hardware livre foi criada em Ivrea, na Itália, em 2005?",
+    "option_a": "Arduino",
+    "option_b": "Raspberry Pi",
+    "option_c": "BeagleBone",
+    "option_d": "ESP32",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em engenharia de redes, o que significa a sigla 'NAT' usada em roteadores domésticos?",
+    "option_a": "Node Authentication Table",
+    "option_b": "Network Address Translation",
+    "option_c": "Named Access Tunnel",
+    "option_d": "Next-Hop Allocation Transport",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual famosa falha descoberta em dezembro de 2021 na biblioteca Java Log4j recebeu a pontuação máxima 10.0 na escala CVSS?",
+    "option_a": "SolarWinds Orion",
+    "option_b": "NotPetya",
+    "option_c": "Log4Shell (CVE-2021-44228)",
+    "option_d": "Stagefright",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual cientista da computação criou a linguagem C++ como extensão da linguagem C a partir de 1979?",
+    "option_a": "Brian Kernighan",
+    "option_b": "Ken Thompson",
+    "option_c": "Rob Pike",
+    "option_d": "Bjarne Stroustrup",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em bancos de dados NoSQL e motores de armazenamento como RocksDB e Cassandra, qual estrutura otimizada para escritas sequenciais combina memória e arquivos ordenados em disco?",
+    "option_a": "LSM-Tree (Log-Structured Merge-Tree)",
+    "option_b": "B-Tree clássica sem log",
+    "option_c": "Lista duplamente encadeada em disco",
+    "option_d": "Matriz esparsa estática",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual nome designa o problema clássico da teoria da computabilidade que Alan Turing provou ser indecidível em 1936?",
+    "option_a": "Problema do Caixeiro Viajante",
+    "option_b": "Problema da Parada (Halting Problem)",
+    "option_c": "Problema da Mochila",
+    "option_d": "Problema das Oito Rainhas",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual empresa criou o protocolo gRPC baseado em HTTP/2 e Protocol Buffers?",
+    "option_a": "Amazon",
+    "option_b": "Microsoft",
+    "option_c": "Google",
+    "option_d": "Netflix",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual rede generativa proposta por Ian Goodfellow e colaboradores em 2014 coloca duas redes neurais em competição (gerador e discriminador)?",
+    "option_a": "RNN (Recurrent Neural Network)",
+    "option_b": "VAE (Variational Autoencoder)",
+    "option_c": "LSTM (Long Short-Term Memory)",
+    "option_d": "GAN (Generative Adversarial Network)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em Linux, qual chamada de sistema cria um novo processo duplicando o processo atual?",
+    "option_a": "fork()",
+    "option_b": "mmap()",
+    "option_c": "ioctl()",
+    "option_d": "chmod()",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual jogo de 1984 criado pelo engenheiro soviético Alexey Pajitnov se tornou um fenômeno mundial dos quebra-cabeças eletrônicos?",
+    "option_a": "Columns",
+    "option_b": "Tetris",
+    "option_c": "Arkanoid",
+    "option_d": "Lode Runner",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual mecanismo de otimização de busca usado em GPUs da NVIDIA permite gerar pixels ou quadros extras por inteligência artificial a partir de resolução menor?",
+    "option_a": "PhysX",
+    "option_b": "CUDA Cores",
+    "option_c": "DLSS (Deep Learning Super Sampling)",
+    "option_d": "SLI",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é a principal característica de uma função hash criptográfica como o SHA-256?",
+    "option_a": "Permite reverter facilmente a saída para recuperar os dados originais",
+    "option_b": "Produz saídas de tamanho variável proporcionais ao arquivo de entrada",
+    "option_c": "Exige chave privada para verificar sua validade",
+    "option_d": "É unidirecional e produz um resumo de tamanho fixo (256 bits) resistente a colisões",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual protocolo de autenticação e autorização delegada permite que um aplicativo acesse recursos de um usuário sem receber sua senha?",
+    "option_a": "OAuth 2.0",
+    "option_b": "POP3",
+    "option_c": "SNMPv2",
+    "option_d": "LDAP v1",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Quem criou o sistema de controle de versão distribuído Git em 2005?",
+    "option_a": "Guido van Rossum",
+    "option_b": "Linus Torvalds",
+    "option_c": "Richard Stallman",
+    "option_d": "Brian Fox",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em hardware de processadores, o que descreve o fenômeno chamado 'Pipeline Hazard'?",
+    "option_a": "Superaquecimento da fonte ATX por poeira",
+    "option_b": "Queima de pinos do soquete da placa-mãe",
+    "option_c": "Condições que impedem a próxima instrução de executar no ciclo de clock seguinte por dependências ou desvios",
+    "option_d": "Falha física nos capacitores da placa de vídeo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do protocolo usado para sincronizar o relógio de computadores pela internet com precisão?",
+    "option_a": "FTP",
+    "option_b": "SNMP",
+    "option_c": "BGP",
+    "option_d": "NTP (Network Time Protocol)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual linguagem funcional tipada estaticamente e compilada para JavaScript foi criada por Evan Czaplicki em 2012?",
+    "option_a": "Elm",
+    "option_b": "CoffeeScript",
+    "option_c": "Dart",
+    "option_d": "ActionScript",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual ataque em segurança cibernética explora a diferença de tempo que um algoritmo leva para comparar valores ou processar operações secretas?",
+    "option_a": "Phishing reverso",
+    "option_b": "Ataque de canal lateral por tempo (Timing Attack)",
+    "option_c": "Spoofing de e-mail",
+    "option_d": "Injeção de dependências",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual arquitetura de GPU da NVIDIA introduziu pela primeira vez núcleos dedicados de Ray Tracing (RT Cores) e Tensor Cores na linha GeForce RTX em 2018?",
+    "option_a": "Pascal",
+    "option_b": "Maxwell",
+    "option_c": "Turing",
+    "option_d": "Kepler",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o objetivo da técnica LoRA (Low-Rank Adaptation) no ajuste fino de grandes modelos de linguagem?",
+    "option_a": "Substituir toda a VRAM pela memória do SSD",
+    "option_b": "Converter automaticamente texto em áudio 3D",
+    "option_c": "Eliminar completamente a etapa de tokenização",
+    "option_d": "Treinar matrizes de baixa classificação mantendo os pesos originais congelados para economizar memória e computação",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual navegador e motor de renderização deu origem ao Blink, usado hoje pelo Google Chrome e Microsoft Edge?",
+    "option_a": "WebKit (derivado originalmente do KHTML)",
+    "option_b": "Gecko",
+    "option_c": "Presto",
+    "option_d": "Trident",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em engenharia de software, o que afirma a Lei de Conway?",
+    "option_a": "Todo programa cresce até conseguir ler e-mails",
+    "option_b": "Organizações projetam sistemas cuja estrutura espelha suas estruturas de comunicação internas",
+    "option_c": "Adicionar pessoas a um projeto atrasado o atrasa ainda mais",
+    "option_d": "O código dobra de tamanho a cada dois anos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual sistema operacional de tempo real ou microkernel foi criado por Andrew S. Tanenbaum em 1987 para fins educacionais?",
+    "option_a": "Plan 9",
+    "option_b": "FreeBSD",
+    "option_c": "MINIX",
+    "option_d": "Haiku",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual tipo de memória cache fica fisicamente mais próximo dos núcleos da CPU e possui a menor latência entre os níveis de cache?",
+    "option_a": "Cache L3",
+    "option_b": "Cache L2",
+    "option_c": "Memória virtual em disco",
+    "option_d": "Cache L1",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em redes sem fio, qual padrão de segurança substituiu o vulnerável WPA2 para corrigir falhas como o ataque KRACK?",
+    "option_a": "WPA3",
+    "option_b": "WEP-128",
+    "option_c": "TKIP",
+    "option_d": "WPS",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual empresa desenvolveu o padrão USB4 baseado no protocolo Thunderbolt 3 doado pela Intel?",
+    "option_a": "IEEE",
+    "option_b": "USB Implementers Forum (USB-IF)",
+    "option_c": "VESA",
+    "option_d": "JEDEC",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em processamento de linguagem natural, o que faz o algoritmo BPE (Byte Pair Encoding)?",
+    "option_a": "Remove todas as vogais de um texto antes da tradução",
+    "option_b": "Converte imagens RGB em escala de cinza",
+    "option_c": "Segmenta palavras em subunidades frequentes para construir vocabulários de tokenização",
+    "option_d": "Ordena resultados de busca pelo número de backlinks",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual jogo da Nintendo lançado em 1996 introduziu amplamente o uso do controle analógico em consoles domésticos de 3D em massa?",
+    "option_a": "The Legend of Zelda: Ocarina of Time",
+    "option_b": "Star Fox 64",
+    "option_c": "GoldenEye 007",
+    "option_d": "Super Mario 64",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da interface de kernel no Linux que permite executar programas em sandbox de alta performance para observabilidade e rede sem alterar o código do kernel?",
+    "option_a": "eBPF",
+    "option_b": "systemd",
+    "option_c": "GRUB",
+    "option_d": "Wayland",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual protocolo de envio de páginas web foi padronizado pela IETF em 2015 como RFC 7540, trazendo multiplexação de fluxos sobre uma única conexão TCP?",
+    "option_a": "HTTP/1.1",
+    "option_b": "HTTP/2",
+    "option_c": "FTP over TLS",
+    "option_d": "Gopher",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do mecanismo de consenso usado atualmente pela rede Ethereum após a atualização 'The Merge' em 2022?",
+    "option_a": "Proof of Work",
+    "option_b": "Proof of Space",
+    "option_c": "Proof of Stake",
+    "option_d": "Proof of Elapsed Time",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual linguagem de programação foi criada por Yukihiro 'Matz' Matsumoto no Japão e lançada publicamente em 1995?",
+    "option_a": "Perl",
+    "option_b": "Scala",
+    "option_c": "Groovy",
+    "option_d": "Ruby",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em segurança de memória, o que é um 'Use-After-Free'?",
+    "option_a": "Tentar acessar uma região da memória heap após ela já ter sido liberada",
+    "option_b": "Executar um programa sem instalar drivers de áudio",
+    "option_c": "Usar um navegador em modo anônimo",
+    "option_d": "Salvar uma senha em texto simples no navegador",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual consórcio internacional define os padrões para memórias DDR, LPDDR e UFS?",
+    "option_a": "PCI-SIG",
+    "option_b": "JEDEC",
+    "option_c": "Khronos Group",
+    "option_d": "W3C",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual biblioteca gráfica multiplataforma de baixo nível mantida pelo Khronos Group sucedeu espiritualmente o OpenGL para acesso direto à GPU?",
+    "option_a": "DirectX 9",
+    "option_b": "WebGL 1.0",
+    "option_c": "Vulkan",
+    "option_d": "Glide",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do formato de ponto flutuante de 16 bits criado pelo Google Brain que mantém os 8 bits de expoente do FP32 para facilitar o treino de IA?",
+    "option_a": "IEEE FP16",
+    "option_b": "INT8",
+    "option_c": "FP64",
+    "option_d": "bfloat16",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em bancos de dados relacionais, qual técnica garante que transações simultâneas leiam um retrato consistente dos dados sem bloquear leitores por escritores?",
+    "option_a": "MVCC (Multi-Version Concurrency Control)",
+    "option_b": "Full Table Scan",
+    "option_c": "Sharding horizontal",
+    "option_d": "Desnormalização forçada",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual empresa britânica projetou os microcomputadores Acorn Electron e BBC Micro e deu origem à arquitetura ARM na década de 1980?",
+    "option_a": "Sinclair Research",
+    "option_b": "Acorn Computers",
+    "option_c": "Amstrad",
+    "option_d": "Psion",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual algoritmo de ordenação garantidamente estável possui complexidade O(n log n) no pior caso usando divisão e conquista?",
+    "option_a": "Bubble Sort",
+    "option_b": "Insertion Sort",
+    "option_c": "Merge Sort",
+    "option_d": "Selection Sort",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é a função do registro 'TXT' específico chamado SPF (Sender Policy Framework) no DNS?",
+    "option_a": "Redirecionar páginas HTTP antigas para HTTPS",
+    "option_b": "Acelerar o carregamento de imagens em CDN",
+    "option_c": "Armazenar a chave pública de certificados SSH",
+    "option_d": "Listar quais servidores de e-mail estão autorizados a enviar mensagens em nome de um domínio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual empresa criou o protocolo de rede social descentralizado AT Protocol, utilizado pela plataforma Bluesky?",
+    "option_a": "Bluesky Social",
+    "option_b": "Mastodon gGmbH",
+    "option_c": "Automattic",
+    "option_d": "Mozilla Foundation",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em sistemas operacionais modernos, qual técnica permite que processos acessem arquivos ou memória virtual sob demanda apenas quando uma página é referenciada?",
+    "option_a": "Polling ativo contínuo",
+    "option_b": "Demand Paging (paginação sob demanda)",
+    "option_c": "Busy Waiting",
+    "option_d": "Context Switch síncrono",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do padrão de barramento de alta velocidade que conecta GPUs e SSDs NVMe diretamente à placa-mãe e à CPU?",
+    "option_a": "AGP",
+    "option_b": "ISA",
+    "option_c": "PCI Express (PCIe)",
+    "option_d": "RS-232",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual pesquisador de IA venceu o Prêmio Turing de 2018 juntamente com Geoffrey Hinton e Yann LeCun pelas contribuições ao Deep Learning?",
+    "option_a": "Andrew Ng",
+    "option_b": "Fei-Fei Li",
+    "option_c": "Jürgen Schmidhuber",
+    "option_d": "Yoshua Bengio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual protocolo da camada de enlace ou rede resolve endereços IPv4 para endereços físicos MAC em uma rede local?",
+    "option_a": "ARP",
+    "option_b": "ICMP",
+    "option_c": "DNS",
+    "option_d": "BGP",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Em desenvolvimento de jogos, qual algoritmo de busca heurística combina a abordagem de Dijkstra com uma função estimativa de distância até o destino?",
+    "option_a": "Minimax sem poda",
+    "option_b": "Algoritmo A* (A-Star)",
+    "option_c": "Algoritmo de Prim",
+    "option_d": "Floyd-Warshall",
+    "correct_option": "B"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual é a principal função de um compilador JIT (Just-In-Time) como o usado no V8 ou na JVM?",
+    "option_a": "Compactar imagens PNG durante o carregamento da página",
+    "option_b": "Substituir o protocolo TCP por UDP automaticamente",
+    "option_c": "Compilar trechos de código ou bytecode para código de máquina nativo durante a execução",
+    "option_d": "Gerenciar partições de disco rígido em RAID",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual mecanismo de segurança no kernel Linux restringe os recursos visíveis por um processo (como árvore de processos, rede e sistema de arquivos), formando a base dos contêineres?",
+    "option_a": "Swapfile",
+    "option_b": "Inodes apenas",
+    "option_c": "Cron jobs",
+    "option_d": "Namespaces (junto com cgroups)",
+    "correct_option": "D"
+  }
+]

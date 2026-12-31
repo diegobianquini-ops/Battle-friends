@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual jogador francês marcou o primeiro gol da história das Copas do Mundo, em 13 de julho de 1930, contra o México?",
+    "option_a": "Lucien Laurent",
+    "option_b": "Just Fontaine",
+    "option_c": "Raymond Kopa",
+    "option_d": "Jean Nicolas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual atacante brasileiro foi o artilheiro da Copa do Mundo de 1938, na França, com sete gols marcados?",
+    "option_a": "Arthur Friedenreich",
+    "option_b": "Leônidas da Silva",
+    "option_c": "Ademir de Menezes",
+    "option_d": "Heleno de Freitas",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual edição da Copa do Mundo ocorreu a partida conhecida como 'Batalha de Berna', entre Brasil e Hungria?",
+    "option_a": "1950",
+    "option_b": "1958",
+    "option_c": "1954",
+    "option_d": "1966",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual seleção conquistou a medalha de ouro no futebol masculino dos Jogos Olímpicos de 1924 e 1928 antes da criação da Copa do Mundo?",
+    "option_a": "Argentina",
+    "option_b": "Itália",
+    "option_c": "Hungria",
+    "option_d": "Uruguai",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Quem é o único goleiro da história a ter conquistado a Bola de Ouro da revista France Football, feito alcançado em 1963?",
+    "option_a": "Lev Yashin",
+    "option_b": "Dino Zoff",
+    "option_c": "Gordon Banks",
+    "option_d": "Sepp Maier",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube brasileiro foi o primeiro a conquistar a Copa Libertadores da América, em 1962?",
+    "option_a": "Botafogo",
+    "option_b": "Santos",
+    "option_c": "Palmeiras",
+    "option_d": "Cruzeiro",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Quantos gols Pelé marcou na final da Copa do Mundo de 1958, na vitória do Brasil por 5 a 2 sobre a Suécia?",
+    "option_a": "1 gol",
+    "option_b": "3 gols",
+    "option_c": "2 gols",
+    "option_d": "4 gols",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual atacante brasileiro ficou conhecido como 'Furacão da Copa' por marcar gols em todos os seis jogos do Brasil na Copa de 1970?",
+    "option_a": "Tostão",
+    "option_b": "Rivellino",
+    "option_c": "Gérson",
+    "option_d": "Jairzinho",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube português conquistou a Taça dos Clubes Campeões Europeus consecutivamente em 1961 e 1962?",
+    "option_a": "Benfica",
+    "option_b": "Porto",
+    "option_c": "Sporting",
+    "option_d": "Boavista",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual treinador comandou o Internacional na conquista invicta do Campeonato Brasileiro de 1979?",
+    "option_a": "Rubens Minelli",
+    "option_b": "Ênio Andrade",
+    "option_c": "Cláudio Coutinho",
+    "option_d": "Paulo Roberto Falcão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual seleção ficou conhecida como 'Laranja Mecânica' na Copa do Mundo de 1974 e perdeu a final para a Alemanha Ocidental?",
+    "option_a": "Bélgica",
+    "option_b": "Dinamarca",
+    "option_c": "Holanda",
+    "option_d": "Suécia",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual atacante argentino foi o artilheiro da Copa do Mundo de 1978, com seis gols marcados?",
+    "option_a": "Daniel Bertoni",
+    "option_b": "Leopoldo Luque",
+    "option_c": "René Houseman",
+    "option_d": "Mario Kempes",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube argentino o Santos derrotou na final da Copa Libertadores da América de 1963 para conquistar o bicampeonato?",
+    "option_a": "Boca Juniors",
+    "option_b": "River Plate",
+    "option_c": "Independiente",
+    "option_d": "Racing",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube conquistou o primeiro Campeonato Nacional de Clubes (Brasileirão) em 1971, sob o comando de Telê Santana?",
+    "option_a": "São Paulo",
+    "option_b": "Atlético Mineiro",
+    "option_c": "Botafogo",
+    "option_d": "Internacional",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual ano o Flamengo conquistou sua primeira Copa Libertadores da América e o Mundial Interclubes?",
+    "option_a": "1979",
+    "option_b": "1980",
+    "option_c": "1981",
+    "option_d": "1983",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual goleiro brasileiro marcou mais de 130 gols em jogos oficiais na carreira profissional atuando pelo São Paulo?",
+    "option_a": "Zetti",
+    "option_b": "Marcos",
+    "option_c": "Dida",
+    "option_d": "Rogério Ceni",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual técnico inglês comandou o Nottingham Forest nos dois títulos seguidos da Taça dos Campeões Europeus em 1979 e 1980?",
+    "option_a": "Brian Clough",
+    "option_b": "Bob Paisley",
+    "option_c": "Matt Busby",
+    "option_d": "Alf Ramsey",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual atacante russo marcou cinco gols em uma única partida de Copa do Mundo, em 1994, contra Camarões?",
+    "option_a": "Valeri Karpin",
+    "option_b": "Oleg Salenko",
+    "option_c": "Aleksandr Mostovoi",
+    "option_d": "Igor Korneev",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Sob o comando do técnico Vittorio Pozzo, qual seleção conquistou as Copas do Mundo de 1934 e 1938?",
+    "option_a": "Alemanha",
+    "option_b": "Hungria",
+    "option_c": "Itália",
+    "option_d": "Áustria",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube brasileiro venceu o Deportivo Cali nos pênaltis para conquistar a Copa Libertadores da América de 1999?",
+    "option_a": "Vasco da Gama",
+    "option_b": "Cruzeiro",
+    "option_c": "Grêmio",
+    "option_d": "Palmeiras",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual cidade foram realizados os primeiros Jogos Olímpicos da Era Moderna, no ano de 1896?",
+    "option_a": "Atenas",
+    "option_b": "Paris",
+    "option_c": "Londres",
+    "option_d": "Roma",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual velocista e saltador norte-americano conquistou quatro medalhas de ouro nos Jogos Olímpicos de Berlim 1936?",
+    "option_a": "Carl Lewis",
+    "option_b": "Jesse Owens",
+    "option_c": "Ralph Metcalfe",
+    "option_d": "Jim Thorpe",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual ginasta romena recebeu a primeira nota 10 perfeita da história olímpica, nos Jogos de Montreal 1976?",
+    "option_a": "Svetlana Khorkina",
+    "option_b": "Larisa Latynina",
+    "option_c": "Nadia Comăneci",
+    "option_d": "Olga Korbut",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual atleta conquistou a primeira medalha de ouro olímpica da história do Brasil, no tiro esportivo em Antuérpia 1920?",
+    "option_a": "Afrânio da Costa",
+    "option_b": "Adhemar Ferreira da Silva",
+    "option_c": "Sebastião Wolf",
+    "option_d": "Guilherme Paraense",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual nadadora conquistou a primeira medalha olímpica da natação feminina brasileira em provas individuais, no Rio 2016?",
+    "option_a": "Poliana Okimoto",
+    "option_b": "Etiene Medeiros",
+    "option_c": "Joanna Maranhão",
+    "option_d": "Fabíola Molina",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual edição dos Jogos Olímpicos da Era Moderna as mulheres puderam competir pela primeira vez?",
+    "option_a": "Atenas 1896",
+    "option_b": "Paris 1900",
+    "option_c": "St. Louis 1904",
+    "option_d": "Londres 1908",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual corredor tcheco venceu os 5.000 m, os 10.000 m e a maratona em uma única edição olímpica, em Helsinque 1952?",
+    "option_a": "Paavo Nurmi",
+    "option_b": "Lasse Virén",
+    "option_c": "Emil Zátopek",
+    "option_d": "Alain Mimoun",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual saltador norte-americano revolucionou o salto em altura nos Jogos do México 1968 com a técnica de saltar de costas?",
+    "option_a": "Valeriy Brumel",
+    "option_b": "Javier Sotomayor",
+    "option_c": "Dwight Stones",
+    "option_d": "Dick Fosbury",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual foi o primeiro país asiático a sediar uma edição dos Jogos Olímpicos de Verão, em 1964?",
+    "option_a": "Japão",
+    "option_b": "Coreia do Sul",
+    "option_c": "China",
+    "option_d": "Índia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual atleta conquistou a primeira medalha de ouro olímpica do judô feminino brasileiro, nos Jogos de Londres 2012?",
+    "option_a": "Ketleyn Quadros",
+    "option_b": "Sarah Menezes",
+    "option_c": "Mayra Aguiar",
+    "option_d": "Érika Miranda",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual modalidade o brasileiro Afrânio da Costa conquistou uma medalha de prata nos Jogos Olímpicos de Antuérpia 1920?",
+    "option_a": "Esgrima",
+    "option_b": "Remo",
+    "option_c": "Tiro esportivo",
+    "option_d": "Hipismo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual saltador norte-americano saltou 8,90 metros nos Jogos do México 1968, marca que durou quase 23 anos como recorde mundial?",
+    "option_a": "Mike Powell",
+    "option_b": "Ralph Boston",
+    "option_c": "Larry Myricks",
+    "option_d": "Bob Beamon",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual fundista queniano venceu a maratona olímpica tanto no Rio 2016 quanto em Tóquio 2020?",
+    "option_a": "Eliud Kipchoge",
+    "option_b": "Samuel Wanjiru",
+    "option_c": "Wilson Kipsang",
+    "option_d": "Dennis Kimetto",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual saltador sueco quebrou o recorde mundial do salto com vara com 6,25 metros ao conquistar o bicampeonato olímpico em Paris 2024?",
+    "option_a": "Renaud Lavillenie",
+    "option_b": "Armand Duplantis",
+    "option_c": "Sam Kendricks",
+    "option_d": "Piotr Lisek",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual nadador norte-americano venceu sete medalhas de ouro em uma única edição olímpica nos Jogos de Munique 1972?",
+    "option_a": "Johnny Weissmuller",
+    "option_b": "Matt Biondi",
+    "option_c": "Mark Spitz",
+    "option_d": "Don Schollander",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual edição dos Jogos Olímpicos o basquete masculino estreou oficialmente como modalidade de medalha?",
+    "option_a": "Paris 1924",
+    "option_b": "Los Angeles 1932",
+    "option_c": "Londres 1948",
+    "option_d": "Berlim 1936",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual jogador detém o recorde absoluto de mais pontos marcados em um único jogo da NBA (100 pontos, em 1962)?",
+    "option_a": "Wilt Chamberlain",
+    "option_b": "Kobe Bryant",
+    "option_c": "Elgin Baylor",
+    "option_d": "David Thompson",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual ex-pivô conquistou 11 títulos da NBA pelo Boston Celtics entre 1957 e 1969, recorde entre jogadores da liga?",
+    "option_a": "Bob Cousy",
+    "option_b": "Bill Russell",
+    "option_c": "John Havlicek",
+    "option_d": "Sam Jones",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Quem é o único jogador da história da NBA a vencer o prêmio de MVP das Finais atuando pelo time derrotado, em 1969?",
+    "option_a": "Elgin Baylor",
+    "option_b": "Oscar Robertson",
+    "option_c": "Jerry West",
+    "option_d": "Julius Erving",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual treinador conquistou 11 títulos da NBA somando passagens por Chicago Bulls e Los Angeles Lakers?",
+    "option_a": "Red Auerbach",
+    "option_b": "Pat Riley",
+    "option_c": "Gregg Popovich",
+    "option_d": "Phil Jackson",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual equipe estabeleceu o recorde de 73 vitórias e apenas 9 derrotas na temporada regular de 2015–16 da NBA?",
+    "option_a": "Golden State Warriors",
+    "option_b": "Chicago Bulls",
+    "option_c": "San Antonio Spurs",
+    "option_d": "Cleveland Cavaliers",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual jogador brasileiro venceu o prêmio de Melhor Sexto Homem (Sixth Man of the Year) da NBA na temporada 2006–07?",
+    "option_a": "Anderson Varejão",
+    "option_b": "Leandrinho Barbosa",
+    "option_c": "Tiago Splitter",
+    "option_d": "Nenê Hilário",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Quem foi o professor de educação física canadense que criou o basquete em 1891, em Springfield, nos Estados Unidos?",
+    "option_a": "Walter Camp",
+    "option_b": "Abner Doubleday",
+    "option_c": "James Naismith",
+    "option_d": "William Morgan",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual pivô sérvio do Denver Nuggets venceu o prêmio de MVP da temporada regular da NBA em 2021, 2022 e 2024?",
+    "option_a": "Vlade Divac",
+    "option_b": "Peja Stojaković",
+    "option_c": "Bogdan Bogdanović",
+    "option_d": "Nikola Jokić",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual edição dos Jogos Pan-Americanos a Seleção Brasileira masculina de basquete venceu os Estados Unidos na final por 120 a 115?",
+    "option_a": "Indianápolis 1987",
+    "option_b": "Caracas 1983",
+    "option_c": "Havana 1991",
+    "option_d": "Mar del Plata 1995",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual ano a Seleção Brasileira masculina de basquete conquistou seu segundo título do Campeonato Mundial, no Rio de Janeiro?",
+    "option_a": "1959",
+    "option_b": "1963",
+    "option_c": "1967",
+    "option_d": "1970",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual seleção conquistou o tricampeonato mundial consecutivo no vôlei masculino em 2002, 2006 e 2010?",
+    "option_a": "Itália",
+    "option_b": "Rússia",
+    "option_c": "Brasil",
+    "option_d": "Polônia",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual seleção derrotou a Rússia na final para conquistar o ouro olímpico do vôlei masculino em Sydney 2000?",
+    "option_a": "Itália",
+    "option_b": "Cuba",
+    "option_c": "Holanda",
+    "option_d": "Iugoslávia",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual edição dos Jogos Olímpicos a 'Geração de Prata' deu ao vôlei masculino brasileiro sua primeira medalha olímpica?",
+    "option_a": "Los Angeles 1984",
+    "option_b": "Moscou 1980",
+    "option_c": "Seul 1988",
+    "option_d": "Montreal 1976",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual seleção feminina de vôlei conquistou três medalhas de ouro olímpicas seguidas em 1992, 1996 e 2000?",
+    "option_a": "China",
+    "option_b": "Cuba",
+    "option_c": "Rússia",
+    "option_d": "Brasil",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual país sediou o primeiro Campeonato Mundial de Vôlei Masculino da FIVB, realizado em 1949?",
+    "option_a": "União Soviética",
+    "option_b": "Polônia",
+    "option_c": "Tchecoslováquia",
+    "option_d": "França",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual jogador brasileiro foi eleito o MVP do torneio olímpico masculino de vôlei nos Jogos do Rio 2016?",
+    "option_a": "Wallace de Souza",
+    "option_b": "Bruninho",
+    "option_c": "Lucarelli",
+    "option_d": "Serginho",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual dupla feminina brasileira venceu o primeiro ouro olímpico do vôlei de praia, em Atlanta 1996?",
+    "option_a": "Jackie Silva e Sandra Pires",
+    "option_b": "Adriana Behar e Shelda",
+    "option_c": "Mônica Rodrigues e Adriana Samuel",
+    "option_d": "Ana Paula e Sandra Pires",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual tenista australiano é o único homem a ter completado o Grand Slam no mesmo ano civil duas vezes (1962 e 1969)?",
+    "option_a": "Ken Rosewall",
+    "option_b": "Rod Laver",
+    "option_c": "Roy Emerson",
+    "option_d": "John Newcombe",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual tenista brasileira conquistou 19 títulos de Grand Slam somando simples, duplas femininas e duplas mistas?",
+    "option_a": "Niege Dias",
+    "option_b": "Patrícia Medrado",
+    "option_c": "Maria Esther Bueno",
+    "option_d": "Vanessa Menga",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Quanto tempo durou a partida mais longa da história do tênis profissional, entre John Isner e Nicolas Mahut em Wimbledon 2010?",
+    "option_a": "8 horas e 40 minutos",
+    "option_b": "9 horas e 22 minutos",
+    "option_c": "10 horas e 15 minutos",
+    "option_d": "11 horas e 5 minutos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual Grand Slam o brasileiro Marcelo Melo conquistou seu primeiro título de duplas masculinas, em 2015, ao lado de Ivan Dodig?",
+    "option_a": "Roland Garros",
+    "option_b": "Wimbledon",
+    "option_c": "US Open",
+    "option_d": "Australian Open",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual tenista sueco venceu cinco edições consecutivas do torneio de Wimbledon entre 1976 e 1980?",
+    "option_a": "Mats Wilander",
+    "option_b": "Björn Borg",
+    "option_c": "Stefan Edberg",
+    "option_d": "Thomas Johansson",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual tenista norte-americano conquistou sete títulos de simples em Wimbledon entre 1993 e 2000?",
+    "option_a": "Andre Agassi",
+    "option_b": "Jim Courier",
+    "option_c": "Pete Sampras",
+    "option_d": "Michael Chang",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual ex-tenista australiana detém o recorde absoluto de 24 títulos de Grand Slam em simples feminino na história?",
+    "option_a": "Evonne Goolagong",
+    "option_b": "Billie Jean King",
+    "option_c": "Chris Evert",
+    "option_d": "Margaret Court",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual dos quatro torneios do Grand Slam foi o primeiro a adotar o sistema de tie-break, em 1970?",
+    "option_a": "US Open",
+    "option_b": "Wimbledon",
+    "option_c": "Roland Garros",
+    "option_d": "Australian Open",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual piloto argentino conquistou cinco títulos mundiais de Fórmula 1 na década de 1950?",
+    "option_a": "Carlos Reutemann",
+    "option_b": "Juan Manuel Fangio",
+    "option_c": "José Froilán González",
+    "option_d": "Onofre Marimón",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Quem foi o primeiro campeão mundial da história da Fórmula 1, em 1950, pilotando uma Alfa Romeo?",
+    "option_a": "Alberto Ascari",
+    "option_b": "Stirling Moss",
+    "option_c": "Giuseppe Farina",
+    "option_d": "Mike Hawthorn",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual piloto austríaco sobreviveu a um grave incêndio em Nürburgring em 1976 e voltou a correr ainda na mesma temporada?",
+    "option_a": "Jochen Rindt",
+    "option_b": "Gerhard Berger",
+    "option_c": "Helmut Marko",
+    "option_d": "Niki Lauda",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual piloto brasileiro venceu o Grande Prêmio do Brasil de Fórmula 1 de 1975 em Interlagos, circuito que depois recebeu seu nome?",
+    "option_a": "José Carlos Pace",
+    "option_b": "Wilson Fittipaldi",
+    "option_c": "Ingo Hoffmann",
+    "option_d": "Alex Dias Ribeiro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual piloto finlandês conquistou o título mundial de Fórmula 1 de 2007 pela Ferrari por apenas um ponto de diferença?",
+    "option_a": "Mika Häkkinen",
+    "option_b": "Kimi Räikkönen",
+    "option_c": "Valtteri Bottas",
+    "option_d": "Heikki Kovalainen",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual equipe estreou na Fórmula 1 em 2009 e conquistou os títulos de Pilotos (com Jenson Button) e de Construtores no único ano em que competiu?",
+    "option_a": "Force India",
+    "option_b": "Toro Rosso",
+    "option_c": "Brawn GP",
+    "option_d": "Sauber",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual Grande Prêmio da temporada de 1984 Ayrton Senna conquistou seu primeiro pódio na Fórmula 1, terminando em segundo sob forte chuva pela Toleman?",
+    "option_a": "GP de Portugal",
+    "option_b": "GP da Grã-Bretanha",
+    "option_c": "GP do Brasil",
+    "option_d": "GP de Mônaco",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual piloto francês, tetracampeão mundial de Fórmula 1, protagonizou uma intensa rivalidade com Ayrton Senna na McLaren?",
+    "option_a": "Alain Prost",
+    "option_b": "René Arnoux",
+    "option_c": "Jean Alesi",
+    "option_d": "Didier Pironi",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual famoso circuito belga da Fórmula 1 abriga a célebre sequência de curvas Eau Rouge e Raidillon?",
+    "option_a": "Zolder",
+    "option_b": "Spa-Francorchamps",
+    "option_c": "Nivelles-Baulers",
+    "option_d": "Zandvoort",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual piloto detém o recorde absoluto de maior número de pole positions na história da Fórmula 1, superando a marca de 100 poles?",
+    "option_a": "Michael Schumacher",
+    "option_b": "Sebastian Vettel",
+    "option_c": "Lewis Hamilton",
+    "option_d": "Max Verstappen",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual lutador brasileiro conquistou o cinturão dos pesos-pesados do UFC em 2011 ao nocautear Cain Velasquez em 64 segundos?",
+    "option_a": "Antônio Rodrigo Nogueira",
+    "option_b": "Fabricio Werdum",
+    "option_c": "Pedro Rizzo",
+    "option_d": "Junior dos Santos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual judoca brasileiro conquistou a medalha de ouro na categoria até 65 kg nos Jogos Olímpicos de Barcelona 1992?",
+    "option_a": "Rogério Sampaio",
+    "option_b": "Tiago Camilo",
+    "option_c": "Carlos Honorato",
+    "option_d": "Henrique Guimarães",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual pugilista brasileiro conquistou a primeira medalha olímpica do boxe do Brasil, um bronze na Cidade do México 1968?",
+    "option_a": "Éder Jofre",
+    "option_b": "Servílio de Oliveira",
+    "option_c": "Miguel de Oliveira",
+    "option_d": "Yamaguchi Falcão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual categoria de peso o brasileiro Robson Conceição conquistou a primeira medalha de ouro olímpica do boxe do país, no Rio 2016?",
+    "option_a": "Peso-mosca",
+    "option_b": "Peso-médio",
+    "option_c": "Peso-ligeiro (até 60 kg)",
+    "option_d": "Peso-meio-pesado",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual lutador irlandês foi o primeiro atleta do UFC a deter simultaneamente dois cinturões de divisões diferentes (pena e leve), em 2016?",
+    "option_a": "Georges St-Pierre",
+    "option_b": "BJ Penn",
+    "option_c": "Randy Couture",
+    "option_d": "Conor McGregor",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual boxeador norte-americano tornou-se em 1986, aos 20 anos, o campeão mundial mais jovem da história dos pesos-pesados?",
+    "option_a": "Mike Tyson",
+    "option_b": "Evander Holyfield",
+    "option_c": "Floyd Patterson",
+    "option_d": "Sonny Liston",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual lutador russo aposentou-se do MMA em 2020 como campeão peso-leve do UFC com um cartel invicto de 29 vitórias e nenhuma derrota?",
+    "option_a": "Fedor Emelianenko",
+    "option_b": "Khabib Nurmagomedov",
+    "option_c": "Islam Makhachev",
+    "option_d": "Petr Yan",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual saltador brasileiro conquistou a medalha de prata no salto triplo nos Jogos Olímpicos do México 1968 com 17,27 metros?",
+    "option_a": "Adhemar Ferreira da Silva",
+    "option_b": "João Carlos de Oliveira",
+    "option_c": "Nelson Prudêncio",
+    "option_d": "Jadel Gregório",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual velocista norte-americana estabeleceu em 1988 os recordes mundiais femininos dos 100 m (10,49 s) e 200 m rasos (21,34 s)?",
+    "option_a": "Evelyn Ashford",
+    "option_b": "Gail Devers",
+    "option_c": "Jackie Joyner-Kersee",
+    "option_d": "Florence Griffith-Joyner",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual corredora norte-americana entrou para a história em 1967 como a primeira mulher a correr oficialmente inscrita na Maratona de Boston?",
+    "option_a": "Kathrine Switzer",
+    "option_b": "Joan Benoit",
+    "option_c": "Grete Waitz",
+    "option_d": "Paula Radcliffe",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual fundista britânico conquistou a medalha de ouro nos 5.000 m e nos 10.000 m tanto em Londres 2012 quanto no Rio 2016?",
+    "option_a": "Sebastian Coe",
+    "option_b": "Mo Farah",
+    "option_c": "Steve Ovett",
+    "option_d": "Brendan Foster",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual atleta ucraniano foi o primeiro da história a ultrapassar a marca dos 6 metros no salto com vara ao ar livre, em 1985?",
+    "option_a": "Renaud Lavillenie",
+    "option_b": "Maksim Tarasov",
+    "option_c": "Sergey Bubka",
+    "option_d": "Thiago Braz",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual atleta brasileira foi campeã mundial do salto com vara em Daegu 2011?",
+    "option_a": "Maurren Maggi",
+    "option_b": "Érica Sena",
+    "option_c": "Juliana dos Santos",
+    "option_d": "Fabiana Murer",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube venceu a Taça Brasil de 1959, primeira edição oficial de uma competição nacional de clubes reconhecida como título brasileiro?",
+    "option_a": "Bahia",
+    "option_b": "Santos",
+    "option_c": "Grêmio",
+    "option_d": "Vasco da Gama",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual atacante estabeleceu o recorde de 34 gols em uma única edição do Campeonato Brasileiro, atuando pelo Athletico Paranaense em 2004?",
+    "option_a": "Dimba",
+    "option_b": "Washington",
+    "option_c": "Edmundo",
+    "option_d": "Reinaldo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube argentino é o maior campeão da história da Copa Libertadores da América, com sete títulos conquistados?",
+    "option_a": "Boca Juniors",
+    "option_b": "River Plate",
+    "option_c": "Independiente",
+    "option_d": "Estudiantes",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual seleção conquistou a primeira edição da Copa do Mundo Feminina da FIFA, disputada na China em 1991?",
+    "option_a": "Noruega",
+    "option_b": "Alemanha",
+    "option_c": "China",
+    "option_d": "Estados Unidos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual meio-campista brasileira é a única pessoa do futebol mundial a ter disputado sete edições de Jogos Olímpicos?",
+    "option_a": "Formiga",
+    "option_b": "Marta",
+    "option_c": "Cristiane",
+    "option_d": "Pretinha",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube conquistou o título inaugural da Premier League inglesa, na temporada 1992–93?",
+    "option_a": "Arsenal",
+    "option_b": "Manchester United",
+    "option_c": "Blackburn Rovers",
+    "option_d": "Liverpool",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube venceu o Campeonato Brasileiro da Série A de 1978, tornando-se o único campeão do interior paulista na história da competição?",
+    "option_a": "Ponte Preta",
+    "option_b": "Bragantino",
+    "option_c": "Guarani",
+    "option_d": "São Caetano",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual jogador marcou o gol da vitória do Internacional sobre o Barcelona na final do Mundial de Clubes da FIFA de 2006?",
+    "option_a": "Fernandão",
+    "option_b": "Alexandre Pato",
+    "option_c": "Iarley",
+    "option_d": "Adriano Gabiru",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual seleção conquistou a primeira edição da Eurocopa (então Taça das Nações Europeias), realizada em 1960?",
+    "option_a": "União Soviética",
+    "option_b": "Iugoslávia",
+    "option_c": "França",
+    "option_d": "Espanha",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual cidade sul-africana foi disputada a final da Copa do Mundo de 2010 entre Espanha e Holanda?",
+    "option_a": "Cidade do Cabo",
+    "option_b": "Joanesburgo",
+    "option_c": "Pretória",
+    "option_d": "Durban",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual equipe conquistou a Copa Libertadores da América de 2008, tornando-se o primeiro clube equatoriano campeão da competição?",
+    "option_a": "Barcelona de Guayaquil",
+    "option_b": "Independiente del Valle",
+    "option_c": "LDU Quito",
+    "option_d": "Emelec",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual piloto brasileiro venceu as 500 Milhas de Indianápolis nos anos de 1989 e 1993?",
+    "option_a": "Gil de Ferran",
+    "option_b": "Tony Kanaan",
+    "option_c": "Hélio Castroneves",
+    "option_d": "Emerson Fittipaldi",
+    "correct_option": "D"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual ciclista belga venceu cinco vezes o Tour de France e ficou conhecido pelo apelido de 'O Canibal'?",
+    "option_a": "Eddy Merckx",
+    "option_b": "Bernard Hinault",
+    "option_c": "Jacques Anquetil",
+    "option_d": "Miguel Induráin",
+    "correct_option": "A"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual canoísta brasileiro conquistou a medalha de ouro na prova do C1 1000 metros nos Jogos Olímpicos de Tóquio 2020?",
+    "option_a": "Erlon Silva",
+    "option_b": "Isaquias Queiroz",
+    "option_c": "Jacky Godmann",
+    "option_d": "Filipe Vieira",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Em qual edição dos Jogos Olímpicos a nadadora norte-americana Katie Ledecky conquistou seu primeiro ouro olímpico, aos 15 anos, nos 800 m livre?",
+    "option_a": "Pequim 2008",
+    "option_b": "Rio 2016",
+    "option_c": "Londres 2012",
+    "option_d": "Tóquio 2020",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual clube português conquistou a Liga dos Campeões da UEFA na temporada 2003–04 sob o comando do técnico José Mourinho?",
+    "option_a": "Benfica",
+    "option_b": "Sporting",
+    "option_c": "Braga",
+    "option_d": "Porto",
+    "correct_option": "D"
+  }
+]

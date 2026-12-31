@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital do Cazaquistão?",
+    "option_a": "Astana",
+    "option_b": "Almaty",
+    "option_c": "Shymkent",
+    "option_d": "Karaganda",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital de Mianmar desde 2005?",
+    "option_a": "Yangon",
+    "option_b": "Naypyidaw",
+    "option_c": "Mandalay",
+    "option_d": "Bagan",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital do Palau, na Oceania?",
+    "option_a": "Koror",
+    "option_b": "Majuro",
+    "option_c": "Ngerulmud",
+    "option_d": "Palikir",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital de Burkina Faso?",
+    "option_a": "Bobo-Dioulasso",
+    "option_b": "Bamako",
+    "option_c": "Niamey",
+    "option_d": "Ouagadougou",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital do Butão?",
+    "option_a": "Paro",
+    "option_b": "Thimphu",
+    "option_c": "Punakha",
+    "option_d": "Katmandu",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital do Quirguistão?",
+    "option_a": "Dushanbe",
+    "option_b": "Asgabate",
+    "option_c": "Bishkek",
+    "option_d": "Osh",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital de Madagascar?",
+    "option_a": "Toamasina",
+    "option_b": "Mahajanga",
+    "option_c": "Maputo",
+    "option_d": "Antananarivo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital do Suriname?",
+    "option_a": "Paramaribo",
+    "option_b": "Georgetown",
+    "option_c": "Caiena",
+    "option_d": "Nieuw Nickerie",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital da Estônia?",
+    "option_a": "Tartu",
+    "option_b": "Tallinn",
+    "option_c": "Narva",
+    "option_d": "Pärnu",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital da Lituânia?",
+    "option_a": "Kaunas",
+    "option_b": "Klaipėda",
+    "option_c": "Vilnius",
+    "option_d": "Šiauliai",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital da Letônia?",
+    "option_a": "Daugavpils",
+    "option_b": "Liepāja",
+    "option_c": "Jelgava",
+    "option_d": "Riga",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital da Eslovênia?",
+    "option_a": "Liubliana",
+    "option_b": "Maribor",
+    "option_c": "Zagreb",
+    "option_d": "Koper",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital da Eslováquia?",
+    "option_a": "Košice",
+    "option_b": "Bratislava",
+    "option_c": "Brno",
+    "option_d": "Žilina",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital de Malta?",
+    "option_a": "Mdina",
+    "option_b": "Sliema",
+    "option_c": "Valeta",
+    "option_d": "Victoria",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital de Omã?",
+    "option_a": "Salalah",
+    "option_b": "Sohar",
+    "option_c": "Sanaa",
+    "option_d": "Mascate",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital da Jordânia?",
+    "option_a": "Amã",
+    "option_b": "Aqaba",
+    "option_c": "Irbid",
+    "option_d": "Zarqa",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital do Uzbequistão?",
+    "option_a": "Samarcanda",
+    "option_b": "Tashkent",
+    "option_c": "Bucara",
+    "option_d": "Nukus",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital da Namíbia?",
+    "option_a": "Swakopmund",
+    "option_b": "Walvis Bay",
+    "option_c": "Windhoek",
+    "option_d": "Gaborone",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital da Moldávia?",
+    "option_a": "Tiraspol",
+    "option_b": "Bălți",
+    "option_c": "Iași",
+    "option_d": "Chisinau",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual cidade é a capital administrativa (sede do Poder Executivo) da África do Sul?",
+    "option_a": "Pretória",
+    "option_b": "Cidade do Cabo",
+    "option_c": "Joanesburgo",
+    "option_d": "Bloemfontein",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual cidade é a capital constitucional da Bolívia e sede do Poder Judiciário?",
+    "option_a": "La Paz",
+    "option_b": "Santa Cruz de la Sierra",
+    "option_c": "Sucre",
+    "option_d": "Cochabamba",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital oficial da Costa do Marfim desde 1983?",
+    "option_a": "Abidjan",
+    "option_b": "Yamoussoukro",
+    "option_c": "Bouaké",
+    "option_d": "San-Pédro",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual cidade é a capital oficial da Tanzânia, tendo substituído Dar es Salaam?",
+    "option_a": "Arusha",
+    "option_b": "Mwanza",
+    "option_c": "Zanzibar",
+    "option_d": "Dodoma",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital legislativa do Sri Lanka, sede do Parlamento nacional?",
+    "option_a": "Sri Jayawardenepura Kotte",
+    "option_b": "Colombo",
+    "option_c": "Kandy",
+    "option_d": "Galle",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual cidade é a capital de Belize, construída após a destruição da antiga capital pelo furacão Hattie?",
+    "option_a": "Belize City",
+    "option_b": "San Ignacio",
+    "option_c": "Orange Walk",
+    "option_d": "Belmopan",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Quais são os dois únicos países 'duplamente encravados' do mundo, cercados apenas por países também sem litoral?",
+    "option_a": "Andorra e Butão",
+    "option_b": "Nepal e San Marino",
+    "option_c": "Liechtenstein e Uzbequistão",
+    "option_d": "Luxemburgo e Moldávia",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país africano é um enclave totalmente cercado pelo território da África do Sul?",
+    "option_a": "Essuatíni",
+    "option_b": "Lesoto",
+    "option_c": "Botsuana",
+    "option_d": "Zimbábue",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Além do Vaticano, qual outro país soberano europeu é um enclave totalmente cercado pela Itália?",
+    "option_a": "San Marino",
+    "option_b": "Mônaco",
+    "option_c": "Liechtenstein",
+    "option_d": "Andorra",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país do Sudeste Asiático tem fronteira terrestre exclusivamente com a Malásia, na ilha de Bornéu?",
+    "option_a": "Timor-Leste",
+    "option_b": "Singapura",
+    "option_c": "Laos",
+    "option_d": "Brunei",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país soberano abrange o maior número de fusos horários do mundo considerando seus territórios ultramarinos?",
+    "option_a": "Rússia",
+    "option_b": "França",
+    "option_c": "Estados Unidos",
+    "option_d": "Reino Unido",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Quantos fusos horários oficiais vigoram atualmente no território brasileiro?",
+    "option_a": "2 fusos horários",
+    "option_b": "3 fusos horários",
+    "option_c": "4 fusos horários",
+    "option_d": "5 fusos horários",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual capital estadual brasileira abriga a Ponta do Seixas, ponto extremo leste do continente americano?",
+    "option_a": "João Pessoa",
+    "option_b": "Natal",
+    "option_c": "Recife",
+    "option_d": "Maceió",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Em qual estado brasileiro fica o Monte Caburaí, onde nasce o rio Ailã, ponto extremo norte do Brasil?",
+    "option_a": "Amapá",
+    "option_b": "Amazonas",
+    "option_c": "Pará",
+    "option_d": "Roraima",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Em qual estado brasileiro fica a nascente do rio Moa, na Serra da Contamana, ponto extremo oeste do Brasil?",
+    "option_a": "Rondônia",
+    "option_b": "Acre",
+    "option_c": "Amazonas",
+    "option_d": "Mato Grosso",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual curso d'água marca o ponto extremo sul do território brasileiro, no Rio Grande do Sul?",
+    "option_a": "Rio Uruguai",
+    "option_b": "Rio Jaguarão",
+    "option_c": "Arroio Chuí",
+    "option_d": "Rio Quaraí",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual município amazonense está situado na tríplice fronteira entre Brasil, Colômbia e Peru?",
+    "option_a": "Tabatinga",
+    "option_b": "Tefé",
+    "option_c": "Coari",
+    "option_d": "São Gabriel da Cachoeira",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual estado brasileiro faz divisa com o maior número de outros estados (oito estados)?",
+    "option_a": "Minas Gerais",
+    "option_b": "Mato Grosso",
+    "option_c": "Goiás",
+    "option_d": "Bahia",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é o único estado da Região Norte do Brasil que NÃO faz fronteira com nenhum país estrangeiro?",
+    "option_a": "Rondônia",
+    "option_b": "Tocantins",
+    "option_c": "Amapá",
+    "option_d": "Roraima",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é o segundo menor estado brasileiro em área territorial, atrás apenas de Sergipe?",
+    "option_a": "Rio de Janeiro",
+    "option_b": "Espírito Santo",
+    "option_c": "Alagoas",
+    "option_d": "Paraíba",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual estado brasileiro possui a maior área territorial da Região Nordeste?",
+    "option_a": "Bahia",
+    "option_b": "Maranhão",
+    "option_c": "Piauí",
+    "option_d": "Ceará",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual capital estadual brasileira é atravessada pelo Trópico de Capricórnio?",
+    "option_a": "Curitiba",
+    "option_b": "Campo Grande",
+    "option_c": "Florianópolis",
+    "option_d": "São Paulo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital de estado brasileiro localizada mais ao norte em latitude?",
+    "option_a": "Macapá",
+    "option_b": "Boa Vista",
+    "option_c": "Belém",
+    "option_d": "Manaus",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital de estado brasileiro situada mais a oeste do país?",
+    "option_a": "Porto Velho",
+    "option_b": "Manaus",
+    "option_c": "Rio Branco",
+    "option_d": "Boa Vista",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a capital estadual brasileira localizada mais ao sul do país?",
+    "option_a": "Porto Alegre",
+    "option_b": "Florianópolis",
+    "option_c": "Curitiba",
+    "option_d": "Campo Grande",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é o único país soberano do mundo cuja bandeira nacional atual não contém vermelho, branco nem azul?",
+    "option_a": "Butão",
+    "option_b": "Sri Lanka",
+    "option_c": "Mauritânia",
+    "option_d": "Jamaica",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país africano exibe um fuzil AK-47 com baioneta, uma enxada e um livro em sua bandeira nacional?",
+    "option_a": "Angola",
+    "option_b": "Moçambique",
+    "option_c": "Guiné-Bissau",
+    "option_d": "Zimbábue",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Quais são os dois únicos países soberanos do mundo cujas bandeiras nacionais têm formato perfeitamente quadrado?",
+    "option_a": "Suíça e Bélgica",
+    "option_b": "Mônaco e Vaticano",
+    "option_c": "Suíça e Vaticano",
+    "option_d": "Andorra e San Marino",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país do Mediterrâneo estampa o contorno geográfico do próprio território em sua bandeira nacional?",
+    "option_a": "Chipre",
+    "option_b": "Malta",
+    "option_c": "Croácia",
+    "option_d": "Montenegro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país asiático exibe um dragão branco chamado Druk em sua bandeira nacional?",
+    "option_a": "Nepal",
+    "option_b": "Laos",
+    "option_c": "Mongólia",
+    "option_d": "Butão",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país da Oceania apresenta quatro estrelas vermelhas com borda branca formando o Cruzeiro do Sul em sua bandeira?",
+    "option_a": "Austrália",
+    "option_b": "Nova Zelândia",
+    "option_c": "Samoa",
+    "option_d": "Tuvalu",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país sul-americano possui duas faces distintas (frente e verso com emblemas diferentes) em sua bandeira nacional?",
+    "option_a": "Bolívia",
+    "option_b": "Equador",
+    "option_c": "Paraguai",
+    "option_d": "Venezuela",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual corpo d'água entre Israel, Palestina e Jordânia apresenta a menor altitude em terra firme emersa do planeta?",
+    "option_a": "Mar Morto",
+    "option_b": "Mar de Aral",
+    "option_c": "Lago Assal",
+    "option_d": "Lago Tiberíades",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual região nos Estados Unidos contém a Bacia de Badwater, o ponto de menor altitude da América do Norte?",
+    "option_a": "Grand Canyon",
+    "option_b": "Deserto de Sonora",
+    "option_c": "Grande Lago Salgado",
+    "option_d": "Vale da Morte",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual grande lago africano do Vale do Rifte é o segundo lago mais profundo do mundo?",
+    "option_a": "Lago Vitória",
+    "option_b": "Lago Tanganica",
+    "option_c": "Lago Chade",
+    "option_d": "Lago Turkana",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual lago siberiano é o mais profundo do mundo e detém cerca de 20% da água doce líquida superficial da Terra?",
+    "option_a": "Lago Balkhash",
+    "option_b": "Lago Ladoga",
+    "option_c": "Lago Baikal",
+    "option_d": "Lago Onega",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual estreito separa a ilha da Tasmânia do restante da Austrália?",
+    "option_a": "Estreito de Bass",
+    "option_b": "Estreito de Torres",
+    "option_c": "Estreito de Cook",
+    "option_d": "Estreito de Malaca",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual estreito separa a ilha da Sicília da Itália continental?",
+    "option_a": "Estreito de Otranto",
+    "option_b": "Estreito de Bonifácio",
+    "option_c": "Estreito de Dardanelos",
+    "option_d": "Estreito de Messina",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual estreito liga o Golfo Pérsico ao Golfo de Omã?",
+    "option_a": "Estreito de Bab-el-Mandeb",
+    "option_b": "Estreito de Ormuz",
+    "option_c": "Estreito de Tiran",
+    "option_d": "Estreito de Palk",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual estreito entre a Península Malaia e a ilha de Sumatra é uma das rotas marítimas mais movimentadas do mundo?",
+    "option_a": "Estreito de Sunda",
+    "option_b": "Estreito de Makassar",
+    "option_c": "Estreito de Malaca",
+    "option_d": "Estreito de Luzon",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual estreito turco liga o Mar de Mármara ao Mar Egeu?",
+    "option_a": "Estreito de Dardanelos",
+    "option_b": "Estreito de Kerch",
+    "option_c": "Estreito de Gibraltar",
+    "option_d": "Estreito de Skagerrak",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual estreito na Indonésia separa as ilhas de Java e Sumatra?",
+    "option_a": "Estreito de Lombok",
+    "option_b": "Estreito de Torres",
+    "option_c": "Estreito de Johor",
+    "option_d": "Estreito de Sunda",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual estreito liga o Mar Vermelho ao Golfo de Áden, entre o Iêmen e o Djibuti?",
+    "option_a": "Estreito de Ormuz",
+    "option_b": "Estreito de Bab-el-Mandeb",
+    "option_c": "Estreito de Tiran",
+    "option_d": "Estreito de Messina",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual cabo na África do Sul é o ponto geográfico mais meridional de todo o continente africano?",
+    "option_a": "Cabo da Boa Esperança",
+    "option_b": "Cabo Verde",
+    "option_c": "Cabo das Agulhas",
+    "option_d": "Cabo Guardafui",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual cabo no extremo sul do arquipélago da Terra do Fogo, no Chile, separa as águas do Atlântico e do Pacífico?",
+    "option_a": "Cabo Horn",
+    "option_b": "Cabo Froward",
+    "option_c": "Cabo Branco",
+    "option_d": "Cabo São Vicente",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual corrente marítima fria sobe pela costa oeste da América do Sul e contribui para a aridez do Deserto do Atacama?",
+    "option_a": "Corrente do Brasil",
+    "option_b": "Corrente de Kuroshio",
+    "option_c": "Corrente das Agulhas",
+    "option_d": "Corrente de Humboldt",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual corrente oceânica fria desce pela costa leste do Canadá e encontra a Corrente do Golfo no Atlântico Norte?",
+    "option_a": "Corrente das Canárias",
+    "option_b": "Corrente do Labrador",
+    "option_c": "Corrente da Califórnia",
+    "option_d": "Corrente de Oyashio",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual corrente oceânica fria flui para o norte ao longo da costa sudoeste da África?",
+    "option_a": "Corrente das Malvinas",
+    "option_b": "Corrente da Somália",
+    "option_c": "Corrente de Benguela",
+    "option_d": "Corrente Australiana Ocidental",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual mar do Atlântico Norte não tem margens continentais e é delimitado por correntes oceânicas e algas flutuantes?",
+    "option_a": "Mar dos Sargaços",
+    "option_b": "Mar do Labrador",
+    "option_c": "Mar da Irlanda",
+    "option_d": "Mar de Weddell",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual golfo do norte da Europa fica situado entre a Suécia e a Finlândia?",
+    "option_a": "Golfo de Riga",
+    "option_b": "Golfo da Gasconha",
+    "option_c": "Golfo de Lion",
+    "option_d": "Golfo de Bótnia",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual mar europeu banha os países bálticos, a Polônia, a Alemanha e a Suécia?",
+    "option_a": "Mar do Norte",
+    "option_b": "Mar Báltico",
+    "option_c": "Mar Negro",
+    "option_d": "Mar Branco",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual braço do Mar Mediterrâneo fica situado entre a Península Itálica e a Península dos Bálcãs?",
+    "option_a": "Mar Tirreno",
+    "option_b": "Mar Jônico",
+    "option_c": "Mar Adriático",
+    "option_d": "Mar Lígure",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual mar repleto de ilhas fica localizado entre a Grécia continental e a Turquia?",
+    "option_a": "Mar Egeu",
+    "option_b": "Mar Adriático",
+    "option_c": "Mar de Azov",
+    "option_d": "Mar Tirreno",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual rio nasce nos Alpes Suíços, forma parte da fronteira franco-alemã e deságua no Mar do Norte?",
+    "option_a": "Rio Elba",
+    "option_b": "Rio Oder",
+    "option_c": "Rio Loire",
+    "option_d": "Rio Reno",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual grande rio africano cruza a Linha do Equador duas vezes em seu percurso até o Atlântico?",
+    "option_a": "Rio Níger",
+    "option_b": "Rio Congo",
+    "option_c": "Rio Zambeze",
+    "option_d": "Rio Orange",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual rio nasce no Planalto Tibetano, atravessa seis países do Sudeste Asiático e deságua no Vietnã?",
+    "option_a": "Rio Indo",
+    "option_b": "Rio Irauadi",
+    "option_c": "Rio Mekong",
+    "option_d": "Rio Salween",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual rio nasce no noroeste do Canadá, atravessa o Alasca e deságua no Mar de Bering?",
+    "option_a": "Rio Yukon",
+    "option_b": "Rio Mackenzie",
+    "option_c": "Rio Columbia",
+    "option_d": "Rio São Lourenço",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual rio brasileiro nasce da junção dos rios Pelotas e Canoas e forma parte da fronteira entre o Brasil e a Argentina?",
+    "option_a": "Rio Paranapanema",
+    "option_b": "Rio Jacuí",
+    "option_c": "Rio Ivaí",
+    "option_d": "Rio Uruguai",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual rio atravessa Bagdá, no Iraque, antes de se unir ao Eufrates para formar o Shatt al-Arab?",
+    "option_a": "Rio Jordão",
+    "option_b": "Rio Tigre",
+    "option_c": "Rio Orontes",
+    "option_d": "Rio Amu Dária",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a montanha mais alta da América do Norte, localizada no Alasca?",
+    "option_a": "Monte Logan",
+    "option_b": "Monte Rainier",
+    "option_c": "Monte Denali",
+    "option_d": "Pico de Orizaba",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a montanha mais alta da Europa Ocidental, situada nos Alpes?",
+    "option_a": "Mont Blanc",
+    "option_b": "Matterhorn",
+    "option_c": "Dufourspitze",
+    "option_d": "Grossglockner",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual pico na Cordilheira do Cáucaso, na Rússia, é o ponto mais alto do continente europeu?",
+    "option_a": "Monte Kazbek",
+    "option_b": "Monte Ararat",
+    "option_c": "Monte Narodnaya",
+    "option_d": "Monte Elbrus",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é o ponto mais alto do continente antártico?",
+    "option_a": "Monte Erebus",
+    "option_b": "Maciço Vinson",
+    "option_c": "Monte Kirkpatrick",
+    "option_d": "Monte Sidley",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é a montanha mais alta da Austrália continental?",
+    "option_a": "Monte Cook",
+    "option_b": "Puncak Jaya",
+    "option_c": "Monte Kosciuszko",
+    "option_d": "Monte Wilhelm",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é o pico mais alto da cordilheira dos Pirineus, entre a Espanha e a França?",
+    "option_a": "Pico Aneto",
+    "option_b": "Pico Mulhacén",
+    "option_c": "Monte Perdido",
+    "option_d": "Pico Teide",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Por quais três países do noroeste da África se estende principalmente a Cordilheira do Atlas?",
+    "option_a": "Egito, Líbia e Sudão",
+    "option_b": "Mali, Níger e Chade",
+    "option_c": "Senegal, Mauritânia e Guiné",
+    "option_d": "Marrocos, Argélia e Tunísia",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país soberano possui a maior densidade demográfica do mundo?",
+    "option_a": "Singapura",
+    "option_b": "Mônaco",
+    "option_c": "Bahrein",
+    "option_d": "Malta",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país insular da Oceania é a menor república do mundo em área territorial?",
+    "option_a": "Tuvalu",
+    "option_b": "Palau",
+    "option_c": "Nauru",
+    "option_d": "Tonga",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é o país mais jovem reconhecido pela ONU, independente desde julho de 2011?",
+    "option_a": "Sudão do Sul",
+    "option_b": "Timor-Leste",
+    "option_c": "Montenegro",
+    "option_d": "Eritreia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual exclave russo fica isolado do restante da Rússia entre a Polônia e a Lituânia, no Mar Báltico?",
+    "option_a": "Crimeia",
+    "option_b": "Murmansk",
+    "option_c": "Sacalina",
+    "option_d": "Kaliningrado",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Além de Melilla, qual outra cidade autônoma espanhola está situada no norte da costa africana?",
+    "option_a": "Tânger",
+    "option_b": "Ceuta",
+    "option_c": "Orã",
+    "option_d": "Gibraltar",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual deserto ocupa a maior parte do território do Turcomenistão, na Ásia Central?",
+    "option_a": "Deserto de Taklamakan",
+    "option_b": "Deserto de Thar",
+    "option_c": "Deserto de Karakum",
+    "option_d": "Deserto do Neguev",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual grande deserto frio da América do Sul estende-se pelo sul da Argentina até a costa atlântica?",
+    "option_a": "Deserto da Patagônia",
+    "option_b": "Deserto de Sechura",
+    "option_c": "Salar de Uyuni",
+    "option_d": "Puna de Atacama",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual efeito físico provoca o desvio aparente da trajetória dos ventos e das correntes marítimas devido à rotação da Terra?",
+    "option_a": "Efeito Doppler",
+    "option_b": "Efeito Albedo",
+    "option_c": "Efeito Foehn",
+    "option_d": "Efeito Coriolis",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Como se chama a faixa próxima ao Equador onde convergem os ventos alísios dos hemisférios Norte e Sul?",
+    "option_a": "Frente Polar",
+    "option_b": "Zona de Convergência Intertropical",
+    "option_c": "Cinturão Subtropical de Alta Pressão",
+    "option_d": "Corrente de Jato Polar",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Como se chama a linha que une pontos de igual pressão atmosférica em uma carta sinótica?",
+    "option_a": "Isoterma",
+    "option_b": "Isoieta",
+    "option_c": "Isóbara",
+    "option_d": "Isógona",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual termo técnico designa a linha que conecta pontos de mesma altitude em mapas topográficos?",
+    "option_a": "Isoípsa",
+    "option_b": "Isóbara",
+    "option_c": "Isoterma",
+    "option_d": "Isóbata",
+    "correct_option": "A"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Em qual placa tectônica principal está assentado praticamente todo o território brasileiro?",
+    "option_a": "Placa de Nazca",
+    "option_b": "Placa Africana",
+    "option_c": "Placa Norte-Americana",
+    "option_d": "Placa Sul-Americana",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual região em forma de ferradura concentra a maioria dos vulcões ativos e grandes terremotos do planeta?",
+    "option_a": "Dorsal Mesoatlântica",
+    "option_b": "Círculo de Fogo do Pacífico",
+    "option_c": "Vale do Rifte Africano",
+    "option_d": "Cinturão Alpino-Himalaio",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual país possui o maior número de ilhas catalogadas do mundo, ultrapassando 260 mil?",
+    "option_a": "Indonésia",
+    "option_b": "Filipinas",
+    "option_c": "Suécia",
+    "option_d": "Canadá",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual linha imaginária próxima ao meridiano de 180° determina a mudança de data civil ao ser atravessada?",
+    "option_a": "Linha Internacional de Data",
+    "option_b": "Meridiano de Greenwich",
+    "option_c": "Círculo Polar Ártico",
+    "option_d": "Trópico de Capricórnio",
+    "correct_option": "A"
+  }
+]

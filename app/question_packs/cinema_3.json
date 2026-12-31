@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 1941 dirigido e estrelado por Orson Welles começa com o protagonista murmurando a enigmática palavra \"Rosebud\"?",
+    "option_a": "Crepúsculo dos Deuses",
+    "option_b": "Cidadão Kane",
+    "option_c": "Casablanca",
+    "option_d": "A Marca da Maldade",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Quem foi a primeira mulher a vencer o Oscar de Melhor Direção, conquistando o prêmio por \"Guerra ao Terror\" (2008)?",
+    "option_a": "Sofia Coppola",
+    "option_b": "Jane Campion",
+    "option_c": "Kathryn Bigelow",
+    "option_d": "Chloé Zhao",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme brasileiro de 1967, dirigido por Glauber Rocha, é ambientado na república fictícia de Eldorado?",
+    "option_a": "Vidas Secas",
+    "option_b": "Os Fuzis",
+    "option_c": "O Dragão da Maldade contra o Santo Guerreiro",
+    "option_d": "Terra em Transe",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual dos filmes a seguir NÃO faz parte do seleto grupo que venceu o \"Big Five\" do Oscar (Melhor Filme, Direção, Ator, Atriz e Roteiro)?",
+    "option_a": "Titanic",
+    "option_b": "Aconteceu Naquela Noite",
+    "option_c": "Um Estranho no Ninho",
+    "option_d": "O Silêncio dos Inocentes",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Sétimo Selo\" (1957), de Ingmar Bergman, qual jogo o cavaleiro Antonius Block disputa contra a Morte?",
+    "option_a": "Gamão",
+    "option_b": "Xadrez",
+    "option_c": "Damas",
+    "option_d": "Cartas",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual ator detém o recorde de mais vitórias no Oscar de Melhor Ator (principal), com três estatuetas por \"Meu Pé Esquerdo\", \"Sangue Negro\" e \"Lincoln\"?",
+    "option_a": "Jack Nicholson",
+    "option_b": "Marlon Brando",
+    "option_c": "Daniel Day-Lewis",
+    "option_d": "Tom Hanks",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Na série \"Twin Peaks\", criada por David Lynch e Mark Frost, qual é o nome da jovem cujo assassinato desencadeia a investigação do agente Dale Cooper?",
+    "option_a": "Donna Hayward",
+    "option_b": "Audrey Horne",
+    "option_c": "Shelly Johnson",
+    "option_d": "Laura Palmer",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual diretor de fotografia trabalhou com Alfonso Cuarón e Alejandro González Iñárritu, vencendo três Oscars consecutivos por \"Gravidade\", \"Birdman\" e \"O Regresso\"?",
+    "option_a": "Emmanuel Lubezki",
+    "option_b": "Roger Deakins",
+    "option_c": "Janusz Kamiński",
+    "option_d": "Hoyte van Hoytema",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Ladrões de Bicicleta\" (1948), clássico do neorrealismo italiano dirigido por Vittorio De Sica, qual é o trabalho do protagonista Antonio Ricci?",
+    "option_a": "Carteiro",
+    "option_b": "Colador de cartazes",
+    "option_c": "Entregador de leite",
+    "option_d": "Sapateiro",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de Akira Kurosawa de 1950 apresenta quatro relatos conflitantes de um mesmo crime e deu origem ao termo \"efeito Rashomon\"?",
+    "option_a": "Os Sete Samurais",
+    "option_b": "Ran",
+    "option_c": "Rashomon",
+    "option_d": "Trono Manchado de Sangue",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual atriz é a maior vencedora da história do Oscar nas categorias de atuação, com quatro estatuetas (todas de Melhor Atriz)?",
+    "option_a": "Meryl Streep",
+    "option_b": "Ingrid Bergman",
+    "option_c": "Bette Davis",
+    "option_d": "Katharine Hepburn",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Metrópolis\" (1927), obra-prima expressionista alemã do cinema mudo, quem dirigiu o longa?",
+    "option_a": "Fritz Lang",
+    "option_b": "F. W. Murnau",
+    "option_c": "Robert Wiene",
+    "option_d": "Georg Wilhelm Pabst",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme brasileiro de 1931, dirigido por Mário Peixoto, é considerado uma das obras experimentais mais influentes do cinema mudo nacional?",
+    "option_a": "Ganga Bruta",
+    "option_b": "Limite",
+    "option_c": "São Paulo, Sinfonia da Metrópole",
+    "option_d": "Brasa Dormida",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Na série \"The Sopranos\", qual é o nome da psiquiatra consultada por Tony Soprano ao longo de toda a série?",
+    "option_a": "Dra. Linda Martin",
+    "option_b": "Dra. Wendy Carr",
+    "option_c": "Dra. Jennifer Melfi",
+    "option_d": "Dra. Lisa Cuddy",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 1974 dirigido por Roman Polanski traz Jack Nicholson como o detetive particular J.J. \"Jake\" Gittes investigando um escândalo em Los Angeles?",
+    "option_a": "O Bebê de Rosemary",
+    "option_b": "Los Angeles: Cidade Proibida",
+    "option_c": "O Longo Adeus",
+    "option_d": "Chinatown",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Poderoso Chefão Parte II\" (1974), Robert De Niro venceu o Oscar de Melhor Ator Coadjuvante interpretando qual personagem em sua juventude?",
+    "option_a": "Vito Corleone",
+    "option_b": "Sonny Corleone",
+    "option_c": "Tom Hagen",
+    "option_d": "Peter Clemenza",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de Federico Fellini de 1963 acompanha o diretor Guido Anselmi enfrentando bloqueio criativo durante a produção de seu próximo longa?",
+    "option_a": "A Doce Vida",
+    "option_b": "8½",
+    "option_c": "Noites de Cabíria",
+    "option_d": "Amarcord",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual montadora colaborou em quase todos os grandes filmes de Martin Scorsese desde \"Touro Indomável\" (1980), vencendo três Oscars de Melhor Montagem?",
+    "option_a": "Sally Menke",
+    "option_b": "Marcia Lucas",
+    "option_c": "Thelma Schoonmaker",
+    "option_d": "Anne V. Coates",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Mad Men\", qual é o nome verdadeiro de Don Draper antes de assumir a identidade de seu comandante morto na Guerra da Coreia?",
+    "option_a": "Pete Campbell",
+    "option_b": "Roger Sterling",
+    "option_c": "Adam Whitman",
+    "option_d": "Dick Whitman",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual cineasta iraniano dirigiu \"A Separação\" (2011) e \"O Apartamento\" (2016), ambos vencedores do Oscar de Melhor Filme Internacional?",
+    "option_a": "Asghar Farhadi",
+    "option_b": "Abbas Kiarostami",
+    "option_c": "Jafar Panahi",
+    "option_d": "Majid Majidi",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Onde os Fracos Não Têm Vez\" (2007), dos irmãos Coen, qual arma incomum o assassino Anton Chigurh utiliza com frequência?",
+    "option_a": "Um punhal retrátil",
+    "option_b": "Uma pistola de ar comprimido usada para abate de gado",
+    "option_c": "Uma besta silenciosa",
+    "option_d": "Um fio de aço piano",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de Jean-Luc Godard de 1960, estrelado por Jean-Paul Belmondo e Jean Seberg, é um dos marcos inaugurais da Nouvelle Vague francesa?",
+    "option_a": "Os Incompreendidos",
+    "option_b": "Jules e Jim",
+    "option_c": "Acossado",
+    "option_d": "Cléo das 5 às 7",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual série britânica original de Ricky Gervais e Stephen Merchant serviu de inspiração para a famosa versão norte-americana estrelada por Steve Carell?",
+    "option_a": "Extras",
+    "option_b": "Peep Show",
+    "option_c": "The IT Crowd",
+    "option_d": "The Office (Reino Unido)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual compositor italiano, famoso pelos faroestes de Sergio Leone, recebeu um Oscar honorário em 2007 e o Oscar competitivo de Melhor Trilha Sonora em 2016 por \"Os Oito Odiados\"?",
+    "option_a": "Ennio Morricone",
+    "option_b": "Nino Rota",
+    "option_c": "Vangelis",
+    "option_d": "Giorgio Moroder",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Labirinto do Fauno\" (2006), em qual contexto histórico se passa a trama de Ofélia?",
+    "option_a": "Primeira Guerra Mundial na França",
+    "option_b": "Pós-Guerra Civil Espanhola, em 1944, sob o regime franquista",
+    "option_c": "Revolução Mexicana em 1915",
+    "option_d": "Itália fascista de 1938",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de Andrei Tarkovski de 1979 acompanha um guia chamado Stalker conduzindo um escritor e um professor até \"A Zona\"?",
+    "option_a": "Solaris",
+    "option_b": "Andrei Rublev",
+    "option_c": "Stalker",
+    "option_d": "O Espelho",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do primeiro filme da história a vencer o Oscar de Melhor Filme, na 1ª edição do prêmio em 1929?",
+    "option_a": "Aurora (Sunrise)",
+    "option_b": "O Cantor de Jazz",
+    "option_c": "Melodia da Broadway",
+    "option_d": "Asas (Wings)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Amor à Flor da Pele\" (In the Mood for Love, 2000), dirigido por Wong Kar-wai, qual é o número do quarto de hotel onde os protagonistas se reúnem?",
+    "option_a": "2046",
+    "option_b": "1984",
+    "option_c": "404",
+    "option_d": "711",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual ator brasileiro protagonizou \"O Pagador de Promessas\" (1962), único filme brasileiro vencedor da Palma de Ouro em Cannes?",
+    "option_a": "Grande Otelo",
+    "option_b": "Leonardo Villar",
+    "option_c": "Paulo José",
+    "option_d": "Tarcísio Meira",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Na série \"The Wire\", qual personagem famoso de Omar Little tem o hábito de assobiar qual melodia antes de assaltar traficantes?",
+    "option_a": "\"Pop Goes the Weasel\"",
+    "option_b": "\"Twinkle, Twinkle, Little Star\"",
+    "option_c": "\"The Farmer in the Dell\"",
+    "option_d": "\"Row, Row, Row Your Boat\"",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual longa-metragem de animação de 1988, dirigido por Katsuhiro Otomo, se passa em Neo-Tóquio no ano de 2019?",
+    "option_a": "Ghost in the Shell",
+    "option_b": "Túmulo dos Vagalumes",
+    "option_c": "Neon Genesis Evangelion",
+    "option_d": "Akira",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Franco-Atirador\" (The Deer Hunter, 1978), os protagonistas trabalham em siderúrgicas na Pensilvânia antes de lutar em qual guerra?",
+    "option_a": "Guerra do Vietnã",
+    "option_b": "Guerra da Coreia",
+    "option_c": "Segunda Guerra Mundial",
+    "option_d": "Guerra do Golfo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual cineasta dirigiu \"O Fabuloso Destino de Amélie Poulain\" (2001)?",
+    "option_a": "Luc Besson",
+    "option_b": "Jean-Pierre Jeunet",
+    "option_c": "Michel Gondry",
+    "option_d": "François Truffaut",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Breaking Bad\", qual poeta norte-americano tem o livro \"Leaves of Grass\" (Folhas de Relva) ligado à descoberta da identidade de Heisenberg por Hank?",
+    "option_a": "Robert Frost",
+    "option_b": "Edgar Allan Poe",
+    "option_c": "Walt Whitman",
+    "option_d": "T. S. Eliot",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 1958 dirigido por Alfred Hitchcock popularizou o efeito de câmera conhecido como \"dolly zoom\" (efeito vertigem)?",
+    "option_a": "Janela Indiscreta",
+    "option_b": "Intriga Internacional",
+    "option_c": "Os Pássaros",
+    "option_d": "Um Corpo que Cai",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual é o único filme de terror na história do cinema a vencer o Oscar de Melhor Filme?",
+    "option_a": "O Silêncio dos Inocentes",
+    "option_b": "O Exorcista",
+    "option_c": "Tubarão",
+    "option_d": "Corra!",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"A Regra do Jogo\" (La Règle du Jeu, 1939), obra-prima do cinema francês, quem é o diretor?",
+    "option_a": "Marcel Carné",
+    "option_b": "Jean Renoir",
+    "option_c": "Robert Bresson",
+    "option_d": "Jacques Tati",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme brasileiro de 1963, dirigido por Nelson Pereira dos Santos, adaptou o romance homônimo de Graciliano Ramos?",
+    "option_a": "Rio, 40 Graus",
+    "option_b": "Como Era Gostoso o Meu Francês",
+    "option_c": "Vidas Secas",
+    "option_d": "Memórias do Cárcere",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Succession\", qual sobrenome pertence à família rival que controla a Pierce Global Media (PGM)?",
+    "option_a": "Matsson",
+    "option_b": "Hirsch",
+    "option_c": "Wambsgans",
+    "option_d": "Pierce",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual atriz recebeu o recorde histórico de 21 indicações ao Oscar de atuação ao longo da carreira?",
+    "option_a": "Meryl Streep",
+    "option_b": "Katharine Hepburn",
+    "option_c": "Cate Blanchett",
+    "option_d": "Judi Dench",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"2001: Uma Odisseia no Espaço\" (1968), qual obra musical de Richard Strauss acompanha a famosa sequência inicial \"A Aurora do Homem\"?",
+    "option_a": "Danúbio Azul",
+    "option_b": "Assim Falou Zaratustra",
+    "option_c": "Cavalgada das Valquírias",
+    "option_d": "Sinfonia nº 9 de Beethoven",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 1976 dirigido por Sidney Lumet traz a célebre frase de Howard Beale: \"Estou louco da vida e não vou mais aguentar isso!\"?",
+    "option_a": "Um Dia de Cão",
+    "option_b": "Serpico",
+    "option_c": "Rede de Intrigas (Network)",
+    "option_d": "Todos os Homens do Presidente",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual série da Netflix dirigida e coescrita por Mike Flanagan em 2018 adapta livremente o romance gótico homônimo de Shirley Jackson?",
+    "option_a": "Missa da Meia-Noite",
+    "option_b": "A Maldição da Mansão Bly",
+    "option_c": "A Queda da Casa de Usher",
+    "option_d": "A Maldição da Residência Hill",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Central do Brasil\" (1998), qual ator mirim interpretou o menino Josué ao lado de Fernanda Montenegro?",
+    "option_a": "Vinícius de Oliveira",
+    "option_b": "Alexandre Rodrigues",
+    "option_c": "Douglas Silva",
+    "option_d": "Michel Joelsas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de Spike Lee de 1989 acompanha um dia escaldante de verão no bairro do Brooklyn e tem a pizzaria de Sal como ponto central?",
+    "option_a": "Malcolm X",
+    "option_b": "Faça a Coisa Certa",
+    "option_c": "Febre da Selva",
+    "option_d": "Infiltrado na Klan",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Tigre e o Dragão\" (2000), dirigido por Ang Lee, qual objeto precioso é roubado no início da história?",
+    "option_a": "O Pergaminho do Norte",
+    "option_b": "O Selo de Jade",
+    "option_c": "A espada Destino Verde",
+    "option_d": "O Anel de Ferro",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual é o único filme de Walt Disney Animation Studios da década de 1990 a ser indicado ao Oscar de Melhor Filme (principal)?",
+    "option_a": "O Rei Leão",
+    "option_b": "Aladdin",
+    "option_c": "Mulan",
+    "option_d": "A Bela e a Fera",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Crepúsculo dos Deuses\" (Sunset Boulevard, 1950), de Billy Wilder, qual é o nome da decadente estrela do cinema mudo interpretada por Gloria Swanson?",
+    "option_a": "Norma Desmond",
+    "option_b": "Blanche DuBois",
+    "option_c": "Margo Channing",
+    "option_d": "Eva Harrington",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual série animada de ficção científica de 1998 acompanha os caçadores de recompensas Spike Spiegel e Jet Black a bordo da nave Bebop?",
+    "option_a": "Trigun",
+    "option_b": "Cowboy Bebop",
+    "option_c": "Samurai Champloo",
+    "option_d": "Space Dandy",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual diretor sul-coreano dirigiu \"Oldboy\" (2003), segundo filme da chamada \"Trilogia da Vingança\"?",
+    "option_a": "Bong Joon-ho",
+    "option_b": "Kim Jee-woon",
+    "option_c": "Park Chan-wook",
+    "option_d": "Lee Chang-dong",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 2001 dirigido por Luiz Fernando Carvalho e estrelado por Selton Mello adaptou o romance de Raduan Nassar?",
+    "option_a": "Abril Despedaçado",
+    "option_b": "O Auto da Compadecida",
+    "option_c": "Amarelo Manga",
+    "option_d": "Lavoura Arcaica",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"A Malvada\" (All About Eve, 1950), qual atriz interpreta a protagonista Margo Channing?",
+    "option_a": "Bette Davis",
+    "option_b": "Joan Crawford",
+    "option_c": "Anne Baxter",
+    "option_d": "Audrey Hepburn",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Na série \"Mr. Robot\", qual é o nome do grupo de hackers ao qual Elliot Alderson se junta na primeira temporada?",
+    "option_a": "DedSec",
+    "option_b": "fsociety",
+    "option_c": "Dark Army",
+    "option_d": "Zero Cool",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 2022, vencedor do Oscar de Melhor Filme Internacional e dirigido por Edward Berger, adapta um clássico romance anti-guerra de Erich Maria Remarque?",
+    "option_a": "1917",
+    "option_b": "Dunkirk",
+    "option_c": "Nada de Novo no Front",
+    "option_d": "Zona de Interesse",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Encouraçado Potemkin\" (1925), de Sergei Eisenstein, a famosa sequência da escadaria acontece em qual cidade portuária?",
+    "option_a": "São Petersburgo",
+    "option_b": "Sevastopol",
+    "option_c": "Vladivostok",
+    "option_d": "Odessa",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 1995 dirigido por Mathieu Kassovitz acompanha 24 horas na vida de três jovens na periferia de Paris após um protesto?",
+    "option_a": "O Ódio (La Haine)",
+    "option_b": "Os Sonhadores",
+    "option_c": "Irreversível",
+    "option_d": "O Profeta",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual ator interpretou o coronel Walter E. Kurtz em \"Apocalypse Now\" (1979)?",
+    "option_a": "Martin Sheen",
+    "option_b": "Marlon Brando",
+    "option_c": "Robert Duvall",
+    "option_d": "Dennis Hopper",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Better Call Saul\", qual é o nome completo do sócio de Jimmy McGill que é irmão dele e sofre de hipersensibilidade eletromagnética?",
+    "option_a": "Howard Hamlin",
+    "option_b": "Clifford Main",
+    "option_c": "Chuck McGill",
+    "option_d": "Rich Schweikart",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual cineasta francês dirigiu \"Os Incompreendidos\" (Les Quatre Cents Coups, 1959), estrelado por Jean-Pierre Léaud como Antoine Doinel?",
+    "option_a": "Éric Rohmer",
+    "option_b": "Alain Resnais",
+    "option_c": "Claude Chabrol",
+    "option_d": "François Truffaut",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 2018 dirigido por Alfonso Cuarón venceu três Oscars (Direção, Fotografia e Filme Estrangeiro) e retrata a empregada doméstica Cleo na Cidade do México dos anos 1970?",
+    "option_a": "Roma",
+    "option_b": "E Sua Mãe Também",
+    "option_c": "Filhos da Esperança",
+    "option_d": "Amores Brutos",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Dark\", qual é a frase escrita na entrada da passagem secreta na caverna de Winden, associada ao ciclo temporal?",
+    "option_a": "Memento Mori",
+    "option_b": "Sic Mundus Creatus Est",
+    "option_c": "Tempus Fugit",
+    "option_d": "Alea Iacta Est",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme brasileiro de 1995 dirigido por Fábio Barreto foi indicado ao Oscar de Melhor Filme Estrangeiro?",
+    "option_a": "Central do Brasil",
+    "option_b": "O Que É Isso, Companheiro?",
+    "option_c": "O Quatrilho",
+    "option_d": "Carlota Joaquina, Princesa do Brazil",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Os Pássaros\" (1963), de Alfred Hitchcock, em qual cidade costeira da Califórnia os ataques acontecem?",
+    "option_a": "Monterey",
+    "option_b": "Santa Barbara",
+    "option_c": "Carmel",
+    "option_d": "Bodega Bay",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme da Pixar de 2007 teve sua receita final do prato titular preparada pelo famoso chef real Thomas Keller como consultor?",
+    "option_a": "Ratatouille",
+    "option_b": "Luca",
+    "option_c": "Valente",
+    "option_d": "Procurando Dory",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual ator conquistou o Emmy de Melhor Ator em Série Dramática por quatro vezes interpretando Walter White em \"Breaking Bad\"?",
+    "option_a": "Jon Hamm",
+    "option_b": "Bryan Cranston",
+    "option_c": "Bob Odenkirk",
+    "option_d": "Aaron Paul",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Sangue Negro\" (There Will Be Blood, 2007), de Paul Thomas Anderson, qual recurso natural Daniel Plainview explora no início do século XX?",
+    "option_a": "Ouro",
+    "option_b": "Carvão",
+    "option_c": "Petróleo",
+    "option_d": "Diamantes",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme argentino de 2009 dirigido por Juan José Campanella venceu o Oscar de Melhor Filme Estrangeiro?",
+    "option_a": "Relatos Selvagens",
+    "option_b": "Nove Rainhas",
+    "option_c": "O Filho da Noiva",
+    "option_d": "O Segredo dos Seus Olhos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Se7en\" (1995), o assassino John Doe provoca o detetive Mills no clímax do filme para que este cometa qual pecado capital?",
+    "option_a": "Ira",
+    "option_b": "Gula",
+    "option_c": "Preguiça",
+    "option_d": "Soberba",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual cineasta dirigiu a trilogia \"Antes do Amanhecer\" (1995), \"Antes do Pôr do Sol\" (2004) e \"Antes da Meia-Noite\" (2013)?",
+    "option_a": "Noah Baumbach",
+    "option_b": "Richard Linklater",
+    "option_c": "Sofia Coppola",
+    "option_d": "Spike Jonze",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Na série \"Severance\" (Ruptura), qual ator interpreta o protagonista Mark Scout?",
+    "option_a": "John Turturro",
+    "option_b": "Zach Cherry",
+    "option_c": "Adam Scott",
+    "option_d": "Tramell Tillman",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual clássico brasileiro de 1969, dirigido por Joaquim Pedro de Andrade, adapta livremente a obra de Mário de Andrade?",
+    "option_a": "Bye Bye Brasil",
+    "option_b": "Dona Flor e Seus Dois Maridos",
+    "option_c": "Xica da Silva",
+    "option_d": "Macunaíma",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Parasita\" (2019), qual tipo de pedra o amigo de Ki-woo presenteia à família Kim no início do filme, dizendo que traz prosperidade?",
+    "option_a": "Uma pedra de paisagem acadêmica (Suseok)",
+    "option_b": "Um quartzo rosa bruto",
+    "option_c": "Um bloco de jade imperial",
+    "option_d": "Um meteorito polido",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do longa-metragem de animação em preto e branco de 2007, codirigido por Marjane Satrapi, sobre sua infância no Irã pós-Revolução Islâmica?",
+    "option_a": "Valsa com Bashir",
+    "option_b": "Persépolis",
+    "option_c": "A Ganha-Pão",
+    "option_d": "Flee",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Poderoso Chefão\" (1972), qual é o nome do produtor de cinema que acorda com a cabeça de seu cavalo premiado na cama?",
+    "option_a": "Moe Greene",
+    "option_b": "Virgil Sollozzo",
+    "option_c": "Jack Woltz",
+    "option_d": "Emilio Barzini",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual atriz venceu o Oscar de Melhor Atriz em 1999 por \"Meninos Não Choram\", interpretando Brandon Teena?",
+    "option_a": "Annette Bening",
+    "option_b": "Julianne Moore",
+    "option_c": "Meryl Streep",
+    "option_d": "Hilary Swank",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"The Leftovers\", série da HBO criada por Damon Lindelof e Tom Perrotta, qual porcentagem da população mundial desaparece subitamente?",
+    "option_a": "2%",
+    "option_b": "5%",
+    "option_c": "10%",
+    "option_d": "15%",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 1957 dirigido por Sidney Lumet se passa quase inteiramente em uma única sala onde um júri decide o destino de um jovem acusado de assassinato?",
+    "option_a": "Testemunha de Acusação",
+    "option_b": "12 Homens e uma Sentença",
+    "option_c": "Anatomia de um Crime",
+    "option_d": "O Sol é para Todos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual cineasta brasileiro dirigiu \"Pixote, a Lei do Mais Fraco\" (1980) e \"O Beijo da Mulher Aranha\" (1985)?",
+    "option_a": "Bruno Barreto",
+    "option_b": "Cacá Diegues",
+    "option_c": "Héctor Babenco",
+    "option_d": "Arnaldo Jabor",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Brilho Eterno de uma Mente sem Lembranças\" (2004), qual é o nome da clínica que realiza o procedimento de apagamento de memórias?",
+    "option_a": "Chronos Labs",
+    "option_b": "Recall Inc.",
+    "option_c": "Lumon Clinic",
+    "option_d": "Lacuna Inc.",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 1966 dirigido por Gillo Pontecorvo retrata a luta pela independência da Argélia com estética semidocumental?",
+    "option_a": "A Batalha de Argel",
+    "option_b": "Z",
+    "option_c": "Roma, Cidade Aberta",
+    "option_d": "O Conformista",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"BoJack Horseman\", qual é o nome da série de comédia dos anos 1990 que tornou BoJack famoso?",
+    "option_a": "Mr. Peanutbutter's House",
+    "option_b": "Horsin' Around",
+    "option_c": "Philbert",
+    "option_d": "Hollywoo Stars",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual diretora neozelandesa tornou-se a primeira mulher indicada duas vezes ao Oscar de Melhor Direção (por \"O Piano\" e \"Ataque dos Cães\"), vencendo pelo segundo?",
+    "option_a": "Greta Gerwig",
+    "option_b": "Chloé Zhao",
+    "option_c": "Jane Campion",
+    "option_d": "Céline Sciamma",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Exorcista\" (1973), qual é o nome do padre mais jovem que duvida de sua própria fé e assume o exorcismo ao lado do padre Merrin?",
+    "option_a": "Padre Burke",
+    "option_b": "Padre Gabriele Amorth",
+    "option_c": "Padre Dyer",
+    "option_d": "Padre Damien Karras",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual curta-metragem brasileiro de 1989, dirigido por Jorge Furtado, acompanha de forma irônica o trajeto de um tomate desde a plantação até um lixão?",
+    "option_a": "Ilha das Flores",
+    "option_b": "Barbosa",
+    "option_c": "Saneamento Básico",
+    "option_d": "Houve Uma Vez Dois Verões",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Drive My Car\" (2021), de Ryusuke Hamaguchi, qual carro vermelho pertence ao protagonista Yusuke Kafuku?",
+    "option_a": "Volvo 240",
+    "option_b": "Saab 900 Turbo",
+    "option_c": "Mazda Miata",
+    "option_d": "Toyota Corolla AE86",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 2012, estrelado por Daniel Day-Lewis, deu ao ator seu terceiro Oscar de Melhor Ator?",
+    "option_a": "Sangue Negro",
+    "option_b": "Gangues de Nova York",
+    "option_c": "Lincoln",
+    "option_d": "Trama Fantasma",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Na série \"Fleabag\", qual ator interpreta o \"Padre Gato\" (Hot Priest) na segunda temporada?",
+    "option_a": "Benedict Cumberbatch",
+    "option_b": "David Tennant",
+    "option_c": "Tom Hiddleston",
+    "option_d": "Andrew Scott",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Touro Indomável\" (1980), de Martin Scorsese, qual boxeador real Robert De Niro interpreta?",
+    "option_a": "Jake LaMotta",
+    "option_b": "Sugar Ray Robinson",
+    "option_c": "Rocky Marciano",
+    "option_d": "Chuck Wepner",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de animação de 1988 do Studio Ghibli, dirigido por Isao Takahata, narra a luta pela sobrevivência de dois irmãos japoneses durante a Segunda Guerra Mundial?",
+    "option_a": "Meu Amigo Totoro",
+    "option_b": "Túmulo dos Vagalumes",
+    "option_c": "Nausicaä do Vale do Vento",
+    "option_d": "Princesa Mononoke",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Chinatown\" (1974), quem assinou o roteiro premiado com o Oscar, frequentemente citado em manuais de dramaturgia?",
+    "option_a": "Francis Ford Coppola",
+    "option_b": "William Goldman",
+    "option_c": "Robert Towne",
+    "option_d": "Paddy Chayefsky",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual série policial britânica da BBC criada por Jed Mercurio acompanha uma unidade anticorrupção chamada AC-12?",
+    "option_a": "Broadchurch",
+    "option_b": "Luther",
+    "option_c": "Happy Valley",
+    "option_d": "Line of Duty",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"Casablanca\" (1942), qual música o pianista Sam toca a pedido de Ilsa?",
+    "option_a": "\"As Time Goes By\"",
+    "option_b": "\"La Vie en Rose\"",
+    "option_c": "\"Moon River\"",
+    "option_d": "\"Cheek to Cheek\"",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme brasileiro de 1976, dirigido por Bruno Barreto e baseado na obra de Jorge Amado, levou mais de 10 milhões de espectadores aos cinemas?",
+    "option_a": "Tieta do Agreste",
+    "option_b": "Dona Flor e Seus Dois Maridos",
+    "option_c": "Gabriela, Cravo e Canela",
+    "option_d": "Bye Bye Brasil",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Grande Lebowski\" (1998), qual objeto tem grande valor sentimental para \"The Dude\" por, segundo ele, \"dar um toque todo especial à sala\"?",
+    "option_a": "Uma bola de boliche",
+    "option_b": "Um sofá de veludo",
+    "option_c": "Um tapete",
+    "option_d": "Um toca-discos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual animação da Disney de 1999 rendeu a Phil Collins o Oscar de Melhor Canção Original por \"You'll Be in My Heart\"?",
+    "option_a": "Irmão Urso",
+    "option_b": "O Corcunda de Notre Dame",
+    "option_c": "Hércules",
+    "option_d": "Tarzan",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Poderoso Chefão\" (1972), qual atriz interpreta Kay Adams, namorada e depois esposa de Michael Corleone?",
+    "option_a": "Diane Keaton",
+    "option_b": "Talia Shire",
+    "option_c": "Faye Dunaway",
+    "option_d": "Mia Farrow",
+    "correct_option": "A"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual série da HBO de 2011–2019 detém o recorde de série dramática com mais vitórias no Emmy Awards na história?",
+    "option_a": "Breaking Bad",
+    "option_b": "Game of Thrones",
+    "option_c": "Mad Men",
+    "option_d": "Succession",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Em \"O Sexto Sentido\" (1999), qual cor aparece repetidamente associada a pistas sobre a presença do mundo espiritual?",
+    "option_a": "Azul",
+    "option_b": "Amarelo",
+    "option_c": "Vermelho",
+    "option_d": "Verde",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual cineasta francês dirigiu \"Playtime\" (1967) e criou o icônico personagem Monsieur Hulot?",
+    "option_a": "Jean Renoir",
+    "option_b": "François Truffaut",
+    "option_c": "Robert Bresson",
+    "option_d": "Jacques Tati",
+    "correct_option": "D"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Qual filme de 2023 dirigido por Justine Triet venceu a Palma de Ouro em Cannes e o Oscar de Melhor Roteiro Original?",
+    "option_a": "Anatomia de uma Queda",
+    "option_b": "Zona de Interesse",
+    "option_c": "Vidas Passadas",
+    "option_d": "Os Rejeitados",
+    "correct_option": "A"
+  }
+]

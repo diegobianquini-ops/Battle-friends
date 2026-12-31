@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual apelido recebeu o anteprojeto constitucional brasileiro de 1823, redigido por Antônio Carlos de Andrada, que vinculava o direito ao voto à posse de terras medidas em alqueires de farinha?",
+    "option_a": "Constituição da República",
+    "option_b": "Carta do Império",
+    "option_c": "Código do Engenho",
+    "option_d": "Constituição da Mandioca",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Como ficou conhecido o episódio de 12 de novembro de 1823 em que tropas de Dom Pedro I cercaram e dissolveram a Assembleia Constituinte brasileira?",
+    "option_a": "Noite da Agonia",
+    "option_b": "Noite das Garrafadas",
+    "option_c": "Abrilada",
+    "option_d": "Dia do Fico",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual movimento separatista e republicano eclodiu em Pernambuco em 1824, tendo Frei Caneca como um de seus principais líderes?",
+    "option_a": "Revolução Praieira",
+    "option_b": "Revolução Pernambucana de 1817",
+    "option_c": "Confederação do Equador",
+    "option_d": "Setembrada",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual levante de africanos escravizados e libertos, majoritariamente muçulmanos, ocorreu em Salvador em janeiro de 1835?",
+    "option_a": "Revolta de Carrancas",
+    "option_b": "Revolta dos Malês",
+    "option_c": "Conjuração dos Alfaiates",
+    "option_d": "Insurreição do Queimado",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual revolta colonial de 1684 no Maranhão protestou contra o monopólio da Companhia de Comércio e a atuação dos jesuítas sobre a mão de obra indígena?",
+    "option_a": "Aclamação de Amador Bueno",
+    "option_b": "Revolta da Cachaça",
+    "option_c": "Guerra dos Bárbaros",
+    "option_d": "Revolta de Beckman",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual acordo comercial de 1703 entre Portugal e Inglaterra ficou conhecido como 'Tratado dos Panos e Vinhos', prejudicando o desenvolvimento manufatureiro português?",
+    "option_a": "Tratado de Methuen",
+    "option_b": "Tratado de Utrecht",
+    "option_c": "Tratado de Fontainebleau",
+    "option_d": "Tratado de Aliança Perpétua",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual tratado assinado em 1801 encerrou a Guerra das Laranjas entre Portugal e Espanha, confirmando a perda portuguesa de Olivença e a posse dos Sete Povos das Missões?",
+    "option_a": "Tratado de El Pardo",
+    "option_b": "Tratado de Santo Ildefonso",
+    "option_c": "Tratado de Badajoz",
+    "option_d": "Tratado de Basileia",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual foi a principal batalha terrestre da Guerra da Cisplatina, travada em fevereiro de 1827 no atual território gaúcho?",
+    "option_a": "Batalha de Monte Caseros",
+    "option_b": "Batalha do Passo do Rosário",
+    "option_c": "Batalha de Tonelero",
+    "option_d": "Batalha de Curupaiti",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha naval de 11 de junho de 1865 a esquadra brasileira comandada pelo Almirante Barroso derrotou a marinha paraguaia?",
+    "option_a": "Batalha de Humaitá",
+    "option_b": "Batalha de Tuiuti",
+    "option_c": "Batalha de Acosta Ñu",
+    "option_d": "Batalha Naval do Riachuelo",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Como ficou conhecida a série de ofensivas vitoriosas comandadas por Duque de Caxias em dezembro de 1868 na Guerra do Paraguai, incluindo Itororó, Avaí e Lomas Valentinas?",
+    "option_a": "Dezembrada",
+    "option_b": "Retirada da Laguna",
+    "option_c": "Campanha da Cordilheira",
+    "option_d": "Passagem de Curupaiti",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Quais dois grupos políticos se enfrentaram na sangrenta Revolução Federalista (1893–1895) no Sul do Brasil?",
+    "option_a": "Chimangos e Farrapos",
+    "option_b": "Caramurus e Exaltados",
+    "option_c": "Pica-paus e Maragatos",
+    "option_d": "Luzias e Saquaremas",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Entre quais estados brasileiros ocorreu a Guerra do Contestado (1912–1916), ligada à disputa territorial, à construção de uma ferrovia e a líderes messiânicos?",
+    "option_a": "São Paulo e Minas Gerais",
+    "option_b": "Paraná e Santa Catarina",
+    "option_c": "Rio Grande do Sul e Santa Catarina",
+    "option_d": "Mato Grosso e Goiás",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual episódio ocorrido em 5 de julho de 1922 no Rio de Janeiro marcou a estreia armada do movimento tenentista contra a República Velha?",
+    "option_a": "Comuna de Manaus",
+    "option_b": "Intentona Comunista",
+    "option_c": "Revolução de 1924",
+    "option_d": "Levante dos 18 do Forte de Copacabana",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual governador liderou a Campanha da Legalidade em 1961 para garantir a posse de João Goulart após a renúncia de Jânio Quadros?",
+    "option_a": "Leonel Brizola",
+    "option_b": "Carlos Lacerda",
+    "option_c": "Magalhães Pinto",
+    "option_d": "Adhemar de Barros",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual sistema de governo foi implantado temporariamente no Brasil pela Emenda Constitucional nº 4 de setembro de 1961 e revogado por plebiscito em 1963?",
+    "option_a": "Semipresidencialismo",
+    "option_b": "Monarquia constitucional",
+    "option_c": "Parlamentarismo",
+    "option_d": "Colegiado executivo",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Como ficou conhecido o conjunto de medidas autoritárias baixadas pelo presidente Ernesto Geisel em 1977, que fechou temporariamente o Congresso e criou os 'senadores biônicos'?",
+    "option_a": "Lei Falcão",
+    "option_b": "Pacote de Abril",
+    "option_c": "Ato Institucional nº 2",
+    "option_d": "Emenda dos Anéis",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual partido político brasileiro foi fundado em decorrência direta da histórica Convenção de Itu, realizada em abril de 1873?",
+    "option_a": "Partido Conservador",
+    "option_b": "Partido Liberal",
+    "option_c": "Partido Democrático",
+    "option_d": "Partido Republicano Paulista",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual lei brasileira de 7 de novembro de 1831 declarou livres os africanos trazidos ilegalmente do exterior, mas ficou popularmente conhecida pela expressão 'para inglês ver'?",
+    "option_a": "Lei Feijó",
+    "option_b": "Lei Eusébio de Queirós",
+    "option_c": "Lei Saraiva-Cotegipe",
+    "option_d": "Lei de Terras",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Como ficou conhecida a lei aprovada pelo Parlamento britânico em 1845 que autorizava a Marinha Real a capturar navios negreiros no Atlântico e julgar suas tripulações?",
+    "option_a": "Ato de Navegação",
+    "option_b": "Tratado de Aliança e Amizade",
+    "option_c": "Bill Aberdeen",
+    "option_d": "Lei Wilberforce",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual crise diplomática entre o Império do Brasil e o Reino Unido, ocorrida entre 1862 e 1865, envolveu o naufrágio do navio 'Prince of Wales' e o rompimento temporário de relações?",
+    "option_a": "Questão do Amapá",
+    "option_b": "Questão Christie",
+    "option_c": "Questão Religiosa",
+    "option_d": "Questão de Palmas",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha naval de 480 a.C. a frota grega liderada por Temístocles derrotou a poderosa armada persa do rei Xerxes I?",
+    "option_a": "Batalha de Mícale",
+    "option_b": "Batalha de Salamina",
+    "option_c": "Batalha do Cabo Artémis",
+    "option_d": "Batalha de Egospótamos",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha de 331 a.C. Alexandre, o Grande, derrotou definitivamente Dario III, selando a queda do Império Persa Aquemênida?",
+    "option_a": "Batalha do Grânico",
+    "option_b": "Batalha de Isso",
+    "option_c": "Batalha de Hidaspes",
+    "option_d": "Batalha de Gaugamela",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual batalha de 202 a.C., travada no Norte da África, deu a Cipião, o Africano, a vitória sobre Aníbal Barca e encerrou a Segunda Guerra Púnica?",
+    "option_a": "Batalha de Zama",
+    "option_b": "Batalha de Canas",
+    "option_c": "Batalha do Lago Trasimeno",
+    "option_d": "Batalha de Trébia",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha naval de 31 a.C. a frota de Otávio e Marco Vipsânio Agripa derrotou as forças de Marco Antônio e Cleópatra VII?",
+    "option_a": "Batalha de Farsália",
+    "option_b": "Batalha de Filipos",
+    "option_c": "Batalha de Áccio",
+    "option_d": "Batalha de Milas",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual chefe germânico dos queruscos liderou a emboscada na Floresta de Teutoburgo em 9 d.C., destruindo três legiões romanas de Públio Quintílio Varo?",
+    "option_a": "Vercingetórix",
+    "option_b": "Armínio",
+    "option_c": "Alarico",
+    "option_d": "Boudica",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual decreto assinado em 313 d.C. pelos imperadores Constantino I e Licínio estabeleceu a liberdade de culto e legalizou o cristianismo no Império Romano?",
+    "option_a": "Édito de Tessalônica",
+    "option_b": "Édito de Sardica",
+    "option_c": "Édito Máximo",
+    "option_d": "Édito de Milão",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual decreto promulgado em 380 d.C. pelo imperador Teodósio I tornou o cristianismo niceno a religião oficial exclusiva do Império Romano?",
+    "option_a": "Édito de Tessalônica",
+    "option_b": "Édito de Latrão",
+    "option_c": "Constituição Antonina",
+    "option_d": "Édito de Calcedônia",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual concílio ecumênico convocado por Constantino I em 325 d.C. condenou o arianismo e formulou as bases do credo cristão ortodoxo?",
+    "option_a": "Concílio de Éfeso",
+    "option_b": "Concílio de Calcedônia",
+    "option_c": "Concílio de Niceia",
+    "option_d": "Concílio de Constantinopla",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha de 378 d.C. os visigodos derrotaram o exército romano oriental, resultando na morte do imperador Valente?",
+    "option_a": "Batalha dos Campos Cataláunicos",
+    "option_b": "Batalha de Adrianópolis",
+    "option_c": "Batalha de Ponte Mílvia",
+    "option_d": "Batalha do Frígido",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual pandemia de peste bubônica atingiu Constantinopla e o Mediterrâneo entre 541 e 542 d.C., durante o reinado de um imperador homônimo?",
+    "option_a": "Peste Antonina",
+    "option_b": "Peste de Cipriano",
+    "option_c": "Suor Inglês",
+    "option_d": "Praga de Justiniano",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha de 1071 os turcos seljúcidas liderados por Alp Arslan derrotaram o imperador bizantino Romano IV Diógenes, abrindo a Anatólia à ocupação turca?",
+    "option_a": "Batalha de Manzikert",
+    "option_b": "Batalha de Miriocéfalo",
+    "option_c": "Batalha de Nicópolis",
+    "option_d": "Batalha de Kosovo",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual batalha de 1066 consolidou a conquista normanda da Inglaterra por Guilherme, o Conquistador, após a morte do rei Haroldo II?",
+    "option_a": "Batalha de Stamford Bridge",
+    "option_b": "Batalha de Agincourt",
+    "option_c": "Batalha de Hastings",
+    "option_d": "Batalha de Bannockburn",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Como se chamou o monumental levantamento fundiário e censitário da Inglaterra concluído em 1086 por ordem de Guilherme, o Conquistador?",
+    "option_a": "Livro de Kells",
+    "option_b": "Domesday Book",
+    "option_c": "Carta das Florestas",
+    "option_d": "Crônica Anglo-Saxônica",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual acordo assinado em 1122 entre o Papa Calisto II e o imperador Henrique V encerrou a Querela das Investiduras?",
+    "option_a": "Tratado de Latrão",
+    "option_b": "Paz de Constança",
+    "option_c": "Édito de Pavia",
+    "option_d": "Concordata de Worms",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual cruzada medieval foi desviada de seu objetivo original no Egito e culminou no saque e conquista de Constantinopla em 1204?",
+    "option_a": "Quarta Cruzada",
+    "option_b": "Terceira Cruzada",
+    "option_c": "Segunda Cruzada",
+    "option_d": "Sexta Cruzada",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual vitória do rei francês Filipe II Augusto em 1214 contra uma coalizão anglo-imperial enfraqueceu gravemente o rei João da Inglaterra?",
+    "option_a": "Batalha de Crécy",
+    "option_b": "Batalha de Poitiers (1356)",
+    "option_c": "Batalha de Bouvines",
+    "option_d": "Batalha de Castillon",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual documento constitucional promulgado pelo imperador Carlos IV em 1356 regulamentou a eleição dos imperadores do Sacro Império Romano-Germânico pelos sete príncipes-eleitores?",
+    "option_a": "Paz Eterna",
+    "option_b": "Bula de Ouro",
+    "option_c": "Espelho Saxão",
+    "option_d": "Dieta de Worms",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual tratado de 1555 no Sacro Império estabeleceu o princípio 'Cuius regio, eius religio', permitindo que cada príncipe escolhesse entre catolicismo e luteranismo?",
+    "option_a": "Paz de Passau",
+    "option_b": "Édito de Restituição",
+    "option_c": "Liga de Esmalcalda",
+    "option_d": "Paz de Augsburgo",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual decreto promulgado por Henrique IV da França em 1598 garantiu liberdade de consciência e direitos civis aos protestantes huguenotes?",
+    "option_a": "Édito de Nantes",
+    "option_b": "Édito de Saint-Germain",
+    "option_c": "Paz de Alès",
+    "option_d": "Concordata de Bolonha",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual decreto assinado por Luís XIV em 1685 revogou o Édito de Nantes e proibiu o culto protestante na França?",
+    "option_a": "Édito de Compiègne",
+    "option_b": "Édito de Amboise",
+    "option_c": "Édito de Fontainebleau",
+    "option_d": "Édito de Beaulieu",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha naval de 1571 a frota da Liga Santa cristã derrotou a marinha do Império Otomano no Golfo de Patras?",
+    "option_a": "Batalha de Préveza",
+    "option_b": "Cerco de Malta",
+    "option_c": "Batalha de Lepanto",
+    "option_d": "Batalha de Djerba",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em que ano a chamada 'Invencível Armada', enviada por Filipe II da Espanha contra a Inglaterra, foi derrotada por táticas navais inglesas e tempestades?",
+    "option_a": "1571",
+    "option_b": "1588",
+    "option_c": "1603",
+    "option_d": "1565",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual incidente ocorrido em 1618, quando representantes católicos dos Habsburgo foram lançados pela janela de um castelo, deu início à Guerra dos Trinta Anos?",
+    "option_a": "Massacre de São Bartolomeu",
+    "option_b": "Paz de Lübeck",
+    "option_c": "Noite das Facas Longas",
+    "option_d": "Defenestração de Praga",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha de 1709 o czar russo Pedro, o Grande, derrotou decisivamente o rei Carlos XII da Suécia durante a Grande Guerra do Norte?",
+    "option_a": "Batalha de Poltava",
+    "option_b": "Batalha de Narva",
+    "option_c": "Batalha de Borodino",
+    "option_d": "Batalha de Tannenberg",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual conflito global (1756–1763), encerrado pelo Tratado de Paris, transferiu o controle do Canadá francês e consolidou a hegemonia britânica na Índia?",
+    "option_a": "Guerra da Sucessão Austríaca",
+    "option_b": "Guerra dos Nove Anos",
+    "option_c": "Guerra dos Sete Anos",
+    "option_d": "Guerra de Devolução",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual vitória americana de 1777 na Guerra de Independência dos Estados Unidos foi decisiva para convencer a França a firmar aliança militar com os revolucionários?",
+    "option_a": "Batalha de Bunker Hill",
+    "option_b": "Batalha de Saratoga",
+    "option_c": "Batalha de Trenton",
+    "option_d": "Batalha de Lexington",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual reação política na Revolução Francesa, em julho de 1794, derrubou Maximilien de Robespierre e encerrou a fase do Terror?",
+    "option_a": "Golpe de 18 de Frutidor",
+    "option_b": "Insurreição de Prairial",
+    "option_c": "Conjuração dos Iguais",
+    "option_d": "Reação Termidoriana",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual golpe de Estado ocorrido em novembro de 1799 dissolveu o Diretório e levou Napoleão Bonaparte ao poder como Primeiro Cônsul?",
+    "option_a": "Golpe do 18 de Brumário",
+    "option_b": "Golpe do 30 de Prairial",
+    "option_c": "Jornada de 13 de Vendemiário",
+    "option_d": "Paz de Amiens",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual vitória napoleônica de dezembro de 1805 ficou conhecida como a 'Batalha dos Três Imperadores'?",
+    "option_a": "Batalha de Jena",
+    "option_b": "Batalha de Marengo",
+    "option_c": "Batalha de Austerlitz",
+    "option_d": "Batalha de Wagram",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual almirante britânico comandou a vitória naval na Batalha de Trafalgar em 1805, morrendo em combate ao final da batalha?",
+    "option_a": "Arthur Wellesley",
+    "option_b": "Horatio Nelson",
+    "option_c": "Francis Drake",
+    "option_d": "John Jellicoe",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual medida decretada por Napoleão Bonaparte em Berlim, em 1806, proibiu os portos da Europa continental de comercializar com o Reino Unido?",
+    "option_a": "Decreto de Rambouillet",
+    "option_b": "Pacto da Renânia",
+    "option_c": "Tratado de Tilsit",
+    "option_d": "Bloqueio Continental",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual batalha de outubro de 1813, conhecida como a 'Batalha das Nações', foi a maior batalha terrestre das Guerras Napoleônicas e resultou na derrota da França?",
+    "option_a": "Batalha de Leipzig",
+    "option_b": "Batalha de Friedland",
+    "option_c": "Batalha de Eylau",
+    "option_d": "Batalha de Hohenlinden",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual tratado assinado em março de 1918 retirou a Rússia Soviética da Primeira Guerra Mundial, cedendo vastos territórios às Potências Centrais?",
+    "option_a": "Tratado de Trianon",
+    "option_b": "Tratado de Sèvres",
+    "option_c": "Tratado de Brest-Litovsk",
+    "option_d": "Tratado de Neuilly",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual acordo secreto firmado em 1916 entre Reino Unido e França repartiu futuras esferas de influência no Oriente Médio otomano?",
+    "option_a": "Acordo de San Remo",
+    "option_b": "Acordo Sykes-Picot",
+    "option_c": "Pacto de Lausanne",
+    "option_d": "Convenção de Mudros",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual documento oficial britânico de novembro de 1917 expressou o apoio do governo do Reino Unido ao estabelecimento de um 'lar nacional para o povo judeu' na Palestina?",
+    "option_a": "Carta de Churchill",
+    "option_b": "Livro Branco de 1939",
+    "option_c": "Tratado de Faisal-Weizmann",
+    "option_d": "Declaração Balfour",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual campanha militar aliada de 1915 fracassou diante da defesa otomana na tentativa de controlar o Estreito dos Dardanelos?",
+    "option_a": "Batalha de Gallipoli",
+    "option_b": "Batalha do Somme",
+    "option_c": "Batalha da Jutlândia",
+    "option_d": "Batalha de Caporetto",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual batalha de 1916 tornou-se a mais longa da Primeira Guerra Mundial e símbolo da resistência francesa sob o lema 'Ils ne passeront pas'?",
+    "option_a": "Batalha de Passchendaele",
+    "option_b": "Batalha de Ypres",
+    "option_c": "Batalha de Verdun",
+    "option_d": "Batalha do Marne",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual pacto diplomático de 1925 reconheceu as fronteiras ocidentais da Alemanha pós-Primeira Guerra e abriu caminho para sua entrada na Liga das Nações?",
+    "option_a": "Pacto Kellogg-Briand",
+    "option_b": "Pacto de Locarno",
+    "option_c": "Plano Dawes",
+    "option_d": "Plano Young",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "A cessão de qual região da Tchecoslováquia à Alemanha nazista foi aceita por Reino Unido e França no Acordo de Munique em 1938?",
+    "option_a": "Alsácia-Lorena",
+    "option_b": "Silésia",
+    "option_c": "Danzig",
+    "option_d": "Sudetos",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Como ficou conhecido o pacto de não agressão assinado em agosto de 1939 entre a Alemanha nazista e a União Soviética?",
+    "option_a": "Pacto Molotov-Ribbentrop",
+    "option_b": "Pacto de Aço",
+    "option_c": "Pacto Tripartite",
+    "option_d": "Pacto Anti-Komintern",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual foi o codinome da gigantesca operação de invasão da União Soviética lançada pelas potências do Eixo em 22 de junho de 1941?",
+    "option_a": "Operação Barbarossa",
+    "option_b": "Operação Leão Marinho",
+    "option_c": "Operação Tocha",
+    "option_d": "Operação Bagration",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha aeronaval de junho de 1942 a Marinha dos Estados Unidos afundou quatro porta-aviões japoneses, mudando o curso da guerra no Pacífico?",
+    "option_a": "Batalha do Mar de Coral",
+    "option_b": "Batalha de Guadalcanal",
+    "option_c": "Batalha de Midway",
+    "option_d": "Batalha do Golfo de Leyte",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha de 1942 no Egito as forças britânicas de Bernard Montgomery derrotaram o Afrika Korps comandado por Erwin Rommel?",
+    "option_a": "Cerco de Tobruk",
+    "option_b": "Batalha de El Alamein",
+    "option_c": "Batalha do Passo de Kasserine",
+    "option_d": "Batalha de Gazala",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual conferência econômica realizada em 1944 nos Estados Unidos criou o Fundo Monetário Internacional (FMI) e o Banco Internacional para Reconstrução e Desenvolvimento?",
+    "option_a": "Conferência de Dumbarton Oaks",
+    "option_b": "Conferência de São Francisco",
+    "option_c": "Conferência de Moscou",
+    "option_d": "Conferência de Bretton Woods",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual batalha de 1954 terminou com a derrota das tropas francesas pelo Viet Minh, precipitando o fim do domínio colonial francês na Indochina?",
+    "option_a": "Batalha de Dien Bien Phu",
+    "option_b": "Batalha de Khe Sanh",
+    "option_c": "Batalha de Hue",
+    "option_d": "Batalha de Cao Bang",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual crise internacional de 1956 foi desencadeada pela nacionalização do Canal de Suez pelo presidente egípcio Gamal Abdel Nasser?",
+    "option_a": "Guerra de Independência de Israel",
+    "option_b": "Guerra do Yom Kippur",
+    "option_c": "Crise de Suez",
+    "option_d": "Revolução dos Oficiais Livres",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Quais acordos assinados em março de 1962 puseram fim à Guerra da Argélia, abrindo caminho para a independência argelina em relação à França?",
+    "option_a": "Acordos de Tânger",
+    "option_b": "Acordos de Évian",
+    "option_c": "Acordos de Genebra",
+    "option_d": "Acordos de Oslo",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual ano ocorreu a Guerra dos Seis Dias entre Israel e uma coalizão formada por Egito, Síria e Jordânia?",
+    "option_a": "1956",
+    "option_b": "1973",
+    "option_c": "1982",
+    "option_d": "1967",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Como ficou conhecida a política externa de aproximação com a Alemanha Oriental e o bloco soviético conduzida pelo chanceler Willy Brandt no início dos anos 1970?",
+    "option_a": "Ostpolitik",
+    "option_b": "Realpolitik",
+    "option_c": "Hallstein-Doktrin",
+    "option_d": "Westbindung",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Quais acordos negociados em 1978 sob mediação dos Estados Unidos levaram ao primeiro tratado de paz entre Israel e um país árabe, o Egito?",
+    "option_a": "Acordos de Madri",
+    "option_b": "Acordos de Sharm el-Sheikh",
+    "option_c": "Acordos de Camp David",
+    "option_d": "Acordos de Wye River",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual dinastia chinesa (202 a.C.–220 d.C.) consolidou o confucionismo como filosofia oficial do Estado e promoveu a abertura regular da Rota da Seda?",
+    "option_a": "Dinastia Zhou",
+    "option_b": "Dinastia Han",
+    "option_c": "Dinastia Shang",
+    "option_d": "Dinastia Sui",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual dinastia chinesa (960–1279) destacou-se pela emissão pioneira de papel-moeda estatal e pelo uso da bússola magnética e da pólvora?",
+    "option_a": "Dinastia Tang",
+    "option_b": "Dinastia Yuan",
+    "option_c": "Dinastia Xia",
+    "option_d": "Dinastia Song",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual almirante chinês comandou sete grandes expedições marítimas da Dinastia Ming entre 1405 e 1433, alcançando o Oceano Índico e a costa leste da África?",
+    "option_a": "Zheng He",
+    "option_b": "Ban Chao",
+    "option_c": "Zhang Qian",
+    "option_d": "Qi Jiguang",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual imperador da Dinastia Maurya, após a sangrenta conquista de Kalinga no século III a.C., converteu-se ao budismo e gravou éditos de tolerância em pilares?",
+    "option_a": "Chandragupta Maurya",
+    "option_b": "Harsha",
+    "option_c": "Ashoka, o Grande",
+    "option_d": "Kanishka",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual império indiano dos séculos IV a VI d.C. é considerado a 'Idade de Ouro' clássica da Índia, período em que atuaram matemáticos como Aryabhata?",
+    "option_a": "Império Chola",
+    "option_b": "Império Gupta",
+    "option_c": "Império Mogol",
+    "option_d": "Império Marata",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual império do Sudeste Asiático ergueu o complexo monumental de Angkor Wat no atual Camboja durante o século XII?",
+    "option_a": "Império Majapahit",
+    "option_b": "Império Srivijaya",
+    "option_c": "Reino de Ayutthaya",
+    "option_d": "Império Khmer",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Quem fundou em 1192 o Xogunato Kamakura, o primeiro governo militar feudal permanente (bakufu) da história do Japão?",
+    "option_a": "Minamoto no Yoritomo",
+    "option_b": "Oda Nobunaga",
+    "option_c": "Toyotomi Hideyoshi",
+    "option_d": "Ashikaga Takauji",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual batalha travada em outubro de 1600 consolidou a supremacia de Tokugawa Ieyasu no Japão, abrindo caminho para o Xogunato Tokugawa?",
+    "option_a": "Batalha de Nagashino",
+    "option_b": "Batalha de Dan-no-ura",
+    "option_c": "Batalha de Sekigahara",
+    "option_d": "Batalha de Okehazama",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Como se chamava o célebre centro de tradução e pesquisa científica fundado em Bagdá durante o Califado Abássida na Idade de Ouro Islâmica?",
+    "option_a": "Madraça de Sankoré",
+    "option_b": "Casa da Sabedoria (Bayt al-Hikma)",
+    "option_c": "Universidade de Al-Azhar",
+    "option_d": "Observatório de Samarcanda",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual batalha de 751 d.C. na Ásia Central opôs o Califado Abássida à Dinastia Tang e é associada à difusão da técnica de fabricação do papel para o mundo islâmico?",
+    "option_a": "Batalha de Yarmouk",
+    "option_b": "Batalha de Cadésia",
+    "option_c": "Batalha de Nihavand",
+    "option_d": "Batalha de Talas",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual império da África Ocidental, com capital em Gao, sucedeu ao Império do Mali no século XV antes de ser enfraquecido pela invasão marroquina de 1591?",
+    "option_a": "Império de Gana",
+    "option_b": "Reino do Congo",
+    "option_c": "Império Songhai",
+    "option_d": "Império Kanem-Bornu",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual conjunto monumental de muralhas e torres de pedra construídas sem argamassa na África Austral deu nome a um país moderno da região?",
+    "option_a": "Mapungubwe",
+    "option_b": "Lalibela",
+    "option_c": "Kilwa Kisiwani",
+    "option_d": "Grande Zimbábue",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual antigo reino comercial situado nos atuais territórios da Etiópia e Eritreia adotou o cristianismo no século IV sob o reinado de Ezana?",
+    "option_a": "Reino de Aksum",
+    "option_b": "Reino de Méroe",
+    "option_c": "Reino de Benin",
+    "option_d": "Reino de Mutapa",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual antiga cultura mesoamericana do Golfo do México (c. 1200–400 a.C.) é célebre pelas esculturas de cabeças colossais de pedra?",
+    "option_a": "Zapoteca",
+    "option_b": "Olmeca",
+    "option_c": "Tolteca",
+    "option_d": "Teotihuacana",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual civilização pré-incaica da costa sul do Peru criou enormes geoglifos no deserto e um avançado sistema de aquedutos subterrâneos?",
+    "option_a": "Moche",
+    "option_b": "Chavín",
+    "option_c": "Nazca",
+    "option_d": "Tiwanaku",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual tratado assinado em 421 a.C. estabeleceu uma trégua temporária de dez anos durante a Guerra do Peloponeso?",
+    "option_a": "Paz de Antálcidas",
+    "option_b": "Paz de Cálias",
+    "option_c": "Paz de Filócrates",
+    "option_d": "Paz de Nícias",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual estadista ateniense promoveu por volta de 508 a.C. reformas que reorganizaram os cidadãos por demos territoriais e instituíram o ostracismo?",
+    "option_a": "Clístenes",
+    "option_b": "Drácon",
+    "option_c": "Pisístrato",
+    "option_d": "Alcibíades",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual monumental inscrição trilíngue gravada por ordem do rei persa Dario I foi decisiva para a decifração moderna da escrita cuneiforme?",
+    "option_a": "Estela de Hamurabi",
+    "option_b": "Inscrição de Behistun",
+    "option_c": "Obelisco Negro de Salmanasar",
+    "option_d": "Prisma de Senaqueribe",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual estudioso francês decifrou os hieróglifos egípcios em 1822 a partir da análise comparativa da Pedra de Roseta?",
+    "option_a": "Howard Carter",
+    "option_b": "Thomas Young",
+    "option_c": "Jean-François Champollion",
+    "option_d": "Flinders Petrie",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Entre o Egito de Ramsés II e qual império antigo foi travada a Batalha de Kadesh (c. 1274 a.C.), seguida pelo mais antigo tratado de paz preservado em texto completo?",
+    "option_a": "Império Assírio",
+    "option_b": "Império Babilônico",
+    "option_c": "Império Elamita",
+    "option_d": "Império Hitita",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual reino da Núbia conquistou o Egito no século VIII a.C. sob o comando de Piye, governando como a 25ª dinastia faraônica?",
+    "option_a": "Reino de Kush",
+    "option_b": "Reino de Punt",
+    "option_c": "Reino de Mitani",
+    "option_d": "Reino de Urartu",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual artefato cuneiforme de 539 a.C. registra a entrada de Ciro, o Grande, na Babilônia e a restauração de cultos e povos deslocados?",
+    "option_a": "Tabuleta de Vênus de Ammisaduqa",
+    "option_b": "Cilindro de Ciro",
+    "option_c": "Estela de Merneptá",
+    "option_d": "Estela dos Abutres",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual conjunto de leis sumérias elaborado por volta de 2100 a.C. é o código jurídico escrito mais antigo conhecido até hoje, anterior ao de Hamurabi?",
+    "option_a": "Leis de Eshnunna",
+    "option_b": "Código de Lipit-Ishtar",
+    "option_c": "Código de Ur-Nammu",
+    "option_d": "Édito de Ammisaduqa",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Como se chamava a poderosa confederação comercial de cidades do norte da Alemanha e do Mar Báltico que dominou o comércio marítimo europeu na Baixa Idade Média?",
+    "option_a": "Liga Lombarda",
+    "option_b": "Liga da Suábia",
+    "option_c": "Confederação Helvética",
+    "option_d": "Liga Hanseática",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual crise da Igreja Católica (1378–1417), marcada pela existência simultânea de papas rivais em Roma e Avignon, foi encerrada no Concílio de Constança?",
+    "option_a": "Grande Cisma do Ocidente",
+    "option_b": "Cisma Fócio",
+    "option_c": "Cativeiro de Babilônia de Pisa",
+    "option_d": "Controvérsia Iconoclasta",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual guerra civil chinesa do século XIX (1850–1864), liderada por Hong Xiuquan contra a Dinastia Qing, figura entre os conflitos mais mortíferos da história?",
+    "option_a": "Revolta dos Turbantes Vermelhos",
+    "option_b": "Rebelião Taiping",
+    "option_c": "Rebelião Dungan",
+    "option_d": "Revolta de An Lushan",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Quais duas repúblicas fundadas por colonos de origem neerlandesa enfrentaram o Império Britânico na Segunda Guerra dos Bôeres (1899–1902)?",
+    "option_a": "Colônia do Cabo e Natal",
+    "option_b": "Rodésia do Sul e Bechuanalândia",
+    "option_c": "República Sul-Africana (Transvaal) e Estado Livre de Orange",
+    "option_d": "Sudoeste Africano e Basutolândia",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Em qual batalha de 1896 o exército etíope do imperador Menelik II derrotou a Itália, garantindo a independência da Etiópia durante a partilha da África?",
+    "option_a": "Batalha de Omdurman",
+    "option_b": "Batalha de Isandlwana",
+    "option_c": "Batalha de Mai Ceu",
+    "option_d": "Batalha de Adwa",
+    "correct_option": "D"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Quais dois países sul-americanos travaram a Guerra do Chaco entre 1932 e 1935 pela posse da região do Chaco Boreal?",
+    "option_a": "Bolívia e Paraguai",
+    "option_b": "Peru e Equador",
+    "option_c": "Chile e Bolívia",
+    "option_d": "Colômbia e Peru",
+    "correct_option": "A"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual acordo assinado em abril de 1922 restabeleceu relações diplomáticas e cooperação econômica entre a Alemanha de Weimar e a Rússia Soviética?",
+    "option_a": "Tratado de Riga",
+    "option_b": "Tratado de Rapallo",
+    "option_c": "Pacto de Berlim",
+    "option_d": "Tratado de Lausanne",
+    "correct_option": "B"
+  }
+]
