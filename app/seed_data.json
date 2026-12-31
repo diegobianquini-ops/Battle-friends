@@ -1,0 +1,182 @@
+[
+  {
+    "category": "Ciências",
+    "difficulty": 1,
+    "prompt": "Qual é a fórmula química da água?",
+    "option_a": "H2O",
+    "option_b": "CO2",
+    "option_c": "O2",
+    "option_d": "NaCl",
+    "correct_option": "A"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 2,
+    "prompt": "Qual planeta do Sistema Solar possui mais luas confirmadas atualmente?",
+    "option_a": "Júpiter",
+    "option_b": "Saturno",
+    "option_c": "Urano",
+    "option_d": "Netuno",
+    "correct_option": "B"
+  },
+  {
+    "category": "Ciências",
+    "difficulty": 3,
+    "prompt": "Qual partícula subatômica confere massa às demais partículas elementares no Modelo Padrão?",
+    "option_a": "Neutrino do múon",
+    "option_b": "Glúon",
+    "option_c": "Bóson de Higgs",
+    "option_d": "Pósitron",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 1,
+    "prompt": "Em que ano o Brasil declarou sua independência de Portugal?",
+    "option_a": "1808",
+    "option_b": "1822",
+    "option_c": "1889",
+    "option_d": "1500",
+    "correct_option": "B"
+  },
+  {
+    "category": "História",
+    "difficulty": 2,
+    "prompt": "Qual civilização antiga construiu a cidade de Machu Picchu?",
+    "option_a": "Asteca",
+    "option_b": "Maia",
+    "option_c": "Inca",
+    "option_d": "Olmeca",
+    "correct_option": "C"
+  },
+  {
+    "category": "História",
+    "difficulty": 3,
+    "prompt": "Qual tratado de 1648 encerrou a Guerra dos Trinta Anos na Europa?",
+    "option_a": "Tratado de Utrecht",
+    "option_b": "Paz de Vestfália",
+    "option_c": "Tratado de Tordesilhas",
+    "option_d": "Congresso de Viena",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do bruxo protagonista da saga escrita por J. K. Rowling?",
+    "option_a": "Frodo Bolseiro",
+    "option_b": "Percy Jackson",
+    "option_c": "Harry Potter",
+    "option_d": "Luke Skywalker",
+    "correct_option": "C"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 2,
+    "prompt": "Qual filme sul-coreano venceu o Oscar de Melhor Filme em 2020?",
+    "option_a": "Oldboy",
+    "option_b": "Parasita",
+    "option_c": "Invasão Zumbi",
+    "option_d": "Memórias de um Assassino",
+    "correct_option": "B"
+  },
+  {
+    "category": "Cinema & Séries",
+    "difficulty": 3,
+    "prompt": "Quem dirigiu o clássico de ficção científica '2001: Uma Odisseia no Espaço'?",
+    "option_a": "Ridley Scott",
+    "option_b": "Steven Spielberg",
+    "option_c": "Stanley Kubrick",
+    "option_d": "Andrei Tarkovsky",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 1,
+    "prompt": "Quantos jogadores de cada time entram em campo no início de uma partida de futebol?",
+    "option_a": "9",
+    "option_b": "10",
+    "option_c": "11",
+    "option_d": "12",
+    "correct_option": "C"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 2,
+    "prompt": "Em qual país foram realizados os Jogos Olímpicos de Verão de 2016?",
+    "option_a": "Japão",
+    "option_b": "Brasil",
+    "option_c": "Reino Unido",
+    "option_d": "França",
+    "correct_option": "B"
+  },
+  {
+    "category": "Esportes",
+    "difficulty": 3,
+    "prompt": "Qual tenista masculino detém o recorde de mais títulos de simples em Roland Garros?",
+    "option_a": "Roger Federer",
+    "option_b": "Novak Djokovic",
+    "option_c": "Björn Borg",
+    "option_d": "Rafael Nadal",
+    "correct_option": "D"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 1,
+    "prompt": "Qual é a capital do Brasil?",
+    "option_a": "Rio de Janeiro",
+    "option_b": "São Paulo",
+    "option_c": "Brasília",
+    "option_d": "Salvador",
+    "correct_option": "C"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 2,
+    "prompt": "Qual é o maior deserto quente do mundo?",
+    "option_a": "Deserto de Gobi",
+    "option_b": "Deserto do Saara",
+    "option_c": "Deserto da Arábia",
+    "option_d": "Deserto do Atacama",
+    "correct_option": "B"
+  },
+  {
+    "category": "Geografia",
+    "difficulty": 3,
+    "prompt": "Qual é o único país que faz fronteira com o Brasil mas não faz parte da América do Sul como país soberano?",
+    "option_a": "Suriname",
+    "option_b": "Guiana",
+    "option_c": "Guiana Francesa",
+    "option_d": "Trinidad e Tobago",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 1,
+    "prompt": "O que significa a sigla 'HTML'?",
+    "option_a": "HyperText Markup Language",
+    "option_b": "High Tech Machine Learning",
+    "option_c": "Hyperlink Transfer Mode Line",
+    "option_d": "Home Tool Management Language",
+    "correct_option": "A"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 2,
+    "prompt": "Qual protocolo é usado para comunicação bidirecional em tempo real sobre uma única conexão TCP na web?",
+    "option_a": "FTP",
+    "option_b": "SMTP",
+    "option_c": "WebSocket",
+    "option_d": "SNMP",
+    "correct_option": "C"
+  },
+  {
+    "category": "Tecnologia",
+    "difficulty": 3,
+    "prompt": "Qual algoritmo de consenso foi proposto por Leslie Lamport em 1989 e popularizado no paper 'The Part-Time Parliament'?",
+    "option_a": "Raft",
+    "option_b": "Paxos",
+    "option_c": "PBFT",
+    "option_d": "Chandy-Lamport",
+    "correct_option": "B"
+  }
+]
