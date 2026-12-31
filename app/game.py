@@ -1,0 +1,370 @@
+from dataclasses import dataclass, field
+import random
+import secrets
+import string
+from typing import Any, Callable
+
+
+class GameError(ValueError):
+    """Raised when a player attempts an invalid or out-of-turn action."""
+
+
+MAX_PLAYERS = 12
+MIN_PLAYERS = 2
+MIN_TARGET = 2
+MAX_TARGET = 20
+MAX_DARE_LEN = 280
+
+
+def calc_difficulty(score: int, target_score: int) -> int:
+    """Level 3 only enters on the final point; Level 2 from half target upward; Level 1 below."""
+    if score >= target_score - 1:
+        return 3
+    if score >= target_score // 2:
+        return 2
+    return 1
+
+
+@dataclass
+class Player:
+    id: int
+    username: str
+    avatar_config: dict[str, Any] = field(default_factory=dict)
+    score: int = 0
+    connected: bool = True
+    finished: bool = False
+
+
+class Room:
+    def __init__(self, code: str, host_user: dict[str, Any], target_score: int = 5):
+        if target_score < MIN_TARGET or target_score > MAX_TARGET:
+            raise GameError(f"Pontuação-alvo deve estar entre {MIN_TARGET} e {MAX_TARGET}")
+        self.code = code
+        self.target_score = target_score
+        self.host_id: int = host_user["id"]
+        self.state: str = "LOBBY"
+        self.players: list[Player] = [
+            Player(
+                id=host_user["id"],
+                username=host_user["username"],
+                avatar_config=host_user.get("avatar_config") or {},
+            )
+        ]
+        self.placements: list[int] = []
+        self.used_question_ids: set[int] = set()
+        self.responder_id: int | None = None
+        self.spinner_id: int | None = None
+        self.current_category: dict[str, Any] | None = None
+        self.current_question: dict[str, Any] | None = None
+        self.last_selected_option: str | None = None
+        self.current_dare: str | None = None
+        self.round_number: int = 0
+
+    def _get_player(self, user_id: int) -> Player | None:
+        return next((p for p in self.players if p.id == user_id), None)
+
+    def _eligible_players(self) -> list[Player]:
+        return [p for p in self.players if not p.finished]
+
+    def _next_eligible_after(self, user_id: int | None) -> Player | None:
+        eligible = self._eligible_players()
+        if not eligible:
+            return None
+        if user_id is None:
+            return eligible[0]
+        ids = [p.id for p in self.players]
+        if user_id not in ids:
+            return eligible[0]
+        start = ids.index(user_id)
+        for offset in range(1, len(self.players) + 1):
+            cand = self.players[(start + offset) % len(self.players)]
+            if not cand.finished:
+                return cand
+        return None
+
+    def _setup_turn_for(self, responder: Player) -> None:
+        self.responder_id = responder.id
+        spinner = self._next_eligible_after(responder.id)
+        self.spinner_id = spinner.id if spinner and spinner.id != responder.id else None
+        self.current_category = None
+        self.current_question = None
+        self.last_selected_option = None
+        self.current_dare = None
+        self.round_number += 1
+        self.state = "SPINNING_CATEGORY"
+
+    def _check_finish(self) -> bool:
+        remaining = self._eligible_players()
+        if len(remaining) <= 1:
+            for p in remaining:
+                p.finished = True
+                if p.id not in self.placements:
+                    self.placements.append(p.id)
+            self.responder_id = None
+            self.spinner_id = None
+            self.state = "FINISHED"
+            return True
+        return False
+
+    def join(self, user: dict[str, Any]) -> None:
+        existing = self._get_player(user["id"])
+        if existing:
+            existing.connected = True
+            existing.username = user["username"]
+            existing.avatar_config = user.get("avatar_config") or {}
+            return
+        if self.state != "LOBBY":
+            raise GameError("Partida já iniciada")
+        if len(self.players) >= MAX_PLAYERS:
+            raise GameError(f"Sala lotada (máximo {MAX_PLAYERS} jogadores)")
+        self.players.append(
+            Player(
+                id=user["id"],
+                username=user["username"],
+                avatar_config=user.get("avatar_config") or {},
+            )
+        )
+
+    def leave(self, user_id: int) -> None:
+        player = self._get_player(user_id)
+        if not player:
+            return
+        if self.state == "LOBBY":
+            self.players = [p for p in self.players if p.id != user_id]
+        else:
+            player.connected = False
+
+        if self.host_id == user_id and self.players:
+            next_host = next((p for p in self.players if p.connected), self.players[0])
+            self.host_id = next_host.id
+
+    def start_match(self, actor_id: int, rng: random.Random | None = None) -> None:
+        if actor_id != self.host_id:
+            raise GameError("Apenas o criador da sala pode iniciar a partida")
+        if self.state != "LOBBY":
+            raise GameError("A partida já foi iniciada")
+        if len(self.players) < MIN_PLAYERS:
+            raise GameError(f"É necessário pelo menos {MIN_PLAYERS} jogadores")
+
+        r = rng or random
+        r.shuffle(self.players)
+        self.placements = []
+        self.used_question_ids = set()
+        self.round_number = 0
+        for p in self.players:
+            p.score = 0
+            p.finished = False
+        self.state = "ORDER_DRAW"
+
+    def begin_turn(self) -> None:
+        if self.state != "ORDER_DRAW":
+            raise GameError("Sorteio inicial não está ativo")
+        if not self._check_finish():
+            self._setup_turn_for(self._eligible_players()[0])
+
+    def spin_category(
+        self,
+        actor_id: int,
+        categories: list[dict[str, Any]],
+        pick_question_fn: Callable[[int, int, set[int]], dict[str, Any] | None],
+        rng: random.Random | None = None,
+    ) -> dict[str, Any]:
+        if self.state != "SPINNING_CATEGORY":
+            raise GameError("Não é momento de girar a roleta")
+        if actor_id != self.spinner_id:
+            raise GameError("Apenas o oponente da rodada pode girar a roleta")
+        if not categories:
+            raise GameError("Nenhuma categoria ativa cadastrada")
+
+        responder = self._get_player(self.responder_id)
+        if not responder:
+            raise GameError("Jogador ativo não encontrado")
+
+        r = rng or random
+        cat = r.choice(categories)
+        difficulty = calc_difficulty(responder.score, self.target_score)
+        question = pick_question_fn(cat["id"], difficulty, self.used_question_ids)
+        if not question:
+            raise GameError(f"Sem perguntas disponíveis na categoria {cat['name']}")
+
+        self.current_category = {"id": cat["id"], "name": cat["name"]}
+        self.current_question = dict(question)
+        self.used_question_ids.add(question["id"])
+        self.last_selected_option = None
+        self.state = "ANSWERING"
+        return self.current_question
+
+    def submit_answer(self, actor_id: int, option: str) -> dict[str, Any]:
+        if self.state != "ANSWERING":
+            raise GameError("Nenhuma pergunta ativa para responder")
+        if actor_id != self.responder_id:
+            raise GameError("Apenas o jogador da vez pode responder")
+        opt = option.strip().upper()
+        if opt not in ("A", "B", "C", "D"):
+            raise GameError("Alternativa inválida")
+
+        responder = self._get_player(self.responder_id)
+        correct_opt = self.current_question["correct_option"].upper()
+        self.last_selected_option = opt
+        is_correct = opt == correct_opt
+
+        if is_correct:
+            responder.score += 1
+            if responder.score >= self.target_score:
+                responder.finished = True
+                self.placements.append(responder.id)
+                if self._check_finish():
+                    return {"correct": True, "correct_option": correct_opt, "finished_match": True}
+            self.state = "RESULT_CORRECT"
+            return {"correct": True, "correct_option": correct_opt, "finished_match": False}
+
+        self.state = "DARE_INPUT"
+        return {"correct": False, "correct_option": correct_opt, "finished_match": False}
+
+    def advance_after_correct(self, actor_id: int) -> None:
+        if self.state != "RESULT_CORRECT":
+            raise GameError("Aguardando conclusão da rodada")
+        if actor_id not in (self.host_id, self.responder_id):
+            raise GameError("Sem permissão para avançar a rodada")
+        if self._check_finish():
+            return
+        nxt = self._next_eligible_after(self.responder_id)
+        if nxt:
+            self._setup_turn_for(nxt)
+
+    def submit_dare(self, actor_id: int, text: str) -> None:
+        if self.state != "DARE_INPUT":
+            raise GameError("Não é momento de enviar prenda")
+        if actor_id != self.spinner_id:
+            raise GameError("Apenas o oponente que girou a roleta escolhe a prenda")
+        cleaned = text.strip()
+        if not cleaned:
+            raise GameError("Digite a prenda antes de enviar")
+        if len(cleaned) > MAX_DARE_LEN:
+            raise GameError(f"A prenda deve ter no máximo {MAX_DARE_LEN} caracteres")
+        self.current_dare = cleaned
+        self.state = "DARE_DISPLAY"
+
+    def confirm_dare(self, actor_id: int) -> None:
+        if self.state != "DARE_DISPLAY":
+            raise GameError("Nenhuma prenda em exibição")
+        if actor_id not in (self.spinner_id, self.host_id):
+            raise GameError("Apenas o oponente ou o criador pode confirmar a prenda")
+        if self._check_finish():
+            return
+        nxt = self._next_eligible_after(self.responder_id)
+        if nxt:
+            self._setup_turn_for(nxt)
+
+    def skip_or_remove_player(self, actor_id: int, target_user_id: int, remove: bool = False) -> None:
+        if actor_id != self.host_id:
+            raise GameError("Apenas o criador da sala pode pular ou remover jogadores")
+        target = self._get_player(target_user_id)
+        if not target:
+            raise GameError("Jogador não encontrado na sala")
+
+        was_turn_participant = target_user_id in (self.responder_id, self.spinner_id)
+        prev_responder = self.responder_id
+
+        if remove:
+            self.players = [p for p in self.players if p.id != target_user_id]
+            if self.host_id == target_user_id and self.players:
+                self.host_id = self.players[0].id
+
+        if self.state == "LOBBY":
+            return
+        if self._check_finish():
+            return
+
+        if was_turn_participant or not remove:
+            anchor = target_user_id if not remove else prev_responder
+            nxt = self._next_eligible_after(anchor)
+            if nxt:
+                self._setup_turn_for(nxt)
+
+    def restart_to_lobby(self, actor_id: int) -> None:
+        if actor_id != self.host_id:
+            raise GameError("Apenas o criador da sala pode reiniciar")
+        if self.state != "FINISHED":
+            raise GameError("A partida ainda não terminou")
+        self.state = "LOBBY"
+        self.placements = []
+        self.used_question_ids = set()
+        self.responder_id = None
+        self.spinner_id = None
+        self.current_category = None
+        self.current_question = None
+        self.last_selected_option = None
+        self.current_dare = None
+        self.round_number = 0
+        for p in self.players:
+            p.score = 0
+            p.finished = False
+
+    def snapshot(self) -> dict[str, Any]:
+        q_view = None
+        if self.current_question:
+            q_view = {
+                "id": self.current_question["id"],
+                "difficulty": self.current_question["difficulty"],
+                "prompt": self.current_question["prompt"],
+                "option_a": self.current_question["option_a"],
+                "option_b": self.current_question["option_b"],
+                "option_c": self.current_question["option_c"],
+                "option_d": self.current_question["option_d"],
+            }
+            if self.state != "ANSWERING":
+                q_view["correct_option"] = self.current_question["correct_option"]
+
+        return {
+            "code": self.code,
+            "state": self.state,
+            "host_id": self.host_id,
+            "target_score": self.target_score,
+            "round_number": self.round_number,
+            "responder_id": self.responder_id,
+            "spinner_id": self.spinner_id,
+            "current_category": self.current_category,
+            "current_question": q_view,
+            "last_selected_option": self.last_selected_option,
+            "current_dare": self.current_dare,
+            "placements": list(self.placements),
+            "players": [
+                {
+                    "id": p.id,
+                    "username": p.username,
+                    "avatar_config": p.avatar_config,
+                    "score": p.score,
+                    "connected": p.connected,
+                    "finished": p.finished,
+                }
+                for p in self.players
+            ],
+        }
+
+
+class RoomManager:
+    def __init__(self) -> None:
+        self._rooms: dict[str, Room] = {}
+
+    def _new_code(self) -> str:
+        alphabet = string.ascii_uppercase + string.digits
+        for _ in range(50):
+            code = "".join(secrets.choice(alphabet) for _ in range(5))
+            if code not in self._rooms:
+                return code
+        raise RuntimeError("Não foi possível gerar código de sala único")
+
+    def create_room(self, host_user: dict[str, Any], target_score: int = 5) -> Room:
+        code = self._new_code()
+        room = Room(code=code, host_user=host_user, target_score=target_score)
+        self._rooms[code] = room
+        return room
+
+    def get(self, code: str) -> Room | None:
+        return self._rooms.get(code.strip().upper())
+
+    def delete_if_empty(self, code: str) -> None:
+        room = self._rooms.get(code)
+        if room and not room.players:
+            del self._rooms[code]

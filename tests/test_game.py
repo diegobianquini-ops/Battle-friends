@@ -1,0 +1,222 @@
+import random
+import pytest
+
+from app.game import GameError, RoomManager, calc_difficulty
+
+
+def _user(uid: int, name: str | None = None) -> dict:
+    return {"id": uid, "username": name or f"User{uid}", "avatar_config": {}}
+
+
+def _make_picker(questions: list[dict]):
+    def pick(category_id: int, difficulty: int, exclude_ids: set[int]) -> dict | None:
+        for q in questions:
+            if q["category_id"] == category_id and q["difficulty"] == difficulty and q["id"] not in exclude_ids:
+                return q
+        for q in questions:
+            if q["category_id"] == category_id and q["id"] not in exclude_ids:
+                return q
+        for q in questions:
+            if q["category_id"] == category_id:
+                return q
+        return None
+
+    return pick
+
+
+CATEGORIES = [{"id": 1, "name": "Ciências"}, {"id": 2, "name": "História"}]
+
+QUESTIONS = [
+    {"id": 101, "category_id": 1, "difficulty": 1, "prompt": "Q1", "option_a": "A", "option_b": "B", "option_c": "C", "option_d": "D", "correct_option": "A"},
+    {"id": 102, "category_id": 1, "difficulty": 2, "prompt": "Q2", "option_a": "A", "option_b": "B", "option_c": "C", "option_d": "D", "correct_option": "B"},
+    {"id": 103, "category_id": 1, "difficulty": 3, "prompt": "Q3", "option_a": "A", "option_b": "B", "option_c": "C", "option_d": "D", "correct_option": "C"},
+    {"id": 201, "category_id": 2, "difficulty": 1, "prompt": "H1", "option_a": "A", "option_b": "B", "option_c": "C", "option_d": "D", "correct_option": "D"},
+    {"id": 202, "category_id": 2, "difficulty": 2, "prompt": "H2", "option_a": "A", "option_b": "B", "option_c": "C", "option_d": "D", "correct_option": "A"},
+    {"id": 203, "category_id": 2, "difficulty": 3, "prompt": "H3", "option_a": "A", "option_b": "B", "option_c": "C", "option_d": "D", "correct_option": "B"},
+]
+
+
+def test_calc_difficulty_levels():
+    # target 5: 0,1 -> 1; 2,3 -> 2; 4 -> 3
+    assert [calc_difficulty(s, 5) for s in range(5)] == [1, 1, 2, 2, 3]
+    # target 2: 0 -> 1; 1 -> 3 (level 3 enters on last point)
+    assert [calc_difficulty(s, 2) for s in range(2)] == [1, 3]
+    # target 3: 0 -> 1; 1 -> 2; 2 -> 3
+    assert [calc_difficulty(s, 3) for s in range(3)] == [1, 2, 3]
+
+
+def test_full_match_flow_scoring_podium_and_auto_last_place():
+    mgr = RoomManager()
+    room = mgr.create_room(_user(1, "Alice"), target_score=2)
+    room.join(_user(2, "Bruno"))
+    room.join(_user(3, "Carla"))
+
+    rng = random.Random(0)
+    room.start_match(actor_id=1, rng=rng)
+    assert room.state == "ORDER_DRAW"
+    room.begin_turn()
+    assert room.state == "SPINNING_CATEGORY"
+
+    picker = _make_picker(QUESTIONS)
+    order = [p["id"] for p in room.snapshot()["players"]]
+    assert len(order) == 3
+
+    # Play rounds until FINISHED: first responder always answers right, others alternate
+    # With 3 players and target_score=2, when 2 players hit 2 pts, the 3rd auto-places last.
+    steps = 0
+    while room.state != "FINISHED" and steps < 20:
+        steps += 1
+        snap = room.snapshot()
+        responder_id = snap["responder_id"]
+        spinner_id = snap["spinner_id"]
+        assert responder_id != spinner_id
+
+        q = room.spin_category(spinner_id, CATEGORIES, picker, rng=rng)
+        assert room.state == "ANSWERING"
+        # Snapshot must hide correct_option during ANSWERING
+        assert "correct_option" not in room.snapshot()["current_question"]
+
+        res = room.submit_answer(responder_id, q["correct_option"])
+        assert res["correct"] is True
+        if room.state == "RESULT_CORRECT":
+            room.advance_after_correct(actor_id=responder_id)
+
+    assert room.state == "FINISHED"
+    final_snap = room.snapshot()
+    assert len(final_snap["placements"]) == 3
+    # First 2 reached target_score=2; 3rd auto-placed last
+    scores = {p["id"]: p["score"] for p in final_snap["players"]}
+    assert scores[final_snap["placements"][0]] == 2
+    assert scores[final_snap["placements"][1]] == 2
+    assert scores[final_snap["placements"][2]] < 2
+
+
+def test_wrong_answer_dare_flow_and_validation():
+    mgr = RoomManager()
+    room = mgr.create_room(_user(1, "A"), target_score=3)
+    room.join(_user(2, "B"))
+    room.start_match(actor_id=1, rng=random.Random(1))
+    room.begin_turn()
+
+    snap = room.snapshot()
+    responder_id = snap["responder_id"]
+    spinner_id = snap["spinner_id"]
+
+    q = room.spin_category(spinner_id, CATEGORIES, _make_picker(QUESTIONS), rng=random.Random(1))
+    wrong = "B" if q["correct_option"] != "B" else "A"
+    res = room.submit_answer(responder_id, wrong)
+    assert res["correct"] is False
+    assert room.state == "DARE_INPUT"
+    assert room.snapshot()["current_question"]["correct_option"] == q["correct_option"]
+
+    # Empty or >280 chars dare rejected
+    with pytest.raises(GameError):
+        room.submit_dare(spinner_id, "   ")
+    with pytest.raises(GameError):
+        room.submit_dare(spinner_id, "x" * 281)
+    # Responder cannot submit own dare
+    with pytest.raises(GameError):
+        room.submit_dare(responder_id, "Imite um pato")
+
+    room.submit_dare(spinner_id, "Imite um pato por 10 segundos")
+    assert room.state == "DARE_DISPLAY"
+    assert room.snapshot()["current_dare"] == "Imite um pato por 10 segundos"
+
+    room.confirm_dare(spinner_id)
+    assert room.state == "SPINNING_CATEGORY"
+    assert room.snapshot()["responder_id"] == spinner_id
+
+
+def test_out_of_turn_and_duplicate_actions_rejected():
+    mgr = RoomManager()
+    room = mgr.create_room(_user(1, "A"), target_score=3)
+    room.join(_user(2, "B"))
+    room.start_match(actor_id=1, rng=random.Random(2))
+    room.begin_turn()
+
+    snap = room.snapshot()
+    responder_id = snap["responder_id"]
+    spinner_id = snap["spinner_id"]
+
+    with pytest.raises(GameError):
+        room.spin_category(responder_id, CATEGORIES, _make_picker(QUESTIONS))
+
+    q = room.spin_category(spinner_id, CATEGORIES, _make_picker(QUESTIONS), rng=random.Random(2))
+
+    # Duplicate spin rejected
+    with pytest.raises(GameError):
+        room.spin_category(spinner_id, CATEGORIES, _make_picker(QUESTIONS))
+
+    # Non-responder cannot answer
+    with pytest.raises(GameError):
+        room.submit_answer(spinner_id, q["correct_option"])
+
+    # Invalid option rejected
+    with pytest.raises(GameError):
+        room.submit_answer(responder_id, "Z")
+
+    room.submit_answer(responder_id, q["correct_option"])
+    # Duplicate answer rejected
+    with pytest.raises(GameError):
+        room.submit_answer(responder_id, q["correct_option"])
+
+
+def test_question_exhaustion_fallback():
+    only_one = [QUESTIONS[0]]
+    one_cat = [CATEGORIES[0]]
+    mgr = RoomManager()
+    room = mgr.create_room(_user(1, "A"), target_score=3)
+    room.join(_user(2, "B"))
+    room.start_match(actor_id=1, rng=random.Random(3))
+    room.begin_turn()
+
+    # Ask 2 rounds using only 1 available question -> fallback reuses it cleanly
+    for _ in range(2):
+        snap = room.snapshot()
+        q = room.spin_category(snap["spinner_id"], one_cat, _make_picker(only_one), rng=random.Random(3))
+        assert q["id"] == 101
+        room.submit_answer(snap["responder_id"], q["correct_option"])
+        if room.state == "RESULT_CORRECT":
+            room.advance_after_correct(actor_id=1)
+
+
+def test_host_skip_and_host_reassignment_on_leave():
+    mgr = RoomManager()
+    room = mgr.create_room(_user(1, "Host"), target_score=3)
+    room.join(_user(2, "P2"))
+    room.join(_user(3, "P3"))
+
+    # Host leaves in lobby -> P2 promoted to host
+    room.leave(1)
+    assert room.host_id == 2
+    assert len(room.players) == 2
+
+    room.join(_user(4, "P4"))
+    room.start_match(actor_id=2, rng=random.Random(4))
+    room.begin_turn()
+    stuck_id = room.snapshot()["responder_id"]
+
+    # Non-host cannot skip
+    other = next(p.id for p in room.players if p.id != room.host_id)
+    with pytest.raises(GameError):
+        room.skip_or_remove_player(actor_id=other, target_user_id=stuck_id)
+
+    # Host skips stuck responder -> turn advances cleanly
+    room.skip_or_remove_player(actor_id=room.host_id, target_user_id=stuck_id, remove=False)
+    assert room.state == "SPINNING_CATEGORY"
+    assert room.snapshot()["responder_id"] != stuck_id
+
+
+def test_lobby_max_12_players_and_target_bounds():
+    mgr = RoomManager()
+    with pytest.raises(GameError):
+        mgr.create_room(_user(1), target_score=1)
+    with pytest.raises(GameError):
+        mgr.create_room(_user(1), target_score=21)
+
+    room = mgr.create_room(_user(1), target_score=5)
+    for i in range(2, 13):
+        room.join(_user(i))
+    assert len(room.players) == 12
+    with pytest.raises(GameError):
+        room.join(_user(13))
