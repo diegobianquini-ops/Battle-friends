@@ -65,15 +65,33 @@
     };
   }
 
+  const LONG_HAIRS = new Set([2, 6, 7, 9, 10]);
+  const ARMS_OUTFITS = new Set([6, 7, 9]);
+
   function makeFunkoAvatarEl(avatarConfig, sizeClass = "funko-sm") {
     const cfg = normalizeAvatar(avatarConfig);
     const wrap = document.createElement("div");
     wrap.className = `funko-avatar ${sizeClass}`;
+    if (LONG_HAIRS.has(cfg.hair)) {
+      const backHair = document.createElement("img");
+      backHair.src = `/static/avatar/hair-${cfg.hair}.png`;
+      backHair.alt = "";
+      backHair.className = `funko-layer layer-hair-back layer-hair-${cfg.hair}`;
+      wrap.appendChild(backHair);
+    }
+    if (ARMS_OUTFITS.has(cfg.outfit)) {
+      const arms = document.createElement("img");
+      arms.src = `/static/avatar/base-${cfg.base}.png`;
+      arms.alt = "";
+      arms.className = `funko-layer layer-base-arms layer-base-${cfg.base}`;
+      wrap.appendChild(arms);
+    }
     ["base", "outfit", "eyes", "mouth", "hair"].forEach((part) => {
       const img = document.createElement("img");
       img.src = `/static/avatar/${part}-${cfg[part]}.png`;
       img.alt = "";
-      img.className = `funko-layer layer-${part} layer-${part}-${cfg[part]}`;
+      const extra = part === "hair" && LONG_HAIRS.has(cfg.hair) ? " layer-hair-front" : "";
+      img.className = `funko-layer layer-${part} layer-${part}-${cfg[part]}${extra}`;
       wrap.appendChild(img);
     });
     return wrap;

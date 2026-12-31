@@ -597,8 +597,15 @@ button.link-btn {
   pointer-events: none;
   user-select: none;
 }
-/* Head sits IN FRONT of outfit collar; naked torso clipped cleanly below chin so arms/legs never poke out */
-.funko-layer.layer-outfit   { z-index: 2; transform-origin: 50% 93%; }
+/* Layered z-order: back-hair (1) -> base-arms (2) -> outfit (3) -> base-head (4) -> eyes (5) -> mouth (6) -> front-hair (7) */
+.funko-layer.layer-hair-back { z-index: 1; }
+.funko-layer.layer-base-arms { z-index: 2; clip-path: inset(56% 0 21% 0); }
+.funko-layer.layer-base-arms.layer-base-2 { transform: scale(0.973); }
+.funko-layer.layer-base-arms.layer-base-3 { transform-origin: 50% 91.9%; transform: scale(1.19); clip-path: inset(56% 0 21% 0); }
+.funko-layer.layer-base-arms.layer-base-4 { transform: scale(0.95); }
+.funko-layer.layer-base-arms.layer-base-5 { transform: scale(0.956); }
+
+.funko-layer.layer-outfit   { z-index: 3; transform-origin: 50% 93%; }
 .funko-layer.layer-outfit-1 { transform: translateY(2%) scale(0.92); }
 .funko-layer.layer-outfit-2 { transform: translateY(-2.5%) scale(0.92); }
 .funko-layer.layer-outfit-3 { transform: translateY(2.5%) scale(0.92); }
@@ -608,12 +615,15 @@ button.link-btn {
 .funko-layer.layer-outfit-7 { transform: translateY(1%) scale(0.62); }
 .funko-layer.layer-outfit-8 { transform: translateY(1%) scale(0.71); }
 .funko-layer.layer-outfit-9 { transform: translateY(1%) scale(0.66); }
-.funko-layer.layer-outfit-10 { transform: translate(2.5%, 1%) scale(0.78); }
+.funko-layer.layer-outfit-10 { transform: translate(2%, 1%) scale(0.68); }
 
-.funko-layer.layer-base   { z-index: 3; clip-path: inset(0 0 42.5% 0); }
-.funko-layer.layer-base-3 { transform-origin: 50% 91.9%; transform: scale(1.145); clip-path: inset(0 0 42% 0); }
+.funko-layer.layer-base   { z-index: 4; clip-path: inset(0 0 42.5% 0); }
+.funko-layer.layer-base-2 { transform: scale(0.973); }
+.funko-layer.layer-base-3 { transform-origin: 50% 91.9%; transform: scale(1.19); clip-path: inset(0 0 42% 0); }
+.funko-layer.layer-base-4 { transform: scale(0.95); }
+.funko-layer.layer-base-5 { transform: scale(0.956); }
 
-.funko-layer.layer-eyes   { z-index: 4; }
+.funko-layer.layer-eyes   { z-index: 5; }
 .funko-layer.layer-eyes-1 { transform: translateY(-8.8%) scale(0.50); }
 .funko-layer.layer-eyes-2 { transform: translateY(-7.4%) scale(0.50); }
 .funko-layer.layer-eyes-3 { transform: translateY(-8.5%) scale(0.58); }
@@ -623,7 +633,7 @@ button.link-btn {
 .funko-layer.layer-eyes-7 { transform: translateY(-11.1%) scale(0.66); }
 .funko-layer.layer-eyes-8 { transform: translateY(-12.9%) scale(0.65); }
 
-.funko-layer.layer-mouth   { z-index: 5; }
+.funko-layer.layer-mouth   { z-index: 6; }
 .funko-layer.layer-mouth-1 { transform: translateY(-5.1%) scale(0.66); }
 .funko-layer.layer-mouth-2 { transform: translateY(-2.1%) scale(0.40); }
 .funko-layer.layer-mouth-3 { transform: translateY(-5.8%) scale(0.43); }
@@ -633,7 +643,8 @@ button.link-btn {
 .funko-layer.layer-mouth-7 { transform: translateY(-2.3%) scale(0.40); }
 .funko-layer.layer-mouth-8 { transform: translateY(-1.7%) scale(0.52); }
 
-.funko-layer.layer-hair   { z-index: 6; }
+.funko-layer.layer-hair       { z-index: 7; }
+.funko-layer.layer-hair-front { clip-path: inset(0 0 46% 0); }
 .funko-layer.layer-hair-1 { transform: translateY(-6.5%) scale(1.16); }
 .funko-layer.layer-hair-2 { transform: translateY(-4%) scale(0.98); }
 .funko-layer.layer-hair-3 { transform: translateY(-6%) scale(0.96); }
