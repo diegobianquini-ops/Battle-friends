@@ -1,0 +1,158 @@
+from contextlib import asynccontextmanager
+from pathlib import Path
+from typing import Any
+
+from fastapi import Depends, FastAPI, HTTPException, WebSocket, WebSocketDisconnect
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel
+
+from app.admin import list_active_categories, pick_question_from_db, router as admin_router
+from app.auth import COOKIE_NAME, get_current_user, get_user_from_cookie, router as auth_router
+from app.db import get_conn, init_db, seed_if_empty
+from app.game import GameError, RoomManager
+
+STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
+
+rooms = RoomManager()
+connections: dict[str, dict[int, WebSocket]] = {}
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    with get_conn() as conn:
+        init_db(conn)
+        seed_if_empty(conn)
+    yield
+
+
+app = FastAPI(title="Battle Friends", lifespan=lifespan)
+app.include_router(auth_router)
+app.include_router(admin_router)
+app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
+
+
+@app.get("/health")
+def health() -> dict[str, str]:
+    return {"status": "ok"}
+
+
+@app.get("/")
+def index_page() -> FileResponse:
+    return FileResponse(STATIC_DIR / "index.html")
+
+
+@app.get("/admin")
+def admin_page() -> FileResponse:
+    return FileResponse(STATIC_DIR / "admin.html")
+
+
+class CreateRoomPayload(BaseModel):
+    target_score: int = 5
+
+
+@app.post("/api/rooms", status_code=201)
+def create_room(payload: CreateRoomPayload, user: dict[str, Any] = Depends(get_current_user)) -> dict[str, Any]:
+    try:
+        room = rooms.create_room(host_user=user, target_score=payload.target_score)
+    except GameError as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
+    return {"code": room.code, "target_score": room.target_score}
+
+
+@app.get("/api/rooms/{code}")
+def get_room_info(code: str, _: dict[str, Any] = Depends(get_current_user)) -> dict[str, Any]:
+    room = rooms.get(code)
+    if not room:
+        raise HTTPException(status_code=404, detail="Sala não encontrada")
+    return {"code": room.code, "state": room.state, "player_count": len(room.players)}
+
+
+async def _broadcast_snapshot(code: str) -> None:
+    room = rooms.get(code)
+    if not room:
+        return
+    payload = {"type": "snapshot", "room": room.snapshot()}
+    conns = list(connections.get(code, {}).items())
+    for uid, ws in conns:
+        try:
+            await ws.send_json(payload)
+        except Exception:
+            connections.get(code, {}).pop(uid, None)
+
+
+@app.websocket("/ws/rooms/{code}")
+async def room_ws(websocket: WebSocket, code: str) -> None:
+    user = get_user_from_cookie(websocket.cookies.get(COOKIE_NAME))
+    if not user:
+        await websocket.close(code=1008)
+        return
+
+    norm_code = code.strip().upper()
+    room = rooms.get(norm_code)
+    if not room:
+        await websocket.close(code=1008)
+        return
+
+    await websocket.accept()
+    try:
+        room.join(user)
+    except GameError as exc:
+        await websocket.send_json({"type": "error", "message": str(exc)})
+        await websocket.close(code=1008)
+        return
+
+    room_conns = connections.setdefault(norm_code, {})
+    room_conns[user["id"]] = websocket
+    await _broadcast_snapshot(norm_code)
+
+    try:
+        while True:
+            msg = await websocket.receive_json()
+            action = str(msg.get("action", "")).strip()
+            try:
+                if action == "start":
+                    room.start_match(actor_id=user["id"])
+                    await _broadcast_snapshot(norm_code)
+                    room.begin_turn()
+                    await _broadcast_snapshot(norm_code)
+                elif action == "spin":
+                    cats = list_active_categories()
+                    room.spin_category(user["id"], cats, pick_question_from_db)
+                    await _broadcast_snapshot(norm_code)
+                elif action == "answer":
+                    room.submit_answer(user["id"], str(msg.get("option", "")))
+                    await _broadcast_snapshot(norm_code)
+                elif action == "next":
+                    room.advance_after_correct(user["id"])
+                    await _broadcast_snapshot(norm_code)
+                elif action == "dare":
+                    room.submit_dare(user["id"], str(msg.get("text", "")))
+                    await _broadcast_snapshot(norm_code)
+                elif action == "confirm_dare":
+                    room.confirm_dare(user["id"])
+                    await _broadcast_snapshot(norm_code)
+                elif action == "skip_player":
+                    room.skip_or_remove_player(user["id"], int(msg.get("target_user_id", 0)), remove=False)
+                    await _broadcast_snapshot(norm_code)
+                elif action == "remove_player":
+                    room.skip_or_remove_player(user["id"], int(msg.get("target_user_id", 0)), remove=True)
+                    await _broadcast_snapshot(norm_code)
+                elif action == "restart":
+                    room.restart_to_lobby(user["id"])
+                    await _broadcast_snapshot(norm_code)
+                else:
+                    await websocket.send_json({"type": "error", "message": "Ação desconhecida"})
+            except GameError as exc:
+                await websocket.send_json({"type": "error", "message": str(exc)})
+            except (TypeError, ValueError):
+                await websocket.send_json({"type": "error", "message": "Parâmetros inválidos"})
+    except WebSocketDisconnect:
+        if connections.get(norm_code, {}).get(user["id"]) is websocket:
+            connections[norm_code].pop(user["id"], None)
+        room.leave(user["id"])
+        if room.players:
+            await _broadcast_snapshot(norm_code)
+        else:
+            rooms.delete_if_empty(norm_code)
+            connections.pop(norm_code, None)
