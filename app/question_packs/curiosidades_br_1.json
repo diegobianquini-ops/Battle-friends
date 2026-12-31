@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual doce brasileiro foi criado na década de 1940 usando leite condensado, manteiga e chocolate em pó?",
+    "option_a": "Beijinho",
+    "option_b": "Brigadeiro",
+    "option_c": "Quindim",
+    "option_d": "Cajuzinho",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é o ingrediente de base tradicional usado para dar liga e elasticidade ao pão de queijo mineiro?",
+    "option_a": "Polvilho",
+    "option_b": "Farinha de trigo",
+    "option_c": "Fubá",
+    "option_d": "Semolina",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual tipo de feijão é usado na receita clássica da feijoada brasileira?",
+    "option_a": "Feijão-azuqui",
+    "option_b": "Feijão-preto",
+    "option_c": "Feijão-branco",
+    "option_d": "Feijão-fradinho",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Em qual óleo típico da culinária baiana o acarajé é tradicionalmente frito?",
+    "option_a": "Azeite de dendê",
+    "option_b": "Banha de porco",
+    "option_c": "Azeite de oliva",
+    "option_d": "Óleo de coco",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual bebida alcoólica é a base tradicional da caipirinha brasileira?",
+    "option_a": "Tequila",
+    "option_b": "Cachaça",
+    "option_c": "Vodca",
+    "option_d": "Rum",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "De qual região do Brasil é nativo o açaí, fruto tradicionalmente consumido lá com farinha de mandioca e peixe?",
+    "option_a": "Região Sul",
+    "option_b": "Região Sudeste",
+    "option_c": "Região Centro-Oeste",
+    "option_d": "Região Norte",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "De qual raiz é extraída a goma usada para preparar a tapioca na frigideira?",
+    "option_a": "Inhame",
+    "option_b": "Beterraba",
+    "option_c": "Mandioca",
+    "option_d": "Batata-doce",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é o ingrediente principal da paçoca brasileira tradicional?",
+    "option_a": "Amendoim",
+    "option_b": "Castanha-de-caju",
+    "option_c": "Nozes",
+    "option_d": "Gergelim",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual prato tradicional brasileiro é um cozido de peixe ou frutos do mar muito famoso na Bahia e no Espírito Santo?",
+    "option_a": "Arroz carreteiro",
+    "option_b": "Barreado",
+    "option_c": "Moqueca",
+    "option_d": "Baião de dois",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual bebida quente é tradicionalmente preparada em uma cuia com erva-mate e sorvida por uma bomba no Sul do Brasil?",
+    "option_a": "Aluá",
+    "option_b": "Chimarrão",
+    "option_c": "Catuaba",
+    "option_d": "Quentão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual acompanhamento brasileiro muito popular em churrascos é feito com farinha de mandioca ou de milho torrada?",
+    "option_a": "Polenta",
+    "option_b": "Canjica",
+    "option_c": "Farofa",
+    "option_d": "Pirão",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual salgado brasileiro em formato de gota leva massa cozida em caldo e recheio clássico de frango desfiado?",
+    "option_a": "Croquete",
+    "option_b": "Empanada",
+    "option_c": "Pastel de Belém",
+    "option_d": "Coxinha",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual personagem do folclore brasileiro tem apenas uma perna, usa gorro vermelho e fuma cachimbo?",
+    "option_a": "Mapinguari",
+    "option_b": "Caipora",
+    "option_c": "Curupira",
+    "option_d": "Saci-Pererê",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual protetor das florestas brasileiras é conhecido por ter cabelos cor de fogo e os pés virados para trás?",
+    "option_a": "Saci-Pererê",
+    "option_b": "Boitatá",
+    "option_c": "Curupira",
+    "option_d": "Lobisomem",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual figura do folclore brasileiro é descrita como uma sereia de cabelos longos que vive nos rios amazônicos?",
+    "option_a": "Comadre Fulozinha",
+    "option_b": "Cuca",
+    "option_c": "Pisadeira",
+    "option_d": "Iara",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual ser do folclore brasileiro assume a forma de uma grande serpente de fogo para proteger os campos e matas?",
+    "option_a": "Mapinguari",
+    "option_b": "Boitatá",
+    "option_c": "Cabra Cabriola",
+    "option_d": "Corpo-Seco",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual bruxa do folclore brasileiro costuma ser representada com aparência de jacaré e ficou famosa na obra de Monteiro Lobato?",
+    "option_a": "Matinta Perera",
+    "option_b": "Mula sem cabeça",
+    "option_c": "Iara",
+    "option_d": "Cuca",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Segundo a lenda, qual criatura do folclore brasileiro galopa pelas estradas soltando fogo pelo pescoço?",
+    "option_a": "Mula sem cabeça",
+    "option_b": "Boitatá",
+    "option_c": "Boto-cor-de-rosa",
+    "option_d": "Negrinho do Pastoreio",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Na tradição amazônica, qual animal se transforma em um rapaz elegante vestido de branco para frequentar festas ribeirinhas?",
+    "option_a": "Jacaré-açu",
+    "option_b": "Pirarucu",
+    "option_c": "Boto-cor-de-rosa",
+    "option_d": "Peixe-boi",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Em que dia se comemora oficialmente o Dia do Folclore no Brasil?",
+    "option_a": "22 de agosto",
+    "option_b": "19 de abril",
+    "option_c": "31 de outubro",
+    "option_d": "15 de novembro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual celebração folclórica brasileira gira em torno da história da morte e ressurreição de um boi?",
+    "option_a": "Bumba meu boi",
+    "option_b": "Folia de Reis",
+    "option_c": "Cavalhada",
+    "option_d": "Marujada",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Na cultura gaúcha, a qual personagem folclórico as pessoas acendem uma vela para pedir ajuda ao procurar objetos perdidos?",
+    "option_a": "Romãozinho",
+    "option_b": "Curupira",
+    "option_c": "Boto",
+    "option_d": "Negrinho do Pastoreio",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Segundo a lenda indígena da vitória-régia, a jovem Naiá se transformou em planta aquática ao tentar alcançar qual astro refletido na água?",
+    "option_a": "O Cruzeiro do Sul",
+    "option_b": "O Sol",
+    "option_c": "O planeta Vênus",
+    "option_d": "A Lua",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual personagem folclórico brasileiro se transforma de humano em fera nas noites de lua cheia ou sexta-feira?",
+    "option_a": "Caipora",
+    "option_b": "Saci-Pererê",
+    "option_c": "Boitatá",
+    "option_d": "Lobisomem",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual interjeição é tradicionalmente associada ao falar de Minas Gerais para expressar espanto, dúvida ou surpresa?",
+    "option_a": "Oxente",
+    "option_b": "Tchê",
+    "option_c": "Uai",
+    "option_d": "Égua",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Em qual região do Brasil a expressão 'oxente' (ou 'oxe') é mais característica?",
+    "option_a": "Nordeste",
+    "option_b": "Sul",
+    "option_c": "Centro-Oeste",
+    "option_d": "Sudeste",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Em qual estado brasileiro as expressões 'bah' e 'tchê' são marcas clássicas da fala local?",
+    "option_a": "Goiás",
+    "option_b": "Rio Grande do Sul",
+    "option_c": "Pará",
+    "option_d": "Ceará",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Em Minas Gerais, qual palavra é usada popularmente para designar praticamente qualquer objeto, situação ou assunto?",
+    "option_a": "Negócio",
+    "option_b": "Bagulho",
+    "option_c": "Trem",
+    "option_d": "Bicho",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "No Sul do Brasil, o que significam as palavras regionais 'guri' e 'guria'?",
+    "option_a": "Avô e avó",
+    "option_b": "Amigo e inimigo",
+    "option_c": "Tio e tia",
+    "option_d": "Menino e menina",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual trio de nomes designa a mesma raiz comestível em diferentes regiões do Brasil?",
+    "option_a": "Batata, inhame e nabo",
+    "option_b": "Abóbora, chuchu e maxixe",
+    "option_c": "Cenoura, beterraba e rabanete",
+    "option_d": "Mandioca, aipim e macaxeira",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Os nomes 'mexerica', 'tangerina' e 'bergamota' referem-se no Brasil a qual fruta?",
+    "option_a": "Uma mesma fruta cítrica de gomos fáceis de descascar",
+    "option_b": "Espécies diferentes de maracujá",
+    "option_c": "Três variedades de goiaba",
+    "option_d": "Tipos distintos de melancia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Na fala nordestina, o que costuma significar o adjetivo 'arretado' quando usado como elogio?",
+    "option_a": "Atrasado ou lento",
+    "option_b": "Sem graça ou entediante",
+    "option_c": "Muito bom, incrível ou admirável",
+    "option_d": "Caro demais",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Na linguagem popular brasileira, chamar alguém de 'mão de vaca' ou 'pão-duro' significa que a pessoa é:",
+    "option_a": "Avarenta, que evita gastar dinheiro",
+    "option_b": "Desastrada com objetos frágeis",
+    "option_c": "Muito generosa e hospitaleira",
+    "option_d": "Madrugadora e trabalhadora",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "O que significa a expressão popular brasileira 'chutar o balde'?",
+    "option_a": "Economizar dinheiro para uma viagem",
+    "option_b": "Comemorar um gol no último minuto",
+    "option_c": "Começar uma faxina pesada",
+    "option_d": "Perder a paciência ou desistir de vez de algo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é o sentido da expressão brasileira 'tirar o cavalinho da chuva'?",
+    "option_a": "Desistir de uma expectativa ou pretensão que não vai acontecer",
+    "option_b": "Ajudar um vizinho em apuros",
+    "option_c": "Preparar-se para viajar imediatamente",
+    "option_d": "Trocar de emprego sem avisar",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual festa popular brasileira antecede tradicionalmente o início da Quaresma no calendário cristão?",
+    "option_a": "Folia de Reis",
+    "option_b": "Carnaval",
+    "option_c": "Círio de Nazaré",
+    "option_d": "Festa Junina",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Como é popularmente conhecido o Sambódromo onde desfilam as escolas de samba do Grupo Especial do Rio de Janeiro?",
+    "option_a": "Praça da Apoteose do Recife",
+    "option_b": "Marquês de Sapucaí",
+    "option_c": "Farol da Barra",
+    "option_d": "Anhembi",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Em qual capital brasileira desfila o tradicional bloco carnavalesco Galo da Madrugada?",
+    "option_a": "Recife",
+    "option_b": "Belo Horizonte",
+    "option_c": "Rio de Janeiro",
+    "option_d": "Salvador",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual cidade histórica de Pernambuco ficou famosa pelos desfiles de Bonecos Gigantes no Carnaval?",
+    "option_a": "Olinda",
+    "option_b": "Petrolina",
+    "option_c": "Caruaru",
+    "option_d": "Garanhuns",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual veículo equipado com potentes caixas de som é marca registrada do Carnaval de rua de Salvador?",
+    "option_a": "Trio elétrico",
+    "option_b": "Bonde acústico",
+    "option_c": "Barco de som",
+    "option_d": "Carreta junina",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Quais três santos católicos são homenageados nas tradicionais Festas Juninas do Brasil?",
+    "option_a": "São Francisco, São José e São Paulo",
+    "option_b": "São Jorge, São Sebastião e São Judas",
+    "option_c": "São Cosme, São Damião e São Benedito",
+    "option_d": "Santo Antônio, São João e São Pedro",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual dança coletiva típica das festas juninas tem casais guiados pelas ordens de um marcador?",
+    "option_a": "Frevo",
+    "option_b": "Quadrilha",
+    "option_c": "Samba de roda",
+    "option_d": "Carimbó",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Em qual cidade do Amazonas acontece o famoso Festival Folclórico que opõe os bois Caprichoso e Garantido?",
+    "option_a": "Parintins",
+    "option_b": "Tefé",
+    "option_c": "Tabatinga",
+    "option_d": "Itacoatiara",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Quais são as cores que identificam respectivamente os bois Caprichoso e Garantido no Festival de Parintins?",
+    "option_a": "Verde e amarelo",
+    "option_b": "Azul e vermelho",
+    "option_c": "Preto e dourado",
+    "option_d": "Roxo e laranja",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Em qual cidade de Santa Catarina é realizada a maior Oktoberfest do Brasil?",
+    "option_a": "Blumenau",
+    "option_b": "Joinville",
+    "option_c": "Florianópolis",
+    "option_d": "Chapecó",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual grandiosa procissão católica reúne milhões de fiéis todo mês de outubro em Belém, no Pará?",
+    "option_a": "Procissão do Fogaréu",
+    "option_b": "Romaria de Aparecida",
+    "option_c": "Lavagem do Bonfim",
+    "option_d": "Círio de Nazaré",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual ritmo e dança pernambucana tem como símbolo uma pequena sombrinha colorida equilibrada pelos passistas?",
+    "option_a": "Samba-enredo",
+    "option_b": "Xote",
+    "option_c": "Frevo",
+    "option_d": "Baião",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual animal muito comum em parques e margens de rios brasileiros é o maior roedor do mundo?",
+    "option_a": "Tamanduá-bandeira",
+    "option_b": "Capivara",
+    "option_c": "Cutia",
+    "option_d": "Paca",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é o maior felino encontrado naturalmente nas Américas?",
+    "option_a": "Jaguatirica",
+    "option_b": "Gato-maracajá",
+    "option_c": "Suçuarana",
+    "option_d": "Onça-pintada",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual árvore nativa da Mata Atlântica deu nome ao Brasil e é considerada a árvore símbolo nacional?",
+    "option_a": "Pau-brasil",
+    "option_b": "Araucária",
+    "option_c": "Ipê-roxo",
+    "option_d": "Seringueira",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual ave brasileira de plumagem azul vibrante é um dos maiores símbolos da conservação no Pantanal?",
+    "option_a": "Sabiá-laranjeira",
+    "option_b": "Quero-quero",
+    "option_c": "Uirapuru",
+    "option_d": "Arara-azul-grande",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual característica torna o tucano uma das aves mais fáceis de reconhecer na fauna brasileira?",
+    "option_a": "As penas noturnas camufladas como folhas",
+    "option_b": "As patas com membranas para mergulho",
+    "option_c": "O bico grande, leve e colorido",
+    "option_d": "A incapacidade de voar",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual pequeno primata brasileiro de pelagem alaranjada é nativo da Mata Atlântica do Rio de Janeiro?",
+    "option_a": "Uacari-branco",
+    "option_b": "Macaco-prego",
+    "option_c": "Guariba",
+    "option_d": "Mico-leão-dourado",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual famoso peixe da Amazônia está entre os maiores peixes de água doce com escamas do mundo?",
+    "option_a": "Tilápia",
+    "option_b": "Traíra",
+    "option_c": "Pirarucu",
+    "option_d": "Lambari",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual fruta brasileira tem a curiosidade de crescer diretamente presa ao tronco e aos galhos da árvore?",
+    "option_a": "Caju",
+    "option_b": "Jabuticaba",
+    "option_c": "Pitanga",
+    "option_d": "Acerola",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual planta amazônica produz sementes ricas em cafeína e um fruto que, aberto, lembra um olho humano?",
+    "option_a": "Guaraná",
+    "option_b": "Jenipapo",
+    "option_c": "Buriti",
+    "option_d": "Cupuaçu",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual mamífero aquático de água doce habita os rios amazônicos e é o maior golfinho fluvial do mundo?",
+    "option_a": "Lontra",
+    "option_b": "Peixe-elétrico",
+    "option_c": "Boto-cor-de-rosa",
+    "option_d": "Ariranha",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da semente comestível da araucária, muito consumida cozida ou assada no inverno do Sul e Sudeste?",
+    "option_a": "Baru",
+    "option_b": "Castanha-do-pará",
+    "option_c": "Pequi",
+    "option_d": "Pinhão",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é o único bioma encontrado exclusivamente dentro do território brasileiro?",
+    "option_a": "Caatinga",
+    "option_b": "Pampa",
+    "option_c": "Amazônia",
+    "option_d": "Pantanal",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual aviador brasileiro entrou para a história em 1906 ao voar em Paris com uma aeronave mais pesada que o ar?",
+    "option_a": "Ozires Silva",
+    "option_b": "Alberto Santos Dumont",
+    "option_c": "Casimiro Montenegro Filho",
+    "option_d": "Bartolomeu de Gusmão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual era o nome da aeronave construída por Santos Dumont que realizou o famoso voo no Campo de Bagatelle em 1906?",
+    "option_a": "Passarola",
+    "option_b": "14-Bis",
+    "option_c": "Demoiselle",
+    "option_d": "Bandeirante",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Como ficou popularmente conhecida a cabine protetora para telefones públicos criada no Brasil por Chu Ming Silveira?",
+    "option_a": "Teleconcha",
+    "option_b": "Cabine Brasil",
+    "option_c": "Orelhão",
+    "option_d": "Bina",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual equipamento desenvolvido no Brasil modernizou as eleições do país ao substituir as cédulas de papel a partir de 1996?",
+    "option_a": "Leitor de código postal",
+    "option_b": "Cartão magnético eleitoral",
+    "option_c": "Urna eletrônica",
+    "option_d": "Terminal biométrico de papel",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é a função do dispositivo chamado Bina, inventado pelo brasileiro Nélio José Nicolai?",
+    "option_a": "Identificar o número do telefone de quem está ligando",
+    "option_b": "Sintonizar rádios AM sem antena",
+    "option_c": "Gravar fitas cassete em alta velocidade",
+    "option_d": "Medir o consumo de energia elétrica residencial",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual acessório pessoal foi popularizado no início do século XX depois que Santos Dumont pediu ao joalheiro Louis Cartier um modelo prático para ler as horas em voo?",
+    "option_a": "Caneta-tinteiro",
+    "option_b": "Bússola de bolso",
+    "option_c": "Óculos de sol polarizados",
+    "option_d": "Relógio de pulso",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual aparelho doméstico muito presente nas casas brasileiras foi criado em versão elétrica automática por Francisco Canhos na década de 1930?",
+    "option_a": "Liquidificador",
+    "option_b": "Chuveiro elétrico",
+    "option_c": "Batedeira planetária",
+    "option_d": "Ferro a vapor",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual utensílio simples de cozinha feito de plástico com furos foi inventado no Brasil por Therezinha Zorowich nos anos 1950?",
+    "option_a": "Abridor de latas",
+    "option_b": "Forma de gelo",
+    "option_c": "Descascador de batatas",
+    "option_d": "Escorredor de arroz",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "O que os músicos baianos Dodô e Osmar adaptaram em 1950 sobre um Ford 1929, dando origem ao trio elétrico?",
+    "option_a": "Um palco hidráulico para balé clássico",
+    "option_b": "Uma cabine de transmissão de TV",
+    "option_c": "Instrumentos amplificados e alto-falantes sobre o carro",
+    "option_d": "Um gerador a vapor para fogos de artifício",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual médico e cientista brasileiro ficou mundialmente conhecido pelo desenvolvimento dos soros antiofídicos específicos contra picadas de cobras?",
+    "option_a": "Vital Brazil",
+    "option_b": "Miguel Nicolelis",
+    "option_c": "Carlos Chagas",
+    "option_d": "Adolfo Lutz",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é o maior estádio de futebol do Brasil em capacidade de público?",
+    "option_a": "Morumbi",
+    "option_b": "Maracanã",
+    "option_c": "Mineirão",
+    "option_d": "Arena Castelão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual rio que banha o norte do Brasil é o maior do mundo em volume de água?",
+    "option_a": "Rio Paraná",
+    "option_b": "Rio Tocantins",
+    "option_c": "Rio Amazonas",
+    "option_d": "Rio São Francisco",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual monumento brasileiro no alto do Morro do Corcovado foi eleito uma das Sete Maravilhas do Mundo Moderno em 2007?",
+    "option_a": "Elevador Lacerda",
+    "option_b": "Obelisco do Ibirapuera",
+    "option_c": "Cristo Redentor",
+    "option_d": "Arcos da Lapa",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual estado brasileiro possui o maior número de municípios (853 ao todo)?",
+    "option_a": "Bahia",
+    "option_b": "Minas Gerais",
+    "option_c": "Rio Grande do Sul",
+    "option_d": "São Paulo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual região alagável situada principalmente em Mato Grosso e Mato Grosso do Sul é considerada a maior planície inundável contínua do planeta?",
+    "option_a": "Lagoa dos Patos",
+    "option_b": "Pantanal",
+    "option_c": "Vale do Ribeira",
+    "option_d": "Delta do Parnaíba",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é a ponte mais extensa do Brasil, ligando duas cidades da Região Metropolitana do Rio de Janeiro?",
+    "option_a": "Ponte Estaiada Octávio Frias de Oliveira",
+    "option_b": "Ponte Jornalista Phelippe Daou",
+    "option_c": "Ponte Rio-Niterói",
+    "option_d": "Ponte Hercílio Luz",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual praia localizada no município de Rio Grande (RS) é reconhecida como a maior praia em extensão contínua do mundo?",
+    "option_a": "Praia do Futuro",
+    "option_b": "Praia de Copacabana",
+    "option_c": "Praia de Boa Viagem",
+    "option_d": "Praia do Cassino",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual conjunto de quedas-d'água localizado na fronteira entre o Brasil e a Argentina é o maior sistema de cataratas do mundo em extensão?",
+    "option_a": "Salto do Yucumã",
+    "option_b": "Cataratas do Iguaçu",
+    "option_c": "Cachoeira do Caracol",
+    "option_d": "Cachoeira da Fumaça",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual seleção nacional é a única pentacampeã da Copa do Mundo masculina da FIFA?",
+    "option_a": "Argentina",
+    "option_b": "Alemanha",
+    "option_c": "Brasil",
+    "option_d": "Itália",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Quem é o criador dos famosos quadrinhos brasileiros da Turma da Mônica?",
+    "option_a": "Ziraldo",
+    "option_b": "Laerte Coutinho",
+    "option_c": "Henfil",
+    "option_d": "Mauricio de Sousa",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do inseparável coelhinho azul de pelúcia da personagem Mônica?",
+    "option_a": "Sansão",
+    "option_b": "Mingau",
+    "option_c": "Floquinho",
+    "option_d": "Bidu",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual escritor brasileiro criou o universo infantil do Sítio do Picapau Amarelo?",
+    "option_a": "Monteiro Lobato",
+    "option_b": "Jorge Amado",
+    "option_c": "Érico Veríssimo",
+    "option_d": "Machado de Assis",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "No Sítio do Picapau Amarelo, qual personagem é uma boneca de pano tagarela costurada por Tia Nastácia?",
+    "option_a": "Dona Benta",
+    "option_b": "Narizinho",
+    "option_c": "Cuca",
+    "option_d": "Emília",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual personagem criado por Ziraldo ficou famoso usando uma panela na cabeça?",
+    "option_a": "Chico Bento",
+    "option_b": "O Menino Maluquinho",
+    "option_c": "Senninha",
+    "option_d": "Dudão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Em qual telenovela brasileira de 2012 a vilã Carminha enfrentava a cozinheira Nina?",
+    "option_a": "Avenida Brasil",
+    "option_b": "Vale Tudo",
+    "option_c": "O Clone",
+    "option_d": "Senhora do Destino",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual vilã de telenovela interpretada por Renata Sorrah em 'Senhora do Destino' ficou famosa mundialmente no meme das fórmulas matemáticas?",
+    "option_a": "Raquel Acioli",
+    "option_b": "Flora",
+    "option_c": "Nazaré Tedesco",
+    "option_d": "Odete Roitman",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Como é chamada a poesia popular nordestina impressa em pequenos folhetos tradicionalmente pendurados em barbantes?",
+    "option_a": "Crônica de almanaque",
+    "option_b": "Literatura de Cordel",
+    "option_c": "Moda de viola",
+    "option_d": "Repente impresso",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual quarteto humorístico brasileiro da televisão era formado por Didi, Dedé, Mussum e Zacarias?",
+    "option_a": "Hermes e Renato",
+    "option_b": "TV Pirata",
+    "option_c": "Casseta & Planeta",
+    "option_d": "Os Trapalhões",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual apresentador de televisão brasileiro ficou célebre pelo bordão 'Quem não se comunica se trumbica' e por jogar bacalhau para a plateia?",
+    "option_a": "Gugu Liberato",
+    "option_b": "Silvio Santos",
+    "option_c": "Chacrinha",
+    "option_d": "Fausto Silva",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual clássico mundial da Bossa Nova foi composto por Tom Jobim e Vinícius de Moraes inspirado em uma jovem caminhando pela orla carioca?",
+    "option_a": "Águas de Março",
+    "option_b": "Garota de Ipanema",
+    "option_c": "Chega de Saudade",
+    "option_d": "Aquarela do Brasil",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual famosa canção sertaneja e nordestina composta por Luiz Gonzaga e Humberto Teixeira começa com 'Quando olhei a terra ardendo'?",
+    "option_a": "Xote das Meninas",
+    "option_b": "Asa Branca",
+    "option_c": "Juazeiro",
+    "option_d": "Vida de Viajante",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual é a frase escrita na faixa branca da Bandeira Nacional do Brasil?",
+    "option_a": "União e Liberdade",
+    "option_b": "Paz e Prosperidade",
+    "option_c": "Independência ou Morte",
+    "option_d": "Ordem e Progresso",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "O que representam atualmente as 27 estrelas brancas desenhadas no círculo azul da Bandeira do Brasil?",
+    "option_a": "Os 27 presidentes do período republicano inicial",
+    "option_b": "Os 26 estados brasileiros e o Distrito Federal",
+    "option_c": "As 27 maiores cidades do país na República",
+    "option_d": "As 27 datas históricas da Independência",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Quantas estrelas existem atualmente na Bandeira Nacional do Brasil?",
+    "option_a": "28",
+    "option_b": "26",
+    "option_c": "27",
+    "option_d": "21",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual símbolo nacional oficial começa com os versos 'Ouviram do Ipiranga as margens plácidas'?",
+    "option_a": "Hino da Proclamação da República",
+    "option_b": "Hino à Bandeira",
+    "option_c": "Hino da Independência",
+    "option_d": "Hino Nacional Brasileiro",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual animal da fauna brasileira estampa a cédula de R$ 200 lançada em 2020?",
+    "option_a": "Lobo-guará",
+    "option_b": "Harpia",
+    "option_c": "Capivara",
+    "option_d": "Tamanduá-bandeira",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual animal aparece no verso da cédula brasileira de R$ 50?",
+    "option_a": "Mico-leão-dourado",
+    "option_b": "Garoupa",
+    "option_c": "Onça-pintada",
+    "option_d": "Arara-vermelha",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual primata brasileiro estampa o verso da cédula de R$ 20?",
+    "option_a": "Sagui-de-tufo-branco",
+    "option_b": "Mico-leão-dourado",
+    "option_c": "Bugio",
+    "option_d": "Macaco-aranha",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual ave colorida ilustra o verso da cédula brasileira de R$ 10?",
+    "option_a": "Garça-branca",
+    "option_b": "Tucano",
+    "option_c": "Arara",
+    "option_d": "Beija-flor",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Qual animal marinho estampa o verso da cédula brasileira de R$ 2?",
+    "option_a": "Tartaruga-marinha",
+    "option_b": "Garoupa",
+    "option_c": "Peixe-boi",
+    "option_d": "Boto-cinza",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 1,
+    "prompt": "Quais são as quatro cores que compõem a Bandeira Nacional do Brasil?",
+    "option_a": "Verde, amarelo, azul e cinza",
+    "option_b": "Verde, amarelo, azul e preto",
+    "option_c": "Verde, amarelo, azul e branco",
+    "option_d": "Verde, dourado, vermelho e branco",
+    "correct_option": "C"
+  }
+]

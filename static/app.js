@@ -1,5 +1,9 @@
 (() => {
-  const WHEEL_COLORS = ["#0284c7", "#7c3aed", "#db2777", "#d97706", "#059669", "#dc2626", "#4f46e5", "#0d9488"];
+  const WHEEL_COLORS = [
+    "#0284c7", "#7c3aed", "#db2777", "#d97706", "#059669",
+    "#dc2626", "#4f46e5", "#0d9488", "#ea580c", "#16a34a",
+    "#9333ea", "#0891b2",
+  ];
 
   const state = {
     user: null,
@@ -469,14 +473,15 @@
 
       const midDeg = ((start + end) / 2) * (180 / Math.PI);
       const text = document.createElementNS(ns, "text");
-      text.setAttribute("x", "62");
-      text.setAttribute("y", "4");
+      text.setAttribute("x", "63");
+      text.setAttribute("y", "3.5");
       text.setAttribute("fill", "#ffffff");
-      text.setAttribute("font-size", n > 8 ? "8.5" : "10");
+      text.setAttribute("font-size", n >= 10 ? "7.2" : n > 8 ? "8.2" : "10");
       text.setAttribute("font-weight", "700");
       text.setAttribute("text-anchor", "middle");
       text.setAttribute("transform", `rotate(${midDeg.toFixed(1)})`);
-      const label = cat.name.length > 13 ? cat.name.slice(0, 12) + "…" : cat.name;
+      const maxLen = n >= 10 ? 11 : 13;
+      const label = cat.name.length > maxLen ? cat.name.slice(0, maxLen - 1) + "…" : cat.name;
       text.textContent = label;
       svg.appendChild(text);
     });

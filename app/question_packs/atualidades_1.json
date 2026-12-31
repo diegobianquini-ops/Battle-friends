@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual sistema de pagamentos instantâneos foi lançado pelo Banco Central do Brasil em 2020 e se tornou o meio mais usado pelos brasileiros?",
+    "option_a": "Pix",
+    "option_b": "TED",
+    "option_c": "DOC",
+    "option_d": "Boleto",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual cidade brasileira foi escolhida para sediar a conferência climática da ONU (COP30) em novembro de 2025?",
+    "option_a": "Manaus",
+    "option_b": "Belém",
+    "option_c": "Rio de Janeiro",
+    "option_d": "Brasília",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Em 2023, qual país ultrapassou a China e passou a ser o mais populoso do mundo, segundo estimativas da ONU?",
+    "option_a": "Indonésia",
+    "option_b": "Estados Unidos",
+    "option_c": "Índia",
+    "option_d": "Paquistão",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual empresa de tecnologia lançou o assistente conversacional ChatGPT em novembro de 2022?",
+    "option_a": "Google",
+    "option_b": "Meta",
+    "option_c": "Microsoft",
+    "option_d": "OpenAI",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país sediou a cúpula de líderes do G20 em novembro de 2024?",
+    "option_a": "Índia",
+    "option_b": "Brasil",
+    "option_c": "África do Sul",
+    "option_d": "Japão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual filme brasileiro dirigido por Walter Salles venceu o Oscar de Melhor Filme Internacional em 2025?",
+    "option_a": "Cidade de Deus",
+    "option_b": "Bacurau",
+    "option_c": "Central do Brasil",
+    "option_d": "Ainda Estou Aqui",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual atriz brasileira venceu o Globo de Ouro de Melhor Atriz em Filme de Drama em 2025 por sua atuação em 'Ainda Estou Aqui'?",
+    "option_a": "Fernanda Torres",
+    "option_b": "Fernanda Montenegro",
+    "option_c": "Sônia Braga",
+    "option_d": "Marieta Severo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual rede social de vídeos curtos pertence à empresa chinesa ByteDance?",
+    "option_a": "Snapchat",
+    "option_b": "Kwai",
+    "option_c": "TikTok",
+    "option_d": "Pinterest",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual é a sigla do grupo geopolítico e econômico originalmente formado por Brasil, Rússia, Índia, China e África do Sul?",
+    "option_a": "OCDE",
+    "option_b": "OPEP",
+    "option_c": "BRICS",
+    "option_d": "ASEAN",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual telescópio espacial, lançado em dezembro de 2021, passou a atuar como sucessor científico do Hubble?",
+    "option_a": "James Webb",
+    "option_b": "Kepler",
+    "option_c": "Spitzer",
+    "option_d": "Chandra",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual empresa é controladora das plataformas Facebook, Instagram e WhatsApp?",
+    "option_a": "Alphabet",
+    "option_b": "Amazon",
+    "option_c": "ByteDance",
+    "option_d": "Meta",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Como ficou conhecido o processo pelo qual o Reino Unido deixou oficialmente a União Europeia em 2020?",
+    "option_a": "Eurozone",
+    "option_b": "Brexit",
+    "option_c": "Schengen",
+    "option_d": "Grexit",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual rede social lançada em 2006 com o ícone de um pássaro azul passou a se chamar X após ser adquirida por Elon Musk?",
+    "option_a": "Threads",
+    "option_b": "Bluesky",
+    "option_c": "Mastodon",
+    "option_d": "Twitter",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual cidade sediou os Jogos Olímpicos de Verão de 2024?",
+    "option_a": "Tóquio",
+    "option_b": "Los Angeles",
+    "option_c": "Paris",
+    "option_d": "Londres",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual doença transmitida pelo mosquito Aedes aegypti registrou recorde histórico de casos no Brasil em 2024?",
+    "option_a": "Febre amarela",
+    "option_b": "Dengue",
+    "option_c": "Malária",
+    "option_d": "Zika",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual taxa básica de juros da economia brasileira é definida periodicamente pelo Copom do Banco Central?",
+    "option_a": "Taxa Selic",
+    "option_b": "Taxa Referencial",
+    "option_c": "Taxa TJLP",
+    "option_d": "Taxa Libor",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual é a sigla do índice oficial de inflação ao consumidor medido pelo IBGE no Brasil?",
+    "option_a": "IPCA",
+    "option_b": "IGP-M",
+    "option_c": "CDI",
+    "option_d": "PIB",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual fenômeno climático é caracterizado pelo aquecimento anormal das águas do Oceano Pacífico Equatorial?",
+    "option_a": "La Niña",
+    "option_b": "El Niño",
+    "option_c": "Monção",
+    "option_d": "Efeito Coriolis",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual fenômeno climático é associado ao resfriamento anormal das águas superficiais do Pacífico Equatorial?",
+    "option_a": "El Niño",
+    "option_b": "Aquecimento polar",
+    "option_c": "La Niña",
+    "option_d": "Inversão térmica",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país invadiu a Ucrânia em fevereiro de 2022, dando início a um conflito armado de grande escala na Europa?",
+    "option_a": "Belarus",
+    "option_b": "Polônia",
+    "option_c": "Turquia",
+    "option_d": "Rússia",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual estado brasileiro foi severamente atingido por enchentes históricas entre abril e maio de 2024?",
+    "option_a": "Santa Catarina",
+    "option_b": "Rio Grande do Sul",
+    "option_c": "Paraná",
+    "option_d": "Minas Gerais",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual acordo climático internacional firmado em 2015 busca limitar o aumento da temperatura média global?",
+    "option_a": "Tratado de Tordesilhas",
+    "option_b": "Protocolo de Montreal",
+    "option_c": "Acordo de Genebra",
+    "option_d": "Acordo de Paris",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual sigla representa o conjunto de práticas Ambientais, Sociais e de Governança adotadas por empresas?",
+    "option_a": "ESG",
+    "option_b": "LGPD",
+    "option_c": "COP",
+    "option_d": "FMI",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual lei brasileira entrou em vigor para regular o tratamento e a privacidade de dados pessoais no país?",
+    "option_a": "CLT",
+    "option_b": "Lei Rouanet",
+    "option_c": "LGPD",
+    "option_d": "Código de Defesa do Consumidor",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual criptomoeda descentralizada, criada sob o pseudônimo de Satoshi Nakamoto, possui o maior valor de mercado?",
+    "option_a": "Ethereum",
+    "option_b": "Dogecoin",
+    "option_c": "Bitcoin",
+    "option_d": "Solana",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual tecnologia de rede móvel de quinta geração oferece velocidades muito maiores e menor latência que o 4G?",
+    "option_a": "5G",
+    "option_b": "Wi-Fi 4",
+    "option_c": "Bluetooth",
+    "option_d": "3G",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual fabricante de chips gráficos se tornou uma das empresas mais valiosas do mundo com o avanço da inteligência artificial?",
+    "option_a": "Intel",
+    "option_b": "IBM",
+    "option_c": "Nokia",
+    "option_d": "NVIDIA",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país elegeu Claudia Sheinbaum em 2024 como a primeira mulher presidente de sua história?",
+    "option_a": "Colômbia",
+    "option_b": "México",
+    "option_c": "Chile",
+    "option_d": "Peru",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Quem assumiu o trono britânico após o falecimento da rainha Elizabeth II em setembro de 2022?",
+    "option_a": "Príncipe William",
+    "option_b": "Príncipe Harry",
+    "option_c": "Rei Charles III",
+    "option_d": "Príncipe Andrew",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual aliança militar ocidental recebeu a Finlândia em 2023 e a Suécia em 2024 como novos membros?",
+    "option_a": "OTAN",
+    "option_b": "ONU",
+    "option_c": "Mercosul",
+    "option_d": "OEA",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual nome recebe a técnica que usa inteligência artificial para criar vídeos ou áudios falsos imitando pessoas reais?",
+    "option_a": "Phishing",
+    "option_b": "Blockchain",
+    "option_c": "Podcast",
+    "option_d": "Deepfake",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual cantora norte-americana bateu recordes globais de bilheteria com a turnê 'The Eras Tour'?",
+    "option_a": "Dua Lipa",
+    "option_b": "Taylor Swift",
+    "option_c": "Billie Eilish",
+    "option_d": "Ariana Grande",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual plataforma de streaming lançou a série sul-coreana 'Round 6' ('Squid Game')?",
+    "option_a": "Netflix",
+    "option_b": "Disney+",
+    "option_c": "Prime Video",
+    "option_d": "Apple TV+",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país asiático é o principal parceiro comercial do Brasil e a segunda maior economia do mundo?",
+    "option_a": "Japão",
+    "option_b": "China",
+    "option_c": "Coreia do Sul",
+    "option_d": "Vietnã",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual metal leve é um dos principais componentes das baterias de veículos elétricos e celulares?",
+    "option_a": "Mercúrio",
+    "option_b": "Chumbo",
+    "option_c": "Lítio",
+    "option_d": "Estanho",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país foi escolhido para sediar a Copa do Mundo Feminina da FIFA de 2027?",
+    "option_a": "Alemanha",
+    "option_b": "Estados Unidos",
+    "option_c": "Inglaterra",
+    "option_d": "Brasil",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Quais três países serão sedes conjuntas da Copa do Mundo Masculina da FIFA de 2026?",
+    "option_a": "Brasil, Argentina e Uruguai",
+    "option_b": "Estados Unidos, Canadá e México",
+    "option_c": "Espanha, Portugal e Marrocos",
+    "option_d": "França, Itália e Alemanha",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual cidade brasileira recebeu um show gratuito histórico da cantora Madonna na Praia de Copacabana em maio de 2024?",
+    "option_a": "Salvador",
+    "option_b": "Recife",
+    "option_c": "São Paulo",
+    "option_d": "Rio de Janeiro",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual filme de Christopher Nolan venceu o Oscar de Melhor Filme na cerimônia de 2024?",
+    "option_a": "Oppenheimer",
+    "option_b": "Barbie",
+    "option_c": "Duna: Parte 2",
+    "option_d": "Pobres Criaturas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual atriz interpretou a protagonista do filme 'Barbie', maior bilheteria global do cinema em 2023?",
+    "option_a": "Emma Stone",
+    "option_b": "Scarlett Johansson",
+    "option_c": "Margot Robbie",
+    "option_d": "Zendaya",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual cantora norte-americana lançou em 2024 o álbum 'Cowboy Carter', que venceu o Grammy de Álbum do Ano em 2025?",
+    "option_a": "Lady Gaga",
+    "option_b": "Rihanna",
+    "option_c": "Beyoncé",
+    "option_d": "Adele",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual programa federal brasileiro de transferência de renda criado em 2003 voltou a adotar seu nome original em 2023?",
+    "option_a": "Bolsa Família",
+    "option_b": "Fome Zero",
+    "option_c": "ProUni",
+    "option_d": "Vale-Gás",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual plataforma digital unificada do governo federal brasileiro concentra serviços públicos e acesso pelo CPF?",
+    "option_a": "Poupatempo",
+    "option_b": "Receitanet",
+    "option_c": "e-Título",
+    "option_d": "Gov.br",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual instituição pública brasileira realiza o Censo Demográfico e calcula indicadores oficiais como desemprego e inflação?",
+    "option_a": "IPEA",
+    "option_b": "IBGE",
+    "option_c": "INSS",
+    "option_d": "BNDES",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual empresa aeroespacial fundada por Elon Musk opera os foguetes reutilizáveis Falcon 9?",
+    "option_a": "Blue Origin",
+    "option_b": "Boeing",
+    "option_c": "Virgin Galactic",
+    "option_d": "SpaceX",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual programa da NASA tem como objetivo levar seres humanos de volta à Lua na década de 2020?",
+    "option_a": "Voyager",
+    "option_b": "Apollo",
+    "option_c": "Artemis",
+    "option_d": "Galileo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual órgão das Nações Unidas coordenou a resposta sanitária global durante a pandemia de COVID-19?",
+    "option_a": "UNESCO",
+    "option_b": "OMS",
+    "option_c": "OIT",
+    "option_d": "OMC",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual sigla designa os 17 Objetivos de Desenvolvimento Sustentável definidos pela ONU na Agenda 2030?",
+    "option_a": "ODS",
+    "option_b": "OMC",
+    "option_c": "OTAN",
+    "option_d": "ONG",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual moeda digital brasileira está sendo desenvolvida em projeto-piloto pelo Banco Central do Brasil?",
+    "option_a": "Drex",
+    "option_b": "Petro",
+    "option_c": "Libra",
+    "option_d": "Cruzeiro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual rede social lançada pela Meta em 2023 passou a concorrer diretamente com o X em postagens de texto curtas?",
+    "option_a": "Clubhouse",
+    "option_b": "Threads",
+    "option_c": "Discord",
+    "option_d": "Telegram",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual gigante latino-americana de comércio eletrônico, originária da Argentina, lidera o e-commerce no Brasil?",
+    "option_a": "Shopee",
+    "option_b": "AliExpress",
+    "option_c": "Mercado Livre",
+    "option_d": "eBay",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual empresa líder em veículos elétricos é comandada por Elon Musk?",
+    "option_a": "Rivian",
+    "option_b": "BYD",
+    "option_c": "Lucid",
+    "option_d": "Tesla",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual termo descreve a mudança gradual dos combustíveis fósseis para fontes renováveis como solar e eólica?",
+    "option_a": "Desindustrialização",
+    "option_b": "Transição energética",
+    "option_c": "Efeito estufa",
+    "option_d": "Obsolescência programada",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual modelo de produção econômica prioriza reutilização, reparo e reciclagem para reduzir resíduos?",
+    "option_a": "Economia informal",
+    "option_b": "Economia linear",
+    "option_c": "Economia planificada",
+    "option_d": "Economia circular",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual gênero musical pop sul-coreano ganhou alcance global com grupos como BTS e BLACKPINK?",
+    "option_a": "K-pop",
+    "option_b": "J-rock",
+    "option_c": "Afrobeat",
+    "option_d": "Reggaeton",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual cantora brasileira chegou ao primeiro lugar do ranking global do Spotify com a música 'Envolver' em 2022?",
+    "option_a": "Luísa Sonza",
+    "option_b": "Ludmilla",
+    "option_c": "Anitta",
+    "option_d": "Pabllo Vittar",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual evento econômico ocorre quando há aumento generalizado e contínuo dos preços, reduzindo o poder de compra?",
+    "option_a": "Deflação",
+    "option_b": "Superávit",
+    "option_c": "Inflação",
+    "option_d": "Câmbio fixo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual agência da ONU é dedicada especificamente à proteção e assistência de pessoas refugiadas no mundo?",
+    "option_a": "ACNUR",
+    "option_b": "UNICEF",
+    "option_c": "FAO",
+    "option_d": "PNUD",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual seleção venceu a Copa do Mundo Masculina da FIFA de 2022, disputada no Catar?",
+    "option_a": "França",
+    "option_b": "Croácia",
+    "option_c": "Brasil",
+    "option_d": "Argentina",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Quem era o presidente da Ucrânia quando o país enfrentou a invasão russa em 2022?",
+    "option_a": "Viktor Yanukovych",
+    "option_b": "Volodymyr Zelensky",
+    "option_c": "Petro Poroshenko",
+    "option_d": "Alexander Lukashenko",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual bloco econômico sul-americano tem Brasil, Argentina, Paraguai e Uruguai como membros fundadores?",
+    "option_a": "Aliança do Pacífico",
+    "option_b": "NAFTA",
+    "option_c": "União Europeia",
+    "option_d": "Mercosul",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual cidade dos Emirados Árabes Unidos sediou a conferência climática COP28 em 2023?",
+    "option_a": "Doha",
+    "option_b": "Riade",
+    "option_c": "Dubai",
+    "option_d": "Cairo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país vizinho do Brasil vive uma crise política, econômica e humanitária que motivou a emigração de milhões de cidadãos na última década?",
+    "option_a": "Uruguai",
+    "option_b": "Venezuela",
+    "option_c": "Paraguai",
+    "option_d": "Bolívia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual tecnologia permite pagamentos por aproximação ao encostar um cartão ou celular na maquininha?",
+    "option_a": "NFC",
+    "option_b": "HTML",
+    "option_c": "VPN",
+    "option_d": "GPS",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual serviço sueco de streaming domina o mercado global de música e podcasts por assinatura?",
+    "option_a": "Spotify",
+    "option_b": "SoundCloud",
+    "option_c": "Deezer",
+    "option_d": "Tidal",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual nome recebeu o novo documento de identificação unificado no Brasil que utiliza o CPF como número único?",
+    "option_a": "Passaporte Mercosul",
+    "option_b": "Carteira de Identidade Nacional",
+    "option_c": "Registro Eleitoral Digital",
+    "option_d": "Cartão Cidadão Federal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual programa habitacional do governo brasileiro oferece subsídios e financiamento para moradias populares?",
+    "option_a": "Sisu",
+    "option_b": "Fies",
+    "option_c": "Minha Casa, Minha Vida",
+    "option_d": "ProUni",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual terra indígena localizada em Roraima e no Amazonas recebeu grande operação federal contra o garimpo ilegal a partir de 2023?",
+    "option_a": "Xingu",
+    "option_b": "Raposa Serra do Sol",
+    "option_c": "Guarani-Kaiowá",
+    "option_d": "Yanomami",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual grupo armado palestino realizou o ataque de 7 de outubro de 2023 contra Israel, desencadeando a guerra em Gaza?",
+    "option_a": "Talibã",
+    "option_b": "Hamas",
+    "option_c": "Boko Haram",
+    "option_d": "Estado Islâmico",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual artista indígena brasileiro foi eleito para a Academia Brasileira de Letras em 2023, tornando-se o primeiro indígena imortal da instituição?",
+    "option_a": "Davi Kopenawa",
+    "option_b": "Daniel Munduruku",
+    "option_c": "Raoni Metuktire",
+    "option_d": "Ailton Krenak",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual atleta da ginástica artística se tornou a maior medalhista olímpica da história do Brasil nos Jogos de Paris 2024?",
+    "option_a": "Rebeca Andrade",
+    "option_b": "Flávia Saraiva",
+    "option_c": "Daiane dos Santos",
+    "option_d": "Jade Barbosa",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual empresa chinesa cresceu rapidamente no Brasil e no mundo na venda de roupas e acessórios a preços baixos pela internet?",
+    "option_a": "Zara",
+    "option_b": "H&M",
+    "option_c": "Shein",
+    "option_d": "Gap",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual expressão em inglês é usada no mundo todo para designar notícias falsas disseminadas com o objetivo de enganar?",
+    "option_a": "Clickbait",
+    "option_b": "Brainstorm",
+    "option_c": "Fake news",
+    "option_d": "Feedback",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual dispositivo da Apple mistura realidade virtual e aumentada sob o conceito de 'computação espacial'?",
+    "option_a": "Apple Vision Pro",
+    "option_b": "Apple Watch Ultra",
+    "option_c": "HomePod Mini",
+    "option_d": "Mac Studio",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual fonte de energia renovável converte a força dos ventos em eletricidade por meio de aerogeradores?",
+    "option_a": "Energia geotérmica",
+    "option_b": "Energia nuclear",
+    "option_c": "Energia maremotriz",
+    "option_d": "Energia eólica",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país sediou os Jogos Olímpicos de Inverno de 2022?",
+    "option_a": "Coreia do Sul",
+    "option_b": "China",
+    "option_c": "Canadá",
+    "option_d": "Noruega",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual instituição financeira central do Brasil tem entre suas metas manter a inflação controlada e zelar pela estabilidade da moeda?",
+    "option_a": "Banco do Brasil",
+    "option_b": "Banco Central do Brasil",
+    "option_c": "Caixa Econômica Federal",
+    "option_d": "Casa da Moeda",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual termo designa o ramo da computação capaz de criar textos, imagens, áudios e códigos inéditos a partir de comandos?",
+    "option_a": "Inteligência artificial generativa",
+    "option_b": "Computação analógica",
+    "option_c": "Realidade impressa",
+    "option_d": "Telemetria clássica",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual aplicativo governamental brasileiro reúne histórico de vacinas, atendimentos e o cartão digital do Sistema Único de Saúde?",
+    "option_a": "Carteira de Trabalho Digital",
+    "option_b": "Meu INSS",
+    "option_c": "FGTS Digital",
+    "option_d": "Meu SUS Digital",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual biocombustível líquido brasileiro é obtido principalmente a partir da cana-de-açúcar e do milho?",
+    "option_a": "Querosene",
+    "option_b": "Óleo diesel mineral",
+    "option_c": "Etanol",
+    "option_d": "Gás natural liquefeito",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual medicamento originalmente indicado para diabetes tipo 2 ganhou enorme repercussão mundial pelo uso na perda de peso?",
+    "option_a": "Paracetamol",
+    "option_b": "Amoxicilina",
+    "option_c": "Ozempic",
+    "option_d": "Omeprazol",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual plataforma de videoconferência se popularizou rapidamente no mundo inteiro durante o isolamento social de 2020?",
+    "option_a": "Zoom",
+    "option_b": "Flickr",
+    "option_c": "Tumblr",
+    "option_d": "Orkut",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual montadora chinesa expandiu fortemente a venda de carros elétricos e híbridos no Brasil nos últimos anos?",
+    "option_a": "Renault",
+    "option_b": "Fiat",
+    "option_c": "Volkswagen",
+    "option_d": "BYD",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país elegeu o economista libertário Javier Milei para a presidência em novembro de 2023?",
+    "option_a": "Uruguai",
+    "option_b": "Argentina",
+    "option_c": "Equador",
+    "option_d": "Colômbia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual cidade norte-americana sediará os Jogos Olímpicos de Verão de 2028?",
+    "option_a": "Miami",
+    "option_b": "Chicago",
+    "option_c": "Nova York",
+    "option_d": "Los Angeles",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual doença viral antes chamada de 'varíola dos macacos' foi renomeada pela OMS para reduzir estigmas?",
+    "option_a": "Rubéola",
+    "option_b": "Catapora",
+    "option_c": "Mpox",
+    "option_d": "Sarampo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual termo em inglês passou a ser amplamente usado no Brasil para designar o trabalho remoto feito de casa?",
+    "option_a": "Pitch",
+    "option_b": "Home office",
+    "option_c": "Networking",
+    "option_d": "Overbooking",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual órgão brasileiro é o responsável pela realização do Exame Nacional do Ensino Médio (Enem)?",
+    "option_a": "Inep",
+    "option_b": "IBGE",
+    "option_c": "Capes",
+    "option_d": "CNPq",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual gás é o principal responsável pelo efeito estufa decorrente da queima de carvão, petróleo e gás natural?",
+    "option_a": "Dióxido de carbono",
+    "option_b": "Hélio",
+    "option_c": "Neônio",
+    "option_d": "Argônio",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual empresa sul-coreana disputa com a Apple a liderança global na venda de smartphones?",
+    "option_a": "Sony",
+    "option_b": "Samsung",
+    "option_c": "LG",
+    "option_d": "Panasonic",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual órgão brasileiro é responsável por fiscalizar a aplicação da Lei Geral de Proteção de Dados (LGPD)?",
+    "option_a": "Anatel",
+    "option_b": "Ancine",
+    "option_c": "ANPD",
+    "option_d": "Anvisa",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual bioma brasileiro concentra a maior diversidade biológica terrestre do planeta e é tema central nas discussões climáticas internacionais?",
+    "option_a": "Pampa",
+    "option_b": "Caatinga",
+    "option_c": "Cerrado",
+    "option_d": "Amazônia",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual cidade sedia a bolsa de valores brasileira B3?",
+    "option_a": "Brasília",
+    "option_b": "São Paulo",
+    "option_c": "Belo Horizonte",
+    "option_d": "Curitiba",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país elegeu Donald Trump em novembro de 2024 para um segundo mandato presidencial não consecutivo?",
+    "option_a": "Canadá",
+    "option_b": "Reino Unido",
+    "option_c": "Austrália",
+    "option_d": "Estados Unidos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual plataforma asiática de comércio eletrônico ligada ao grupo Sea Limited expandiu fortemente suas vendas de baixo custo no Brasil?",
+    "option_a": "Shopee",
+    "option_b": "Rakuten",
+    "option_c": "Flipkart",
+    "option_d": "Zalando",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual aplicativo de mensagens criado pelos irmãos Durov oferece canais públicos amplos e criptografia opcional em chats secretos?",
+    "option_a": "Skype",
+    "option_b": "ICQ",
+    "option_c": "Telegram",
+    "option_d": "WeChat",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da maior feira ou conferência anual do clima realizada pelas Nações Unidas?",
+    "option_a": "Fórum de Davos",
+    "option_b": "Cúpula da OTAN",
+    "option_c": "Conferência das Partes (COP)",
+    "option_d": "Rodada de Doha",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual modalidade de golpe digital consiste em enviar mensagens falsas se passando por bancos ou empresas para roubar senhas e dados?",
+    "option_a": "Phishing",
+    "option_b": "Streaming",
+    "option_c": "Crowdfunding",
+    "option_d": "Coworking",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual instrumento digital passou a permitir que motoristas brasileiros carreguem a habilitação no celular pelo aplicativo Carteira Digital de Trânsito?",
+    "option_a": "Passaporte biométrico",
+    "option_b": "Título de Eleitor",
+    "option_c": "Certidão de Nascimento",
+    "option_d": "CNH Digital",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 1,
+    "prompt": "Qual país asiático se consolidou nos últimos anos como líder global na produção de semicondutores avançados por meio da empresa TSMC?",
+    "option_a": "Tailândia",
+    "option_b": "Taiwan",
+    "option_c": "Filipinas",
+    "option_d": "Malásia",
+    "correct_option": "B"
+  }
+]

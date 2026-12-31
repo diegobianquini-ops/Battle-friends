@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual Emenda Constitucional promulgada em dezembro de 2023 instituiu a Reforma Tributária sobre o consumo no Brasil?",
+    "option_a": "EC nº 132/2023",
+    "option_b": "EC nº 95/2016",
+    "option_c": "EC nº 103/2019",
+    "option_d": "EC nº 125/2022",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Na Reforma Tributária brasileira (EC nº 132/2023), qual é a esfera federativa competente pela Contribuição sobre Bens e Serviços (CBS)?",
+    "option_a": "Exclusivamente estadual",
+    "option_b": "Exclusivamente federal (União)",
+    "option_c": "Compartilhada entre estados e municípios",
+    "option_d": "Exclusivamente municipal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual Lei Complementar de agosto de 2023 instituiu o Novo Arcabouço Fiscal (Regime Fiscal Sustentável) no Brasil?",
+    "option_a": "Lei Complementar nº 101/2000",
+    "option_b": "Lei Complementar nº 173/2020",
+    "option_c": "Lei Complementar nº 200/2023",
+    "option_d": "Lei Complementar nº 140/2011",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Na COP29 em Baku (2024), qual foi a meta anual de financiamento climático público-privado acordada para mobilização em favor dos países em desenvolvimento até 2035?",
+    "option_a": "US$ 50 bilhões por ano",
+    "option_b": "US$ 100 bilhões por ano",
+    "option_c": "US$ 1 trilhão garantido por tratados fiscais",
+    "option_d": "US$ 300 bilhões por ano",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual artigo do Acordo de Paris trata das regras para mercados internacionais de carbono e transferências de resultados de mitigação entre países?",
+    "option_a": "Artigo 2",
+    "option_b": "Artigo 6",
+    "option_c": "Artigo 11",
+    "option_d": "Artigo 15",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual mecanismo financeiro inovador proposto pelo Brasil antes da COP30 visa remunerar países tropicais pela conservação de florestas em pé?",
+    "option_a": "Fundo Clima Sul-Sul",
+    "option_b": "Fundo Monetário Florestal",
+    "option_c": "Banco Verde do Mercosul",
+    "option_d": "Fundo Florestas Tropicais para Sempre (TFFF)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país desistiu formalmente do convite para ingressar no BRICS no fim de 2023, logo após a mudança de governo presidencial?",
+    "option_a": "Argentina",
+    "option_b": "Egito",
+    "option_c": "Etiópia",
+    "option_d": "Emirados Árabes Unidos",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual cidade suíça recebeu em junho de 2024 a Cúpula para a Paz na Ucrânia com dezenas de delegações internacionais?",
+    "option_a": "Basileia",
+    "option_b": "Berna",
+    "option_c": "Bürgenstock",
+    "option_d": "Lausanne",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual grupo rebelde islamita liderou a ofensiva relâmpago que derrubou o regime de Bashar al-Assad na Síria em dezembro de 2024?",
+    "option_a": "Forças Democráticas Sírias",
+    "option_b": "Jihad Islâmica",
+    "option_c": "Hayat Tahrir al-Sham (HTS)",
+    "option_d": "Frente Popular de Libertação",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual tratado internacional adotado pela Assembleia Geral da ONU em 2023 é oficialmente abreviado como BBNJ?",
+    "option_a": "Acordo sobre biodiversidade marinha além da jurisdição nacional",
+    "option_b": "Tratado de proibição de armas hipersônicas orbitais",
+    "option_c": "Convenção sobre tributação mínima global de multinacionais",
+    "option_d": "Protocolo de segurança biológica para laboratórios de nível 4",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual alíquota mínima global efetiva de imposto corporativo sobre grandes multinacionais faz parte do Pilar 2 do acordo tributário liderado pela OCDE/G20?",
+    "option_a": "5%",
+    "option_b": "10%",
+    "option_c": "25%",
+    "option_d": "15%",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país implementou em 2023 a reforma previdenciária mais contestada da década na Europa, elevando a idade mínima de aposentadoria de 62 para 64 anos?",
+    "option_a": "Itália",
+    "option_b": "França",
+    "option_c": "Espanha",
+    "option_d": "Portugal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual presidente do Banco Central do Brasil encerrou seu mandato em dezembro de 2024, sendo sucedido por Gabriel Galípolo em 2025?",
+    "option_a": "Ilan Goldfajn",
+    "option_b": "Henrique Meirelles",
+    "option_c": "Alexandre Tombini",
+    "option_d": "Roberto Campos Neto",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Em qual livro de 2012 os ganhadores do Nobel de Economia de 2024 Daron Acemoglu e James Robinson sintetizaram sua teoria sobre instituições inclusivas e extrativistas?",
+    "option_a": "O Capital no Século XXI",
+    "option_b": "Por que as nações fracassam",
+    "option_c": "A Grande Convergência",
+    "option_d": "Desenvolvimento como Liberdade",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual foi a motivação central citada pelo Comitê Nobel para premiar John Hopfield e Geoffrey Hinton com o Nobel de Física de 2024?",
+    "option_a": "Descoberta de ondas gravitacionais primordiais",
+    "option_b": "Desenvolvimento de supercondutores em temperatura ambiente",
+    "option_c": "Descobertas e invenções fundamentais para o aprendizado de máquina com redes neurais artificiais",
+    "option_d": "Construção do primeiro computador quântico tolerante a falhas",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Além de Demis Hassabis e John Jumper, qual bioquímico norte-americano recebeu metade do Prêmio Nobel de Química de 2024 pelo design computacional de proteínas?",
+    "option_a": "David Baker",
+    "option_b": "Omar Yaghi",
+    "option_c": "Carolyn Bertozzi",
+    "option_d": "Morten Meldal",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual dramaturgo e romancista norueguês venceu o Prêmio Nobel de Literatura de 2023 por suas peças e prosas que dão voz ao indizível?",
+    "option_a": "Jon Fosse",
+    "option_b": "Karl Ove Knausgård",
+    "option_c": "Per Petterson",
+    "option_d": "Jo Nesbø",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Em setembro de 2023, qual tese jurídica sobre demarcação de terras indígenas foi declarada inconstitucional pelo plenário do STF?",
+    "option_a": "Reserva legal amazônica",
+    "option_b": "Marco temporal",
+    "option_c": "Usucapião urbano coletivo",
+    "option_d": "Desapropriação por interesse social",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do instrumento jurídico da Reforma Tributária brasileira (EC 132/2023) destinado a tributar bens e serviços prejudiciais à saúde ou ao meio ambiente?",
+    "option_a": "Imposto Progressivo Territorial",
+    "option_b": "Taxa de Compensação Ambiental",
+    "option_c": "Imposto Seletivo",
+    "option_d": "Contribuição de Domínio Digital",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual sistema criado pela Lei nº 14.592/2023 ou normas do Novo Arcabouço Fiscal define a banda de crescimento real da despesa primária da União?",
+    "option_a": "Mínimo de 0,6% e máximo de 2,5% ao ano",
+    "option_b": "Mínimo de 2,0% e máximo de 6,0% ao ano",
+    "option_c": "Congelamento nominal absoluto de 0% por 20 anos",
+    "option_d": "Piso de 0% e teto de 10% vinculados ao dólar",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual instituição de pesquisa espacial da União Europeia lançou em julho de 2023 o telescópio Euclid para mapear matéria escura e energia escura?",
+    "option_a": "ESA (Agência Espacial Europeia)",
+    "option_b": "CNES (França)",
+    "option_c": "DLR (Alemanha)",
+    "option_d": "ASI (Itália)",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual missão da NASA foi lançada em outubro de 2024 para investigar a habitabilidade do oceano subterrâneo de Europa, lua de Júpiter?",
+    "option_a": "Psyche",
+    "option_b": "Lucy",
+    "option_c": "Europa Clipper",
+    "option_d": "VERITAS",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual cratera ou região do lado oculto da Lua foi alvo da coleta de amostras pela missão chinesa Chang'e-6 em 2024?",
+    "option_a": "Mar da Tranquilidade",
+    "option_b": "Cratera Tycho",
+    "option_c": "Oceano das Tormentas",
+    "option_d": "Bacia Polo Sul-Aitken",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Quais dois países do Leste Europeu passaram a integrar plenamente as fronteiras terrestres do Espaço Schengen em 1º de janeiro de 2025?",
+    "option_a": "Sérvia e Montenegro",
+    "option_b": "Bulgária e Romênia",
+    "option_c": "Ucrânia e Moldávia",
+    "option_d": "Albânia e Macedônia do Norte",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país da África Austral empossou em novembro de 2024 o presidente Duma Boko após a primeira derrota eleitoral do partido governante em 58 anos?",
+    "option_a": "Namíbia",
+    "option_b": "Zâmbia",
+    "option_c": "Botsuana",
+    "option_d": "Moçambique",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual ex-primeiro-ministro neerlandês assumiu o cargo de secretário-geral da OTAN em outubro de 2024, sucedendo Jens Stoltenberg?",
+    "option_a": "Mark Rutte",
+    "option_b": "Charles Michel",
+    "option_c": "Alexander De Croo",
+    "option_d": "Xavier Bettel",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do mecanismo de pagamento de serviços ambientais ou acordo de biodiversidade aprovado na COP16 em Cali (2024) para compartilhar benefícios do uso de sequências genéticas digitais (DSI)?",
+    "option_a": "Fundo de Cali",
+    "option_b": "Fundo de Cartagena",
+    "option_c": "Fundo de Bogotá",
+    "option_d": "Fundo de Quito",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país asiático promulgou em 2024 uma nova lei de segurança nacional conhecida localmente como Artigo 23 em sua Região Administrativa Especial?",
+    "option_a": "Singapura",
+    "option_b": "Taiwan",
+    "option_c": "Coreia do Sul",
+    "option_d": "Hong Kong (China)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da diretiva europeia que regula especificamente o dever de diligência de empresas sobre cadeias produtivas e sustentabilidade (CSDDD), aprovada em 2024?",
+    "option_a": "Corporate Sustainability Due Diligence Directive",
+    "option_b": "Single European Sky Regulation",
+    "option_c": "European Banking Authority Charter",
+    "option_d": "Schengen Border Modernization Act",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual instituição internacional abriu um processo consultivo inédito e audiências públicas em dezembro de 2024 sobre as obrigações jurídicas dos Estados diante das mudanças climáticas?",
+    "option_a": "Tribunal Penal Internacional (TPI)",
+    "option_b": "Corte Internacional de Justiça (CIJ)",
+    "option_c": "Órgão de Apelação da OMC",
+    "option_d": "Corte Europeia de Direitos Humanos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual nação insular do Pacífico liderou a campanha diplomática que levou a Assembleia Geral da ONU a solicitar um parecer consultivo da Corte Internacional de Justiça sobre o clima?",
+    "option_a": "Fiji",
+    "option_b": "Samoa",
+    "option_c": "Tonga",
+    "option_d": "Vanuatu",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual doença infecciosa teve a primeira vacina pré-qualificada pela OMS contra a variante clado Ib ou ganhou aprovação com a vacina R21/Matrix-M em 2023 para proteção infantil em larga escala?",
+    "option_a": "Dengue hemorrágica",
+    "option_b": "Tuberculose resistente",
+    "option_c": "Malária",
+    "option_d": "Doença de Chagas",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual cidade brasileira recebeu em 2024 a reunião ministerial de Finanças do G20 que aprovou a declaração conjunta sobre tributação justa e cooperação internacional?",
+    "option_a": "São Paulo",
+    "option_b": "Recife",
+    "option_c": "Rio de Janeiro",
+    "option_d": "Porto Alegre",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual tratado internacional de controle de armas nucleares entre Estados Unidos e Rússia teve sua participação suspensa pela Rússia em fevereiro de 2023?",
+    "option_a": "Novo START (New START)",
+    "option_b": "Tratado de Não Proliferação (TNP)",
+    "option_c": "Tratado de Tlatelolco",
+    "option_d": "Acordo SALT I",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país passou a exigir a partir de 2024 a autorização eletrônica prévia ETA para visitantes de diversas nacionalidades isentas de visto, seguindo tendência semelhante ao ESTA?",
+    "option_a": "Suíça",
+    "option_b": "Reino Unido",
+    "option_c": "Noruega",
+    "option_d": "Irlanda",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país do Leste Asiático atingiu em 2023 e 2024 a menor taxa de fecundidade do mundo, abaixo de 0,8 filho por mulher?",
+    "option_a": "Japão",
+    "option_b": "Tailândia",
+    "option_c": "Vietnã",
+    "option_d": "Coreia do Sul",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do satélite franco-chinês lançado em junho de 2024 para estudar explosões de raios gama no universo distante?",
+    "option_a": "CHEOPS",
+    "option_b": "SVOM",
+    "option_c": "IXPE",
+    "option_d": "XRISM",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país europeu lançou o conceito de 'Zeitenwende' (ponto de inflexão) após 2022 para reestruturar sua política de defesa e energia?",
+    "option_a": "França",
+    "option_b": "Polônia",
+    "option_c": "Suécia",
+    "option_d": "Alemanha",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual startup europeia de inteligência artificial sediada em Paris ganhou projeção global ao lançar modelos como o Mixtral e o Mistral Large?",
+    "option_a": "Aleph Alpha",
+    "option_b": "Stability AI",
+    "option_c": "Mistral AI",
+    "option_d": "Cohere",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual lei brasileira de 2023 instituiu a Política Nacional de Manejo Integrado do Fogo para prevenção e combate a incêndios florestais no país?",
+    "option_a": "Lei nº 14.944/2024",
+    "option_b": "Lei nº 9.605/1998",
+    "option_c": "Lei nº 12.651/2012",
+    "option_d": "Lei nº 6.938/1981",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual empresa britânica de semicondutores, cuja arquitetura de processadores domina smartphones no mundo, realizou grande IPO na Nasdaq em 2023?",
+    "option_a": "ASML",
+    "option_b": "Infineon",
+    "option_c": "Arm Holdings",
+    "option_d": "STMicroelectronics",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual empresa holandesa detém praticamente o monopólio mundial das máquinas de litografia ultravioleta extrema (EUV) usadas na produção dos chips mais avançados?",
+    "option_a": "ASML",
+    "option_b": "Philips",
+    "option_c": "Zeiss",
+    "option_d": "NXP",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país aprovou em 2024 uma proibição pioneira do acesso às redes sociais para menores de 16 anos?",
+    "option_a": "Canadá",
+    "option_b": "Nova Zelândia",
+    "option_c": "Irlanda",
+    "option_d": "Austrália",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual decisão histórica foi tomada pelo Parlamento da França em março de 2024, tornando o país o primeiro a incluir explicitamente o direito ao aborto na Constituição?",
+    "option_a": "Aprovação em referendo municipal em Paris",
+    "option_b": "Inscrição da 'liberdade garantida' de recorrer ao aborto na Constituição",
+    "option_c": "Criação de tribunal constitucional exclusivo de saúde",
+    "option_d": "Transferência do tema para tratados do Conselho da Europa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual empresa espacial privada realizou com sucesso em outubro de 2024 a captura em voo do propulsor Super Heavy usando os braços mecânicos da torre de lançamento ('Mechazilla')?",
+    "option_a": "Blue Origin",
+    "option_b": "Rocket Lab",
+    "option_c": "United Launch Alliance",
+    "option_d": "SpaceX",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual documento aprovado pelos chefes de Estado do BRICS na cúpula de outubro de 2024 formalizou a categoria de 'países parceiros' do bloco?",
+    "option_a": "Declaração de Joanesburgo II (2023)",
+    "option_b": "Tratado de Brasília (2009)",
+    "option_c": "Declaração de Kazan (2024)",
+    "option_d": "Consenso de Pequim (2022)",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país do Sul da Ásia enfrentou em agosto de 2024 a renúncia e fuga da primeira-ministra Sheikh Hasina após protestos estudantis?",
+    "option_a": "Nepal",
+    "option_b": "Bangladesh",
+    "option_c": "Sri Lanka",
+    "option_d": "Butão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual economista brasileiro foi nomeado pelo presidente Lula em 2024 para assumir a presidência do Banco Central a partir de 2025?",
+    "option_a": "Gabriel Galípolo",
+    "option_b": "Bernard Appy",
+    "option_c": "Marcos Lisboa",
+    "option_d": "Armínio Fraga",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual secretaria extraordinária do Ministério da Fazenda foi criada em 2023 sob liderança de Bernard Appy para formular e coordenar a Reforma Tributária do consumo?",
+    "option_a": "Conselho Nacional de Política Monetária",
+    "option_b": "Secretaria Extraordinária da Reforma Tributária",
+    "option_c": "Superintendência de Comércio Exterior",
+    "option_d": "Agência Federal de Dívida Pública",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual agência da ONU coordenou em 2023 e 2024 as negociações para o primeiro tratado global juridicamente vinculante contra a poluição plástica?",
+    "option_a": "OMC (Organização Mundial do Comércio)",
+    "option_b": "OIT (Organização Internacional do Trabalho)",
+    "option_c": "PNUMA (Programa das Nações Unidas para o Meio Ambiente)",
+    "option_d": "UIT (União Internacional de Telecomunicações)",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual sigla refere-se ao Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa aprovado em lei no Brasil em dezembro de 2024?",
+    "option_a": "RenovaBio",
+    "option_b": "Procel",
+    "option_c": "SIN",
+    "option_d": "SBCE",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país da América do Norte assumiu o protagonismo na imposição de tarifas de 100% sobre veículos elétricos chineses em 2024, seguido por medidas similares do Canadá?",
+    "option_a": "México",
+    "option_b": "Estados Unidos",
+    "option_c": "Groenlândia",
+    "option_d": "Panamá",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país da Europa realizou em junho de 2024 eleições parlamentares antecipadas convocadas pelo presidente Emmanuel Macron após o resultado nas eleições europeias?",
+    "option_a": "Bélgica",
+    "option_b": "Suíça",
+    "option_c": "França",
+    "option_d": "Portugal",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual rede de satélite de navegação civil global operada pela União Europeia entrou em fase operacional avançada com serviço de alta precisão?",
+    "option_a": "BeiDou",
+    "option_b": "GLONASS",
+    "option_c": "NavIC",
+    "option_d": "Galileo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país africano foi o primeiro a iniciar a aplicação rotineira da vacina contra malária RTS,S em campanha infantil nacional, em janeiro de 2024?",
+    "option_a": "Quênia",
+    "option_b": "Camarões",
+    "option_c": "Nigéria",
+    "option_d": "Angola",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país sul-americano aprovou em maio de 2023 uma lei criando o 'royalty da mineração' voltado a grandes produtoras de cobre e lítio?",
+    "option_a": "Bolívia",
+    "option_b": "Peru",
+    "option_c": "Colômbia",
+    "option_d": "Chile",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual arquitetura de rede neural proposta em 2017 no artigo 'Attention Is All You Need' serve de base para os grandes modelos de linguagem atuais?",
+    "option_a": "Perceptron simples",
+    "option_b": "Máquina de Boltzmann restrita",
+    "option_c": "Transformer",
+    "option_d": "Árvore de decisão C4.5",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual sigla designa a Lei dos Serviços Digitais da União Europeia, que exige maior transparência algorítmica e combate a conteúdo ilegal em grandes plataformas on-line?",
+    "option_a": "NIS2",
+    "option_b": "DORA",
+    "option_c": "DSA (Digital Services Act)",
+    "option_d": "eIDAS",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual cidade brasileira recebeu em 2024 a inauguração do laboratório de máxima contenção biológica (NB4) vinculado ao projeto Orion no CNPEM?",
+    "option_a": "Campinas",
+    "option_b": "São Carlos",
+    "option_c": "Belo Horizonte",
+    "option_d": "Porto Alegre",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual programa federal brasileiro lançado em 2024 busca impulsionar a neoindustrialização sustentável até 2033 com seis missões estratégicas?",
+    "option_a": "Plano Verão",
+    "option_b": "Nova Indústria Brasil (NIB)",
+    "option_c": "Programa Brasil Competitivo",
+    "option_d": "Inovar-Auto II",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do satélite brasileiro de observação da Terra desenvolvido pelo INPE em parceria com a China na série sino-brasileira?",
+    "option_a": "SGDC",
+    "option_b": "Amazônia-1",
+    "option_c": "SCD-2",
+    "option_d": "CBERS",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual satélite totalmente projetado, integrado e testado no Brasil foi lançado em fevereiro de 2021 para monitorar o desmatamento na Amazônia?",
+    "option_a": "Amazônia-1",
+    "option_b": "Brasilsat B1",
+    "option_c": "Star One D2",
+    "option_d": "CBERS-4A",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual mecanismo europeu de liquidação e pagamento instantâneo em euros integra transferências na área SEPA?",
+    "option_a": "FedNow",
+    "option_b": "TIPS (TARGET Instant Payment Settlement)",
+    "option_c": "SPEI",
+    "option_d": "UPI",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual é a sigla do sistema de pagamentos instantâneos da Índia que inspirou debates internacionais sobre infraestrutura pública digital ao lado do Pix?",
+    "option_a": "PromptPay",
+    "option_b": "Faster Payments",
+    "option_c": "UPI (Unified Payments Interface)",
+    "option_d": "DuitNow",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país emitiu o primeiro título soberano sustentável ('Títulos Soberanos Sustentáveis') no mercado internacional pelo Tesouro Nacional em novembro de 2023?",
+    "option_a": "Paraguai",
+    "option_b": "Bolívia",
+    "option_c": "Venezuela",
+    "option_d": "Brasil",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual economista brasileiro presidiu o Banco Interamericano de Desenvolvimento (BID) a partir de dezembro de 2022?",
+    "option_a": "Ilan Goldfajn",
+    "option_b": "Gustavo Franco",
+    "option_c": "Pedro Malan",
+    "option_d": "Pérsio Arida",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual cidade do Quênia sediou em setembro de 2023 a primeira Cúpula Africana do Clima?",
+    "option_a": "Addis Abeba",
+    "option_b": "Nairóbi",
+    "option_c": "Kigali",
+    "option_d": "Acra",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual corte internacional emitiu mandados de prisão em novembro de 2024 contra Benjamin Netanyahu, Yoav Gallant e Mohammed Deif?",
+    "option_a": "Corte Permanente de Arbitragem",
+    "option_b": "Corte Interamericana de Direitos Humanos",
+    "option_c": "Tribunal Penal Internacional (TPI)",
+    "option_d": "Tribunal Internacional do Direito do Mar",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país apresentou em dezembro de 2023 o processo contra Israel na Corte Internacional de Justiça acusando violações da Convenção do Genocídio em Gaza?",
+    "option_a": "Turquia",
+    "option_b": "Egito",
+    "option_c": "Argélia",
+    "option_d": "África do Sul",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual mecanismo de transição tributária previsto na EC nº 132/2023 garante redução de 100% nas alíquotas de IBS e CBS para itens específicos da Cesta Básica Nacional de Alimentos?",
+    "option_a": "Alíquota zero na Cesta Básica Nacional",
+    "option_b": "Cashback integral no atacado",
+    "option_c": "Imposto único aduaneiro",
+    "option_d": "Isenção exclusiva para exportações de soja",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual instrumento social previsto na Reforma Tributária brasileira devolve parte dos impostos pagos sobre consumo às famílias de baixa renda?",
+    "option_a": "Drawback",
+    "option_b": "Cashback tributário",
+    "option_c": "Refis",
+    "option_d": "Substituição tributária para frente",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país lançou em 2023 o sistema de pagamentos instantâneos FedNow, operado pelo seu banco central?",
+    "option_a": "Reino Unido",
+    "option_b": "Canadá",
+    "option_c": "Estados Unidos",
+    "option_d": "Austrália",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país da América Latina realizou em 2024 uma ampla reforma constitucional do Poder Judiciário estabelecendo eleição popular de juízes e ministros da Suprema Corte?",
+    "option_a": "Colômbia",
+    "option_b": "Chile",
+    "option_c": "Peru",
+    "option_d": "México",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Como são denominados os 10 países eleitos para integrar o Conselho de Segurança da ONU com mandatos de dois anos e sem poder de veto?",
+    "option_a": "Observadores permanentes do G7",
+    "option_b": "Membros com poder de veto absoluto",
+    "option_c": "Comissários regionais vitalícios",
+    "option_d": "Membros não permanentes",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual órgão brasileiro de controle ambiental emitiu em maio de 2023 parecer técnico inicial indeferindo a licença de perfuração no bloco FZA-M-59, na bacia da Foz do Amazonas?",
+    "option_a": "ANP",
+    "option_b": "Ibama",
+    "option_c": "ANA",
+    "option_d": "CPRM",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual missão espacial privada de setembro de 2024 realizou a primeira caminhada espacial não governamental, comandada por Jared Isaacman?",
+    "option_a": "Inspiration4",
+    "option_b": "Ax-1",
+    "option_c": "Polaris Dawn",
+    "option_d": "DearMoon",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual ano foi confirmado pela Organização Meteorológica Mundial (OMM) e pelo serviço Copernicus como o primeiro ano civil a ultrapassar 1,5 °C acima da média pré-industrial?",
+    "option_a": "2016",
+    "option_b": "2020",
+    "option_c": "2022",
+    "option_d": "2024",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual centro europeu de monitoramento climático publica relatórios mensais de temperatura global citados amplamente em análises sobre 2023 e 2024?",
+    "option_a": "Serviço de Mudanças Climáticas Copernicus (C3S)",
+    "option_b": "Centro Meteorológico do Pacífico Sul",
+    "option_c": "Observatório de Mauna Kea",
+    "option_d": "Agência Ártica de Tromsø",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país sofreu uma crise energética e apagões severos em 2024 atribuídos à forte estiagem em suas hidrelétricas, levando a racionamentos de até 14 horas diárias?",
+    "option_a": "Paraguai",
+    "option_b": "Equador",
+    "option_c": "Uruguai",
+    "option_d": "Costa Rica",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país caribenho enfrenta uma grave crise de segurança com controle territorial de gangues em sua capital Porto Príncipe, motivando missão internacional liderada pelo Quênia?",
+    "option_a": "República Dominicana",
+    "option_b": "Jamaica",
+    "option_c": "Haiti",
+    "option_d": "Barbados",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual tecnologia brasileira de biocombustível avançado para aviação recebeu destaque na agenda de transição energética e na Lei do Combustível do Futuro?",
+    "option_a": "GNV aeronáutico",
+    "option_b": "Carvão pulverizado",
+    "option_c": "Óleo xisto bruto",
+    "option_d": "SAF (Combustível Sustentável de Aviação)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual lei brasileira sancionada em outubro de 2024 instituiu programas para ampliar a mistura de etanol e biodiesel e fomentar SAF, biometano e captura de carbono?",
+    "option_a": "Lei do Combustível do Futuro (Lei 14.993/2024)",
+    "option_b": "Lei do Pré-Sal (Lei 12.351/2010)",
+    "option_c": "Lei do Gás (Lei 14.134/2021)",
+    "option_d": "Lei dos Portos (Lei 12.815/2013)",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual é a sigla da técnica geológica de captura e armazenamento subterrâneo de dióxido de carbono prevista em marcos regulatórios de descarbonização?",
+    "option_a": "HVAC",
+    "option_b": "CCS (Carbon Capture and Storage)",
+    "option_c": "FOB",
+    "option_d": "OLED",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual inovação de formato foi introduzida pelo Brasil na presidência do G20 em 2024 ao reunir movimentos sociais e sociedade civil antes da cúpula de líderes?",
+    "option_a": "G7 Financeiro",
+    "option_b": "Fórum de Bretton Woods",
+    "option_c": "G20 Social",
+    "option_d": "Conselho de Davos Sul",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual histórico museu brasileiro localizado na Quinta da Boa Vista, no Rio de Janeiro, teve sua fachada restaurada e iniciou reabertura gradual após o incêndio de 2018?",
+    "option_a": "Museu Paulista (Ipiranga)",
+    "option_b": "MASP",
+    "option_c": "Inhotim",
+    "option_d": "Museu Nacional (UFRJ)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual prática da empresa Tools for Humanity (projeto Worldcoin) levou autoridades de proteção de dados de países europeus como Espanha e Portugal a impor suspensões temporárias em 2024?",
+    "option_a": "Coleta de dados biométricos por escaneamento de íris",
+    "option_b": "Licenciamento de satélites geoestacionários",
+    "option_c": "Emissão de títulos públicos em yuan",
+    "option_d": "Mineração submarina no Atlântico Norte",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual empresa chinesa lançou em 2024 o jogo 'Black Myth: Wukong', marco de projeção global da indústria chinesa de games AAA?",
+    "option_a": "miHoYo",
+    "option_b": "Game Science",
+    "option_c": "NetEase",
+    "option_d": "Krafton",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual cineasta francesa venceu a Palma de Ouro em Cannes e o Oscar de Melhor Roteiro Original pelo drama judicial 'Anatomia de uma Queda'?",
+    "option_a": "Céline Sciamma",
+    "option_b": "Julia Ducournau",
+    "option_c": "Justine Triet",
+    "option_d": "Claire Denis",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual cidade brasileira recebeu o título de Capital Mundial do Livro pela UNESCO para o período iniciado em abril de 2025?",
+    "option_a": "São Paulo",
+    "option_b": "Belo Horizonte",
+    "option_c": "Porto Alegre",
+    "option_d": "Rio de Janeiro",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual agência da ONU proclamou 2025 como o Ano Internacional da Ciência e Tecnologia Quântica?",
+    "option_a": "UNESCO",
+    "option_b": "FAO",
+    "option_c": "OMS",
+    "option_d": "UNHCR",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual organismo econômico brasileiro lançou em 2023 o Plano de Transformação Ecológica estruturado em seis eixos, incluindo finanças sustentáveis e bioeconomia?",
+    "option_a": "Ministério das Comunicações",
+    "option_b": "Ministério da Fazenda",
+    "option_c": "Ministério do Esporte",
+    "option_d": "Ministério da Defesa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país sediou em novembro de 2023 a primeira Cúpula Global sobre Segurança da Inteligência Artificial, em Bletchley Park?",
+    "option_a": "Estados Unidos",
+    "option_b": "França",
+    "option_c": "Reino Unido",
+    "option_d": "Alemanha",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual documento foi assinado por 28 países e pela União Europeia durante a cúpula de segurança de inteligência artificial realizada no Reino Unido em 2023?",
+    "option_a": "Carta de Genebra sobre Algoritmos",
+    "option_b": "Pacto de Paris sobre Dados",
+    "option_c": "Tratado de Seul sobre Robótica",
+    "option_d": "Declaração de Bletchley",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país se tornou membro pleno da Organização Mundial do Comércio (OMC) em 2024 durante a 13ª Conferência Ministerial em Abu Dhabi, ao lado das Ilhas Comores?",
+    "option_a": "Timor-Leste",
+    "option_b": "Andorra",
+    "option_c": "Sérvia",
+    "option_d": "Belarus",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual país da África Central integra a Comunidade dos Países de Língua Portuguesa (CPLP) e aboliu a pena de morte em seu código penal em 2022?",
+    "option_a": "São Tomé e Príncipe",
+    "option_b": "Guiné Equatorial",
+    "option_c": "Cabo Verde",
+    "option_d": "Angola",
+    "correct_option": "B"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual acordo multilateral de cooperação científica e espacial liderado pelos Estados Unidos conta com a adesão do Brasil desde 2021 para exploração pacífica da Lua e de Marte?",
+    "option_a": "Convenção Lunar de Viena",
+    "option_b": "Programa Horizon Moon",
+    "option_c": "Acordos Artemis",
+    "option_d": "Pacto Copernicus-Sul",
+    "correct_option": "C"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual norma sancionada pelo Congresso Nacional em dezembro de 2023 instituiu a cobrança periódica ('come-cotas') sobre fundos exclusivos e a tributação anual de investimentos no exterior?",
+    "option_a": "Lei nº 14.754/2023",
+    "option_b": "Lei nº 11.101/2005",
+    "option_c": "Lei nº 8.666/1993",
+    "option_d": "Lei nº 13.467/2017",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual empresa brasileira de saneamento foi privatizada pelo governo de São Paulo em julho de 2024 por meio de oferta de ações na bolsa?",
+    "option_a": "Copasa",
+    "option_b": "Sanepar",
+    "option_c": "Cedae",
+    "option_d": "Sabesp",
+    "correct_option": "D"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual índice ou relatório anual publicado pelo Fórum Econômico Mundial analisa os principais riscos de curto e longo prazo para a economia global?",
+    "option_a": "Relatório de Riscos Globais (Global Risks Report)",
+    "option_b": "Índice Big Mac",
+    "option_c": "Livro Bege Global",
+    "option_d": "Relatório de Desenvolvimento Humano",
+    "correct_option": "A"
+  },
+  {
+    "category": "Atualidades",
+    "difficulty": 3,
+    "prompt": "Qual termo econômico ganhou destaque em 2023 e 2024 ao descrever o processo de desaceleração da inflação sem necessariamente haver queda generalizada no nível de preços?",
+    "option_a": "Hiperinflação",
+    "option_b": "Desinflação",
+    "option_c": "Dolarização",
+    "option_d": "Moratória",
+    "correct_option": "B"
+  }
+]

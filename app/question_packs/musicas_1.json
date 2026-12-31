@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor ficou conhecido mundialmente como o \"Rei do Pop\"?",
+    "option_a": "Michael Jackson",
+    "option_b": "Prince",
+    "option_c": "Elvis Presley",
+    "option_d": "Stevie Wonder",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda britânica lançou os sucessos \"Bohemian Rhapsody\" e \"We Will Rock You\"?",
+    "option_a": "The Rolling Stones",
+    "option_b": "Queen",
+    "option_c": "Led Zeppelin",
+    "option_d": "Pink Floyd",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual dupla sertaneja lançou o clássico \"Evidências\" em 1990?",
+    "option_a": "Zezé Di Camargo & Luciano",
+    "option_b": "Leandro & Leonardo",
+    "option_c": "Chitãozinho & Xororó",
+    "option_d": "Bruno & Marrone",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual instrumento musical possui normalmente 6 cordas e é muito usado no sertanejo, MPB e rock?",
+    "option_a": "Violino",
+    "option_b": "Flauta",
+    "option_c": "Trompete",
+    "option_d": "Violão",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor brasileiro é apelidado de \"O Rei\" da música brasileira?",
+    "option_a": "Caetano Veloso",
+    "option_b": "Roberto Carlos",
+    "option_c": "Tim Maia",
+    "option_d": "Gilberto Gil",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual é a primeira nota da escala musical diatônica tradicional?",
+    "option_a": "Ré",
+    "option_b": "Mi",
+    "option_c": "Fá",
+    "option_d": "Dó",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Quem foi o vocalista da banda brasileira Legião Urbana?",
+    "option_a": "Renato Russo",
+    "option_b": "Cazuza",
+    "option_c": "Herbert Vianna",
+    "option_d": "Chorão",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora norte-americana é dona dos hits \"Shake It Off\" e \"Blank Space\"?",
+    "option_a": "Katy Perry",
+    "option_b": "Adele",
+    "option_c": "Taylor Swift",
+    "option_d": "Ariana Grande",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual música de Tom Jobim e Vinícius de Moraes começa com os versos \"Olha que coisa mais linda, mais cheia de graça\"?",
+    "option_a": "Águas de Março",
+    "option_b": "Chega de Saudade",
+    "option_c": "Garota de Ipanema",
+    "option_d": "Corcovado",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora brasileira ficou mundialmente famosa com o hit \"Envolver\"?",
+    "option_a": "Anitta",
+    "option_b": "Luísa Sonza",
+    "option_c": "Ludmilla",
+    "option_d": "Pabllo Vittar",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da canção tema principal da animação \"Frozen\" (2013), cantada por Idina Menzel na versão original?",
+    "option_a": "A Whole New World",
+    "option_b": "Circle of Life",
+    "option_c": "How Far I'll Go",
+    "option_d": "Let It Go",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual grupo de rap paulistano lançou o álbum clássico \"Sobrevivendo no Inferno\"?",
+    "option_a": "Planet Hemp",
+    "option_b": "Racionais MC's",
+    "option_c": "Pavilhão 9",
+    "option_d": "MV Bill",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor é conhecido como \"Rainha do Rock Brasileiro\"?",
+    "option_a": "Marisa Monte",
+    "option_b": "Cássia Eller",
+    "option_c": "Pitty",
+    "option_d": "Rita Lee",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda britânica era formada por John Lennon, Paul McCartney, George Harrison e Ringo Starr?",
+    "option_a": "The Who",
+    "option_b": "The Doors",
+    "option_c": "The Beatles",
+    "option_d": "The Police",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora ficou conhecida como a \"Rainha da Sofrência\" no sertanejo brasileiro?",
+    "option_a": "Simone Mendes",
+    "option_b": "Marília Mendonça",
+    "option_c": "Maiara",
+    "option_d": "Paula Fernandes",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Quantas notas musicais básicas existem na escala diatônica tradicional (dó, ré, mi...)?",
+    "option_a": "7",
+    "option_b": "5",
+    "option_c": "9",
+    "option_d": "12",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda brasileira cantava os sucessos \"Pelados em Santos\" e \"Vira-Vira\"?",
+    "option_a": "Mamonas Assassinas",
+    "option_b": "Raimundos",
+    "option_c": "Skank",
+    "option_d": "Jota Quest",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual instrumento musical de teclas pretas e brancas é tocado pressionando suas teclas com os dedos?",
+    "option_a": "Violoncelo",
+    "option_b": "Piano",
+    "option_c": "Harpa",
+    "option_d": "Bateria",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor brasileiro de samba é famoso pelas músicas \"Deixa a Vida Me Levar\" e \"Camarão que Dorme a Onda Leva\"?",
+    "option_a": "Martinho da Vila",
+    "option_b": "Jorge Aragão",
+    "option_c": "Zeca Pagodinho",
+    "option_d": "Diogo Nogueira",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora cantou \"My Heart Will Go On\", tema do filme \"Titanic\" (1997)?",
+    "option_a": "Whitney Houston",
+    "option_b": "Mariah Carey",
+    "option_c": "Madonna",
+    "option_d": "Celine Dion",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor brasileiro é famoso pelas músicas \"Maluco Beleza\" e \"Metamorfose Ambulante\"?",
+    "option_a": "Belchior",
+    "option_b": "Raul Seixas",
+    "option_c": "Alceu Valença",
+    "option_d": "Zé Ramalho",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual gênero musical brasileiro surgiu no Rio de Janeiro no início do século XX e está ligado ao Carnaval e às escolas de samba?",
+    "option_a": "Bossa Nova",
+    "option_b": "Forró",
+    "option_c": "Modão",
+    "option_d": "Samba",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual artista norte-americano lançou os sucessos \"Uptown Funk\" (com Mark Ronson) e \"Just the Way You Are\"?",
+    "option_a": "Bruno Mars",
+    "option_b": "Justin Timberlake",
+    "option_c": "Ed Sheeran",
+    "option_d": "The Weeknd",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual grupo brasileiro de pagode dos anos 1990 lançou o sucesso \"Cheia de Manias\"?",
+    "option_a": "Só Pra Contrariar",
+    "option_b": "Exaltasamba",
+    "option_c": "Raça Negra",
+    "option_d": "Katinguelê",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor e compositor brasileiro lançou os sucessos \"Não Quero Dinheiro (Só Quero Amar)\" e \"Azul da Cor do Mar\"?",
+    "option_a": "Jorge Ben Jor",
+    "option_b": "Djavan",
+    "option_c": "Tim Maia",
+    "option_d": "Lulu Santos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual rapper norte-americano estrelou o filme semiautobiográfico \"8 Mile\" (2002) e cantou \"Lose Yourself\"?",
+    "option_a": "Eminem",
+    "option_b": "Snoop Dogg",
+    "option_c": "Jay-Z",
+    "option_d": "50 Cent",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora baiana puxa trios elétricos com sucessos como \"Sorte Grande (Poeira)\" e \"Festa\"?",
+    "option_a": "Claudia Leitte",
+    "option_b": "Daniela Mercury",
+    "option_c": "Margareth Menezes",
+    "option_d": "Ivete Sangalo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda norte-americana de rock foi liderada por Kurt Cobain e lançou \"Smells Like Teen Spirit\"?",
+    "option_a": "Pearl Jam",
+    "option_b": "Nirvana",
+    "option_c": "Foo Fighters",
+    "option_d": "Green Day",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora britânica lançou os álbuns \"21\" e \"25\" e os sucessos \"Rolling in the Deep\" e \"Hello\"?",
+    "option_a": "Amy Winehouse",
+    "option_b": "Dua Lipa",
+    "option_c": "Jessie J",
+    "option_d": "Adele",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual dupla de funk carioca lançou nos anos 1990 os hits \"Só Love\" e \"Nosso Sonho\"?",
+    "option_a": "Cidinho & Doca",
+    "option_b": "Pepê & Neném",
+    "option_c": "Claudinho & Buchecha",
+    "option_d": "Bonde do Tigrão",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do instrumento de percussão formado por tambores e pratos tocado com baquetas e pedais?",
+    "option_a": "Acordeão",
+    "option_b": "Bateria",
+    "option_c": "Saxofone",
+    "option_d": "Baixo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual música do filme \"O Rei Leão\" (1994) significa \"sem problemas\" em suaíli?",
+    "option_a": "Hakuna Matata",
+    "option_b": "Ciclo Sem Fim",
+    "option_c": "Nesta Noite o Amor Chegou",
+    "option_d": "O Que Eu Quero Mais É Ser Rei",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor sertanejo ficou conhecido pelo bordão \"Tchê Tcherere Tchê Tchê\" na música \"Balada\"?",
+    "option_a": "Gusttavo Lima",
+    "option_b": "Michel Teló",
+    "option_c": "Luan Santana",
+    "option_d": "Cristiano Araújo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora pop norte-americana lançou os sucessos \"Poker Face\", \"Bad Romance\" e \"Shallow\"?",
+    "option_a": "Rihanna",
+    "option_b": "Lady Gaga",
+    "option_c": "Britney Spears",
+    "option_d": "Christina Aguilera",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda brasileira de rock tinha Chorão como vocalista?",
+    "option_a": "O Rappa",
+    "option_b": "CPM 22",
+    "option_c": "Charlie Brown Jr.",
+    "option_d": "Detonautas",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Na música, qual termo designa um conjunto de quatro músicos ou cantores?",
+    "option_a": "Trio",
+    "option_b": "Dueto",
+    "option_c": "Quinteto",
+    "option_d": "Quarteto",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor sertanejo lançou o sucesso internacional \"Ai Se Eu Te Pego\" em 2011?",
+    "option_a": "Luan Santana",
+    "option_b": "Michel Teló",
+    "option_c": "João Bosco",
+    "option_d": "Eduardo Costa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor e compositor brasileiro escreveu clássicos da MPB como \"Construção\" e \"A Banda\"?",
+    "option_a": "Caetano Veloso",
+    "option_b": "Gilberto Gil",
+    "option_c": "Milton Nascimento",
+    "option_d": "Chico Buarque",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do álbum de Michael Jackson que traz a faixa \"Billie Jean\" e é o mais vendido da história?",
+    "option_a": "Thriller",
+    "option_b": "Bad",
+    "option_c": "Dangerous",
+    "option_d": "Off the Wall",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora pop é chamada de \"Queen B\" pelos fãs e lançou \"Single Ladies\" e \"Crazy in Love\"?",
+    "option_a": "Nicki Minaj",
+    "option_b": "Alicia Keys",
+    "option_c": "Beyoncé",
+    "option_d": "Jennifer Lopez",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda brasileira de rock lançou os sucessos \"Tempo Perdido\" e \"Pais e Filhos\"?",
+    "option_a": "Titãs",
+    "option_b": "Os Paralamas do Sucesso",
+    "option_c": "Legião Urbana",
+    "option_d": "Capital Inicial",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual funkeiro paulista lançou o sucesso \"Olha a Explosão\" em 2016?",
+    "option_a": "MC Kevinho",
+    "option_b": "MC Fioti",
+    "option_c": "MC Gui",
+    "option_d": "MC Pedrinho",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual instrumento de sopro feito geralmente de metal é muito associado ao jazz e possui formato curvo característico?",
+    "option_a": "Clarinete",
+    "option_b": "Oboé",
+    "option_c": "Fagote",
+    "option_d": "Saxofone",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora brasileira interpretou clássicos como \"Águas de Março\" (com Tom Jobim) e \"Como Nossos Pais\"?",
+    "option_a": "Gal Costa",
+    "option_b": "Elis Regina",
+    "option_c": "Maria Bethânia",
+    "option_d": "Nara Leão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora de Barbados lançou os sucessos \"Umbrella\" e \"Diamonds\"?",
+    "option_a": "Shakira",
+    "option_b": "Sia",
+    "option_c": "Miley Cyrus",
+    "option_d": "Rihanna",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual dupla sertaneja lançou o clássico \"É o Amor\" em 1991?",
+    "option_a": "Chitãozinho & Xororó",
+    "option_b": "Gian & Giovani",
+    "option_c": "Zezé Di Camargo & Luciano",
+    "option_d": "João Paulo & Daniel",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda norte-americana de rock lançou os sucessos \"Sweet Child O' Mine\" e \"Welcome to the Jungle\"?",
+    "option_a": "Bon Jovi",
+    "option_b": "Guns N' Roses",
+    "option_c": "Aerosmith",
+    "option_d": "Metallica",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora ficou conhecida como a \"Rainha do Pop\" desde os anos 1980, com hits como \"Like a Virgin\"?",
+    "option_a": "Madonna",
+    "option_b": "Cyndi Lauper",
+    "option_c": "Cher",
+    "option_d": "Janet Jackson",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual dupla de funk carioca lançou o clássico \"Rap da Felicidade\" nos anos 1990?",
+    "option_a": "Cidinho & Doca",
+    "option_b": "MC Marcinho",
+    "option_c": "Buchecha",
+    "option_d": "MC Bob Rum",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor brasileiro é autor de \"País Tropical\" e \"Mas Que Nada\"?",
+    "option_a": "João Gilberto",
+    "option_b": "Jorge Ben Jor",
+    "option_c": "Toquinho",
+    "option_d": "Ivan Lins",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual grupo de pagode era liderado por Alexandre Pires nos anos 1990?",
+    "option_a": "Art Popular",
+    "option_b": "Negritude Júnior",
+    "option_c": "Só Pra Contrariar",
+    "option_d": "Karamele",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual compositor criou a famosa trilha sonora da saga \"Star Wars\"?",
+    "option_a": "Hans Zimmer",
+    "option_b": "Danny Elfman",
+    "option_c": "Ennio Morricone",
+    "option_d": "John Williams",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda brasileira de rock lançou os sucessos \"Epitáfio\" e \"Flores\"?",
+    "option_a": "Barão Vermelho",
+    "option_b": "Titãs",
+    "option_c": "Biquini Cavadão",
+    "option_d": "Kid Abelha",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Na música, qual é a voz feminina mais aguda?",
+    "option_a": "Contralto",
+    "option_b": "Barítono",
+    "option_c": "Tenor",
+    "option_d": "Soprano",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor britânico lançou o sucesso \"Shape of You\"?",
+    "option_a": "Ed Sheeran",
+    "option_b": "Sam Smith",
+    "option_c": "Harry Styles",
+    "option_d": "Shawn Mendes",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor sertanejo ficou famoso ainda jovem com o sucesso \"Meteoro\" em 2009?",
+    "option_a": "Lucas Lucco",
+    "option_b": "Israel Novaes",
+    "option_c": "Luan Santana",
+    "option_d": "Thiago Brava",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor e compositor brasileiro ficou famoso por sucessos como \"Aquarela\" e parcerias com Vinícius de Moraes?",
+    "option_a": "Geraldo Vandré",
+    "option_b": "Paulinho da Viola",
+    "option_c": "Toquinho",
+    "option_d": "Fagner",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda britânica tem Mick Jagger como vocalista e a famosa língua vermelha como símbolo?",
+    "option_a": "The Rolling Stones",
+    "option_b": "The Kinks",
+    "option_c": "Oasis",
+    "option_d": "Blur",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora brasileira é conhecida pelo apelido de \"Marrom\" e por clássicos do samba como \"Não Deixe o Samba Morrer\"?",
+    "option_a": "Leci Brandão",
+    "option_b": "Clara Nunes",
+    "option_c": "Elza Soares",
+    "option_d": "Alcione",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual gênero musical brasileiro mistura elementos do samba, do jazz e do violão intimista, surgido no fim dos anos 1950?",
+    "option_a": "Tropicália",
+    "option_b": "Bossa Nova",
+    "option_c": "Jovem Guarda",
+    "option_d": "Manguebeat",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual grupo de pop britânico revelou Harry Styles, Zayn Malik, Liam Payne, Niall Horan e Louis Tomlinson?",
+    "option_a": "Backstreet Boys",
+    "option_b": "NSYNC",
+    "option_c": "Westlife",
+    "option_d": "One Direction",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual instrumento de cordas é o menor e mais agudo da família dos violinos em uma orquestra?",
+    "option_a": "Contrabaixo",
+    "option_b": "Violoncelo",
+    "option_c": "Violino",
+    "option_d": "Viola de arco",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor brasileiro de rock e MPB liderou o Barão Vermelho antes de seguir carreira solo com \"Exagerado\"?",
+    "option_a": "Frejat",
+    "option_b": "Cazuza",
+    "option_c": "Lobão",
+    "option_d": "Lulu Santos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora pop lançou os hits \"Firework\" e \"Roar\"?",
+    "option_a": "Katy Perry",
+    "option_b": "Pink",
+    "option_c": "Kesha",
+    "option_d": "Demi Lovato",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual grupo sul-coreano de K-pop lançou os sucessos mundiais \"Dynamite\" e \"Butter\"?",
+    "option_a": "BTS",
+    "option_b": "EXO",
+    "option_c": "BIGBANG",
+    "option_d": "Stray Kids",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda mineira de rock/pop lançou os sucessos \"Garota Nacional\" e \"Vamos Fugir\"?",
+    "option_a": "Jota Quest",
+    "option_b": "Skank",
+    "option_c": "Pato Fu",
+    "option_d": "Tianastácia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual sambista brasileiro compôs \"As Rosas Não Falam\" e foi um dos fundadores da Mangueira?",
+    "option_a": "Noel Rosa",
+    "option_b": "Adoniran Barbosa",
+    "option_c": "Cartola",
+    "option_d": "Pixinguinha",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda australiana de rock ficou famosa por hits como \"Back in Black\" e \"Highway to Hell\"?",
+    "option_a": "Kiss",
+    "option_b": "Scorpions",
+    "option_c": "Iron Maiden",
+    "option_d": "AC/DC",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora norte-americana ficou famosa em 2003 com o sucesso \"Crazy in Love\" ao lado de Jay-Z?",
+    "option_a": "Shakira",
+    "option_b": "Beyoncé",
+    "option_c": "Christina Aguilera",
+    "option_d": "Fergie",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor brasileiro ficou conhecido na MPB por músicas como \"Alegria, Alegria\" e \"Sozinho\"?",
+    "option_a": "Gilberto Gil",
+    "option_b": "Ney Matogrosso",
+    "option_c": "Almir Sater",
+    "option_d": "Caetano Veloso",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual música de Survivor ficou eternizada como tema do filme \"Rocky III\" (1982)?",
+    "option_a": "Eye of the Tiger",
+    "option_b": "We Are the Champions",
+    "option_c": "Take My Breath Away",
+    "option_d": "Footloose",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora sertaneja ficou conhecida como \"Boiadeira\" com o hit \"Pipoco\"?",
+    "option_a": "Lauana Prado",
+    "option_b": "Naiara Azevedo",
+    "option_c": "Ana Castela",
+    "option_d": "Yasmin Santos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda britânica lançou os sucessos \"Yellow\", \"Fix You\" e \"Viva La Vida\"?",
+    "option_a": "U2",
+    "option_b": "Radiohead",
+    "option_c": "Coldplay",
+    "option_d": "Keane",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual rapper brasileiro fundou o selo Laboratório Fantasma e lançou o disco \"AmarElo\"?",
+    "option_a": "Emicida",
+    "option_b": "Criolo",
+    "option_c": "Djonga",
+    "option_d": "BK'",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual instrumento é conhecido popularmente no Brasil como \"sanfona\" e é essencial no forró?",
+    "option_a": "Bandolim",
+    "option_b": "Cavaquinho",
+    "option_c": "Pandeiro",
+    "option_d": "Acordeão",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor canadense lançou ainda adolescente o sucesso \"Baby\" em 2010?",
+    "option_a": "Shawn Mendes",
+    "option_b": "Justin Bieber",
+    "option_c": "Drake",
+    "option_d": "Post Malone",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor brasileiro de pagode foi vocalista do Exaltasamba antes de seguir carreira solo com \"Ousadia & Alegria\"?",
+    "option_a": "Péricles",
+    "option_b": "Thiaguinho",
+    "option_c": "Ferrugem",
+    "option_d": "Dilsinho",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda brasileira de rock tem Herbert Vianna como vocalista e guitarrista?",
+    "option_a": "Engenheiros do Hawaii",
+    "option_b": "Ira!",
+    "option_c": "Nenhum de Nós",
+    "option_d": "Os Paralamas do Sucesso",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora norte-americana cantou \"I Will Always Love You\" na trilha sonora de \"O Guarda-Costas\" (1992)?",
+    "option_a": "Whitney Houston",
+    "option_b": "Tina Turner",
+    "option_c": "Aretha Franklin",
+    "option_d": "Diana Ross",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual dupla sertaneja lançou os sucessos \"Sosseguei\" e \"Pode Chorar\"?",
+    "option_a": "Henrique & Juliano",
+    "option_b": "Matheus & Kauan",
+    "option_c": "Jorge & Mateus",
+    "option_d": "Marcos & Belutti",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora brasileira ficou famosa com o hit \"Beijinho no Ombro\"?",
+    "option_a": "Valesca Popozuda",
+    "option_b": "Tati Quebra Barraco",
+    "option_c": "MC Mirella",
+    "option_d": "Perlla",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual banda norte-americana de rock/nu metal teve Chester Bennington como vocalista e lançou \"In the End\"?",
+    "option_a": "Evanescence",
+    "option_b": "Linkin Park",
+    "option_c": "System of a Down",
+    "option_d": "Slipknot",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor jamaicano é considerado o maior ícone do reggae mundial, autor de \"No Woman, No Cry\"?",
+    "option_a": "Peter Tosh",
+    "option_b": "Jimmy Cliff",
+    "option_c": "Bob Marley",
+    "option_d": "Sean Paul",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Na leitura de partituras, qual é o símbolo musical mais comum usado para notas mais agudas (como piano mão direita e violino)?",
+    "option_a": "Clave de Fá",
+    "option_b": "Clave de Dó",
+    "option_c": "Sustenido",
+    "option_d": "Clave de Sol",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor e compositor brasileiro escreveu e cantou \"Trem das Onze\", clássico do samba paulistano?",
+    "option_a": "Geraldo Filme",
+    "option_b": "Adoniran Barbosa",
+    "option_c": "Demônios da Garoa",
+    "option_d": "Paulinho Nogueira",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora colombiana lançou sucessos como \"Whenever, Wherever\" e \"Waka Waka (This Time for Africa)\"?",
+    "option_a": "Karol G",
+    "option_b": "Rosalía",
+    "option_c": "Thalía",
+    "option_d": "Shakira",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do pequeno instrumento de 4 cordas muito usado no samba e no pagode?",
+    "option_a": "Cavaquinho",
+    "option_b": "Berimbau",
+    "option_c": "Agogô",
+    "option_d": "Cuíca",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora brasileira formou o trio Tribalistas ao lado de Carlinhos Brown e Arnaldo Antunes?",
+    "option_a": "Vanessa da Mata",
+    "option_b": "Adriana Calcanhotto",
+    "option_c": "Marisa Monte",
+    "option_d": "Paula Toller",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor norte-americano ficou conhecido como o \"Rei do Rock and Roll\" nos anos 1950?",
+    "option_a": "Chuck Berry",
+    "option_b": "Frank Sinatra",
+    "option_c": "Elvis Presley",
+    "option_d": "Johnny Cash",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor canadense lançou o hit \"Blinding Lights\" em 2019?",
+    "option_a": "The Weeknd",
+    "option_b": "Drake",
+    "option_c": "Justin Bieber",
+    "option_d": "Charlie Puth",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual músico brasileiro é chamado de \"Rei do Baião\" e popularizou \"Asa Branca\"?",
+    "option_a": "Dominguinhos",
+    "option_b": "Jackson do Pandeiro",
+    "option_c": "Sivuca",
+    "option_d": "Luiz Gonzaga",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual grupo feminino de K-pop lançou os sucessos \"DDU-DU DDU-DU\" e \"Kill This Love\"?",
+    "option_a": "TWICE",
+    "option_b": "BLACKPINK",
+    "option_c": "Red Velvet",
+    "option_d": "NewJeans",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do grupo de rock brasileiro liderado por Dinho Ouro Preto que cantou \"Primeiros Erros\"?",
+    "option_a": "Capital Inicial",
+    "option_b": "CPM 22",
+    "option_c": "Tihuana",
+    "option_d": "Pitty",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual instrumento brasileiro de percussão possui uma haste de madeira, um arame e uma cabaça, sendo típico da capoeira?",
+    "option_a": "Tamborim",
+    "option_b": "Berimbau",
+    "option_c": "Surdo",
+    "option_d": "Reco-reco",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora norte-americana estrelou a série \"Hannah Montana\" antes de lançar hits como \"Wrecking Ball\" e \"Flowers\"?",
+    "option_a": "Selena Gomez",
+    "option_b": "Demi Lovato",
+    "option_c": "Miley Cyrus",
+    "option_d": "Olivia Rodrigo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor brasileiro de sertanejo cantou \"Fio de Cabelo\" com seu irmão e formou uma das duplas mais famosas do país?",
+    "option_a": "Bruno",
+    "option_b": "Luciano",
+    "option_c": "Marrone",
+    "option_d": "Chitãozinho",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual música do filme \"Tropa de Elite\" (2007) foi gravada pela banda Tihuana?",
+    "option_a": "Homem na Estrada",
+    "option_b": "Tropa de Elite",
+    "option_c": "Meu Erro",
+    "option_d": "O Calibre",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantora pop britânica lançou os sucessos \"New Rules\" e \"Levitating\"?",
+    "option_a": "Dua Lipa",
+    "option_b": "Rita Ora",
+    "option_c": "Ellie Goulding",
+    "option_d": "Charli XCX",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Qual cantor e compositor brasileiro de MPB foi Ministro da Cultura do Brasil entre 2003 e 2008?",
+    "option_a": "Caetano Veloso",
+    "option_b": "Milton Nascimento",
+    "option_c": "Gilberto Gil",
+    "option_d": "Chico Buarque",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 1,
+    "prompt": "Na teoria musical, quantos semitons existem em uma oitava na escala cromática ocidental?",
+    "option_a": "7",
+    "option_b": "8",
+    "option_c": "10",
+    "option_d": "12",
+    "correct_option": "D"
+  }
+]

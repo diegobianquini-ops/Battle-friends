@@ -20,10 +20,10 @@ SPIN_ANIMATION_SECONDS = 2.8
 
 
 def calc_difficulty(score: int, target_score: int) -> int:
-    """Level 3 only enters on the final point; Level 2 from half target upward; Level 1 below."""
+    """Level 3 on final point; Level 2 from 2 points upward (no easy questions after 2 pts); Level 1 below 2."""
     if score >= target_score - 1:
         return 3
-    if score >= target_score // 2:
+    if score >= 2:
         return 2
     return 1
 
@@ -36,6 +36,7 @@ class Player:
     score: int = 0
     streak: int = 0
     used_fifty_fifty: bool = False
+    last_category_id: int | None = None
     connected: bool = True
     finished: bool = False
 
@@ -172,6 +173,7 @@ class Room:
             p.score = 0
             p.streak = 0
             p.used_fifty_fifty = False
+            p.last_category_id = None
             p.finished = False
         self.state = "ORDER_DRAW"
 
@@ -200,12 +202,14 @@ class Room:
             raise GameError("Jogador ativo não encontrado")
 
         r = rng or random
-        cat = r.choice(categories)
+        eligible_cats = [c for c in categories if c["id"] != responder.last_category_id]
+        cat = r.choice(eligible_cats or categories)
         difficulty = calc_difficulty(responder.score, self.target_score)
         question = pick_question_fn(cat["id"], difficulty, self.used_question_ids)
         if not question:
             raise GameError(f"Sem perguntas disponíveis na categoria {cat['name']}")
 
+        responder.last_category_id = cat["id"]
         self.categories = [{"id": c["id"], "name": c["name"]} for c in categories]
         self.current_category = {"id": cat["id"], "name": cat["name"]}
         self.current_question = dict(question)
@@ -377,6 +381,7 @@ class Room:
             p.score = 0
             p.streak = 0
             p.used_fifty_fifty = False
+            p.last_category_id = None
             p.finished = False
 
     def snapshot(self) -> dict[str, Any]:

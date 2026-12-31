@@ -39,10 +39,12 @@ QUESTIONS = [
 def test_calc_difficulty_levels():
     # target 5: 0,1 -> 1; 2,3 -> 2; 4 -> 3
     assert [calc_difficulty(s, 5) for s in range(5)] == [1, 1, 2, 2, 3]
+    # target 10: 0,1 -> 1; 2..8 -> 2 (never level 1 after 2 points); 9 -> 3
+    assert [calc_difficulty(s, 10) for s in range(10)] == [1, 1, 2, 2, 2, 2, 2, 2, 2, 3]
     # target 2: 0 -> 1; 1 -> 3 (level 3 enters on last point)
     assert [calc_difficulty(s, 2) for s in range(2)] == [1, 3]
-    # target 3: 0 -> 1; 1 -> 2; 2 -> 3
-    assert [calc_difficulty(s, 3) for s in range(3)] == [1, 2, 3]
+    # target 3: 0,1 -> 1; 2 -> 3
+    assert [calc_difficulty(s, 3) for s in range(3)] == [1, 1, 3]
 
 
 def test_full_match_flow_scoring_podium_and_auto_last_place():
@@ -292,3 +294,26 @@ def test_fifty_fifty_audience_bets_and_streaks():
     rp_state = next(p for p in room.snapshot()["players"] if p["id"] == rp)
     assert rp_state["streak"] == 1
     assert rp_state["used_fifty_fifty"] is True
+
+
+def test_no_consecutive_category_repeat_for_same_player():
+    mgr = RoomManager()
+    room = mgr.create_room(_user(1, "A"), target_score=10, max_players=2)
+    room.join(_user(2, "B"))
+    rng = random.Random(42)
+    room.start_match(actor_id=1, rng=rng)
+    room.begin_turn()
+
+    last_cat_by_player: dict[int, int] = {}
+    for _ in range(12):
+        snap = room.snapshot()
+        rp = snap["responder_id"]
+        sp = snap["spinner_id"]
+        q = room.spin_category(sp, CATEGORIES, _make_picker(QUESTIONS), rng=rng)
+        cat_id = room.snapshot()["current_category"]["id"]
+        if rp in last_cat_by_player:
+            assert cat_id != last_cat_by_player[rp], "Same player must not get same category twice in a row"
+        last_cat_by_player[rp] = cat_id
+        room.submit_answer(rp, q["correct_option"])
+        if room.state == "RESULT_CORRECT":
+            room.advance_after_correct(actor_id=rp)

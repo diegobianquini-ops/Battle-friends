@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Dragon Ball\", quantas Esferas do Dragão existem originalmente na Terra?",
+    "option_a": "5",
+    "option_b": "3",
+    "option_c": "7",
+    "option_d": "9",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Dragon Ball\", qual é a raça alienígena de Goku?",
+    "option_a": "Majin",
+    "option_b": "Namekuseijin",
+    "option_c": "Tsufurujin",
+    "option_d": "Saiyajin",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Dragon Ball\", qual é o nome da técnica de energia azul mais famosa de Goku, ensinada pelo Mestre Kame?",
+    "option_a": "Final Flash",
+    "option_b": "Kamehameha",
+    "option_c": "Masenko",
+    "option_d": "Makankosappo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Dragon Ball\", quem é o primeiro filho de Goku e Chi-Chi?",
+    "option_a": "Goten",
+    "option_b": "Trunks",
+    "option_c": "Pan",
+    "option_d": "Gohan",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Dragon Ball\", qual é o nome do príncipe dos Saiyajins que se torna rival e aliado de Goku?",
+    "option_a": "Broly",
+    "option_b": "Vegeta",
+    "option_c": "Raditz",
+    "option_d": "Nappa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Dragon Ball\", qual objeto mágico permite a Goku voar pelos céus durante a infância?",
+    "option_a": "Nuvem Voadora",
+    "option_b": "Radar do Dragão",
+    "option_c": "Tapete Mágico",
+    "option_d": "Cápsula Hoi-Poi",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Dragon Ball\", qual dragão surge quando as sete Esferas do Dragão da Terra são reunidas?",
+    "option_a": "Beerus",
+    "option_b": "Porunga",
+    "option_c": "Shenlong",
+    "option_d": "Zarama",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Naruto\", qual é a vila oculta onde o protagonista nasceu e cresceu?",
+    "option_a": "Vila da Nuvem",
+    "option_b": "Vila da Folha (Konoha)",
+    "option_c": "Vila da Névoa",
+    "option_d": "Vila da Areia",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Naruto\", qual criatura de nove caudas foi selada dentro de Naruto Uzumaki?",
+    "option_a": "Matatabi",
+    "option_b": "Kurama",
+    "option_c": "Gyuki",
+    "option_d": "Shukaku",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Naruto\", qual é a comida favorita do protagonista?",
+    "option_a": "Sushi",
+    "option_b": "Lámen",
+    "option_c": "Yakissoba",
+    "option_d": "Tempurá",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Naruto\", quem é o professor ninja responsável pelo Time 7, formado por Naruto, Sasuke e Sakura?",
+    "option_a": "Iruka Umino",
+    "option_b": "Asuma Sarutobi",
+    "option_c": "Kakashi Hatake",
+    "option_d": "Might Guy",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Naruto\", qual técnica ninja permite criar cópias físicas de si mesmo e se torna a marca registrada do protagonista?",
+    "option_a": "Jutsu Clones das Sombras (Kage Bunshin)",
+    "option_b": "Chidori",
+    "option_c": "Amaterasu",
+    "option_d": "Byakugan",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Naruto\", qual é o título dado ao líder máximo da Vila da Folha?",
+    "option_a": "Mizukage",
+    "option_b": "Kazekage",
+    "option_c": "Raikage",
+    "option_d": "Hokage",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"One Piece\", qual é o nome da fruta do diabo que deu a Monkey D. Luffy o corpo com propriedades de borracha?",
+    "option_a": "Mera Mera no Mi",
+    "option_b": "Bara Bara no Mi",
+    "option_c": "Ope Ope no Mi",
+    "option_d": "Gomu Gomu no Mi",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"One Piece\", qual acessório Luffy recebeu de Shanks e carrega como símbolo de sua promessa?",
+    "option_a": "Chapéu de palha",
+    "option_b": "Bandana preta",
+    "option_c": "Boina vermelha",
+    "option_d": "Capuz de couro",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"One Piece\", qual é o maior sonho de Monkey D. Luffy?",
+    "option_a": "Ser o maior espadachim do mundo",
+    "option_b": "Tornar-se o Rei dos Piratas",
+    "option_c": "Encontrar o All Blue",
+    "option_d": "Mapear todas as ilhas da Grand Line",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"One Piece\", qual espadachim dos Chapéus de Palha luta usando o estilo de três espadas?",
+    "option_a": "Roronoa Zoro",
+    "option_b": "Usopp",
+    "option_c": "Sanji",
+    "option_d": "Brook",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"One Piece\", qual membro da tripulação de Luffy é uma rena que atua como médico do bando?",
+    "option_a": "Bepo",
+    "option_b": "Jinbe",
+    "option_c": "Franky",
+    "option_d": "Tony Tony Chopper",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"One Piece\", qual é o nome do primeiro navio dos Piratas do Chapéu de Palha?",
+    "option_a": "Moby Dick",
+    "option_b": "Red Force",
+    "option_c": "Going Merry",
+    "option_d": "Thousand Sunny",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Death Note\", qual é o nome do estudante brilhante que encontra o caderno sobrenatural?",
+    "option_a": "Teru Mikami",
+    "option_b": "L Lawliet",
+    "option_c": "Near",
+    "option_d": "Light Yagami",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Death Note\", qual é a fruta favorita do shinigami Ryuk?",
+    "option_a": "Maçã",
+    "option_b": "Uva",
+    "option_c": "Morango",
+    "option_d": "Banana",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Death Note\", o que acontece com a pessoa cujo nome é escrito no caderno enquanto quem escreve visualiza seu rosto?",
+    "option_a": "Ela perde a memória",
+    "option_b": "Ela se torna um shinigami",
+    "option_c": "Ela fica invisível",
+    "option_d": "Ela morre",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Attack on Titan\", qual é o nome do protagonista que jura exterminar todos os Titãs?",
+    "option_a": "Levi Ackerman",
+    "option_b": "Armin Arlert",
+    "option_c": "Eren Yeager",
+    "option_d": "Reiner Braun",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Attack on Titan\", qual equipamento permite aos soldados se impulsionar pelo ar para lutar contra Titãs?",
+    "option_a": "Equipamento de Manobra Tridimensional",
+    "option_b": "Asas de Titânio",
+    "option_c": "Armadura de Chakra",
+    "option_d": "Botas Gravitacionais",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Demon Slayer\" (Kimetsu no Yaiba), quem é a irmã de Tanjiro Kamado que foi transformada em oni?",
+    "option_a": "Kanao Tsuyuri",
+    "option_b": "Nezuko Kamado",
+    "option_c": "Shinobu Kocho",
+    "option_d": "Mitsuri Kanroji",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Demon Slayer\", qual é o tipo de arma principal utilizada pelos Caçadores de Onis?",
+    "option_a": "Chicote de Glicínia",
+    "option_b": "Lança de Prata",
+    "option_c": "Arco Espiritual",
+    "option_d": "Espada Nichirin",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"A Viagem de Chihiro\", do Studio Ghibli, em quais animais os pais de Chihiro são transformados no início do filme?",
+    "option_a": "Corvos",
+    "option_b": "Porcos",
+    "option_c": "Cães",
+    "option_d": "Sapos",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Meu Amigo Totoro\", qual meio de transporte mágico tem formato de animal gigante com vários pares de pernas?",
+    "option_a": "Cão-voador",
+    "option_b": "Tartaruga-barco",
+    "option_c": "Gatônibus",
+    "option_d": "Corujão-trem",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Os Cavaleiros do Zodíaco\", qual é a constelação protetora do protagonista Seiya?",
+    "option_a": "Pégaso",
+    "option_b": "Cisne",
+    "option_c": "Fênix",
+    "option_d": "Dragão",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Pokémon\", qual Pokémon elétrico amarelo acompanha Ash Ketchum desde o início de sua jornada?",
+    "option_a": "Raichu",
+    "option_b": "Jolteon",
+    "option_c": "Electabuzz",
+    "option_d": "Pikachu",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Yu-Gi-Oh!\", qual é o nome do monstro clássico mais icônico do baralho de Yugi Muto, com 2500 pontos de ataque?",
+    "option_a": "Kuriboh",
+    "option_b": "Dragão Branco de Olhos Azuis",
+    "option_c": "Dragão Negro de Olhos Vermelhos",
+    "option_d": "Mago Negro",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Fullmetal Alchemist\", o que os irmãos Edward e Alphonse Elric buscam principalmente ao longo da história?",
+    "option_a": "Recuperar seus corpos originais",
+    "option_b": "Encontrar as sete esferas mágicas",
+    "option_c": "Conquistar o trono de Amestris",
+    "option_d": "Destruir toda a alquimia do mundo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Jujutsu Kaisen\", quem é o professor de cabelos brancos e olhos vendados conhecido como o feiticeiro mais forte?",
+    "option_a": "Suguru Geto",
+    "option_b": "Satoru Gojo",
+    "option_c": "Kento Nanami",
+    "option_d": "Megumi Fushiguro",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"My Hero Academia\", qual é o nome da individualidade herdada por Izuku Midoriya de All Might?",
+    "option_a": "One For All",
+    "option_b": "Zero Gravidade",
+    "option_c": "Explosão",
+    "option_d": "All For One",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Sailor Moon\", qual é o nome da jovem protagonista que se transforma na guerreira lunar?",
+    "option_a": "Rei Hino",
+    "option_b": "Ami Mizuno",
+    "option_c": "Usagi Tsukino",
+    "option_d": "Makoto Kino",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Hunter x Hunter\", quem é o melhor amigo de Gon Freecss, pertencente a uma famosa família de assassinos?",
+    "option_a": "Leorio",
+    "option_b": "Hisoka",
+    "option_c": "Kurapika",
+    "option_d": "Killua Zoldyck",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é a identidade secreta do Batman nas HQs da DC Comics?",
+    "option_a": "Bruce Wayne",
+    "option_b": "Clark Kent",
+    "option_c": "Tony Stark",
+    "option_d": "Oliver Queen",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é a cidade sombria protegida pelo Batman nas histórias da DC?",
+    "option_a": "Star City",
+    "option_b": "Metrópolis",
+    "option_c": "Gotham City",
+    "option_d": "Central City",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em qual cidade fictícia Clark Kent atua como repórter e como Superman?",
+    "option_a": "Metrópolis",
+    "option_b": "Coast City",
+    "option_c": "Blüdhaven",
+    "option_d": "Gotham City",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é a fraqueza clássica mais famosa do Superman?",
+    "option_a": "Ouro",
+    "option_b": "Prata",
+    "option_c": "Adamantium",
+    "option_d": "Kryptonita",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual metal fictício reveste o esqueleto e as garras do mutante Wolverine?",
+    "option_a": "Mithril",
+    "option_b": "Adamantium",
+    "option_c": "Uru",
+    "option_d": "Vibranium",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual metal fictício compõe o escudo clássico do Capitão América?",
+    "option_a": "Vibranium",
+    "option_b": "Promethium",
+    "option_c": "Adamantium",
+    "option_d": "Titânio",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do martelo mágico empunhado por Thor na Marvel?",
+    "option_a": "Mjölnir",
+    "option_b": "Excalibur",
+    "option_c": "Gungnir",
+    "option_d": "Rompe-Tormentas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é a sigla da agência de espionagem da Marvel liderada por Nick Fury?",
+    "option_a": "S.H.I.E.L.D.",
+    "option_b": "A.R.G.U.S.",
+    "option_c": "I.M.A.",
+    "option_d": "HIDRA",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do jornal onde Peter Parker trabalha como fotógrafo para J. Jonah Jameson?",
+    "option_a": "Clarim Diário",
+    "option_b": "Estrela Diária",
+    "option_c": "Gotham Gazette",
+    "option_d": "Planeta Diário",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é o nome da ilha paradisíaca onde nasceu a Mulher-Maravilha?",
+    "option_a": "Krypton",
+    "option_b": "Asgard",
+    "option_c": "Themyscira",
+    "option_d": "Atlântida",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual herói da DC adquiriu supervelocidade após ser atingido por um raio em um laboratório de polícia científica?",
+    "option_a": "Aquaman",
+    "option_b": "Flash",
+    "option_c": "Lanterna Verde",
+    "option_d": "Ciborgue",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do grupo de super-heróis mutantes fundado pelo Professor Charles Xavier?",
+    "option_a": "Quarteto Fantástico",
+    "option_b": "X-Men",
+    "option_c": "Guardiões da Galáxia",
+    "option_d": "Vingadores",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é a profissão de Matt Murdock, o Demolidor, quando não está combatendo o crime?",
+    "option_a": "Arquiteto",
+    "option_b": "Advogado",
+    "option_c": "Jornalista",
+    "option_d": "Médico",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual famoso quadrinista cocriou personagens como Homem-Aranha, X-Men, Hulk e Quarteto Fantástico pela Marvel?",
+    "option_a": "Stan Lee",
+    "option_b": "Bob Kane",
+    "option_c": "Todd McFarlane",
+    "option_d": "Alan Moore",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual objeto permite ao Lanterna Verde Hal Jordan criar construtos sólidos de energia verde?",
+    "option_a": "Amuleto de Oa",
+    "option_b": "Bracelete Cósmico",
+    "option_c": "Anel do Poder",
+    "option_d": "Bastão Estelar",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Star Wars\", qual é a cor tradicional dos sabres de luz usados pelos Lordes Sith?",
+    "option_a": "Roxo",
+    "option_b": "Verde",
+    "option_c": "Vermelho",
+    "option_d": "Azul",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Star Wars\", qual é o nome da famosa nave pilotada por Han Solo e Chewbacca?",
+    "option_a": "TIE Fighter",
+    "option_b": "Estrela da Morte",
+    "option_c": "X-Wing",
+    "option_d": "Millennium Falcon",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Star Wars\", qual pequeno mestre Jedi de pele verde costuma falar com a ordem das palavras invertida?",
+    "option_a": "Yoda",
+    "option_b": "Obi-Wan Kenobi",
+    "option_c": "Qui-Gon Jinn",
+    "option_d": "Mace Windu",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Star Wars\", qual é o planeta desértico de dois sóis onde Luke Skywalker foi criado?",
+    "option_a": "Coruscant",
+    "option_b": "Naboo",
+    "option_c": "Tatooine",
+    "option_d": "Hoth",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Star Wars\", qual é o nome da gigantesca estação espacial imperial capaz de destruir planetas inteiros?",
+    "option_a": "Executor",
+    "option_b": "Tantive IV",
+    "option_c": "Nebulon-B",
+    "option_d": "Estrela da Morte",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Star Wars\", qual droide dourado de protocolo é famoso por sua fluência em milhões de idiomas e pela parceria com R2-D2?",
+    "option_a": "IG-88",
+    "option_b": "BB-8",
+    "option_c": "C-3PO",
+    "option_d": "K-2SO",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"O Senhor dos Anéis\", qual hobbit recebe a missão principal de levar o Um Anel até a Montanha da Perdição?",
+    "option_a": "Samwise Gamgee",
+    "option_b": "Meriadoc Brandebuque",
+    "option_c": "Frodo Bolseiro",
+    "option_d": "Peregrin Took",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"O Senhor dos Anéis\", como se chama a região pacífica de colinas verdes onde vivem os hobbits?",
+    "option_a": "Rohan",
+    "option_b": "Valfenda",
+    "option_c": "Gondor",
+    "option_d": "O Condado",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"O Senhor dos Anéis\", a qual raça pertence o arqueiro Legolas?",
+    "option_a": "Elfo",
+    "option_b": "Humano",
+    "option_c": "Hobbit",
+    "option_d": "Anão",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"O Senhor dos Anéis\", quem é o Senhor Sombrio que forjou o Um Anel na Montanha da Perdição?",
+    "option_a": "Gollum",
+    "option_b": "Sauron",
+    "option_c": "Smaug",
+    "option_d": "Saruman",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Quem é o autor britânico que escreveu \"O Hobbit\" e \"O Senhor dos Anéis\"?",
+    "option_a": "J.R.R. Tolkien",
+    "option_b": "C.S. Lewis",
+    "option_c": "George R.R. Martin",
+    "option_d": "Terry Pratchett",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"O Hobbit\", qual é o nome do dragão que guarda o tesouro sob a Montanha Solitária?",
+    "option_a": "Balerion",
+    "option_b": "Smaug",
+    "option_c": "Fafnir",
+    "option_d": "Glaurung",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em RPGs de mesa como Dungeons & Dragons, o que representa o termo \"d20\"?",
+    "option_a": "Um dado de 12 lados",
+    "option_b": "Um dado de 20 lados",
+    "option_c": "Uma ficha de nível 20",
+    "option_d": "Um dado de 2 lados",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em uma mesa de RPG tradicional, qual é a função principal do Mestre (ou Narrador)?",
+    "option_a": "Controlar somente a trilha sonora da sessão",
+    "option_b": "Conduzir a história, descrever o cenário e controlar inimigos e NPCs",
+    "option_c": "Jogar apenas como o líder do grupo de heróis",
+    "option_d": "Rolar apenas os dados de cura dos jogadores",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em RPGs de fantasia medieval, o que significa a sigla \"HP\" (Hit Points)?",
+    "option_a": "Pontos de Honra",
+    "option_b": "Pontos de Habilidade",
+    "option_c": "Poder de Ataque",
+    "option_d": "Pontos de Vida",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em Dungeons & Dragons, o que costuma significar tirar um \"20 natural\" em um teste de ataque com o d20?",
+    "option_a": "Falha crítica",
+    "option_b": "Perda de um item mágico",
+    "option_c": "Pausa imediata da partida",
+    "option_d": "Sucesso crítico",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Nos jogos de RPG, qual sigla identifica os personagens controlados pelo Mestre ou pelo sistema, e não pelos jogadores?",
+    "option_a": "DPS",
+    "option_b": "PVP",
+    "option_c": "XP",
+    "option_d": "NPC",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em RPGs eletrônicos e de mesa, o que significa a sigla \"XP\"?",
+    "option_a": "Pontos de Experiência",
+    "option_b": "Velocidade de Ataque",
+    "option_c": "Poder Extra",
+    "option_d": "Carga Máxima",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual classe clássica de RPG é especializada em furtividade, armadilhas, abertura de fechaduras e ataques surpresa?",
+    "option_a": "Paladino",
+    "option_b": "Bárbaro",
+    "option_c": "Ladino",
+    "option_d": "Clérigo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em Dungeons & Dragons, qual classe é conhecida por estudar magias em grimórios e lançá-las usando inteligência?",
+    "option_a": "Bárbaro",
+    "option_b": "Guerreiro",
+    "option_c": "Mago",
+    "option_d": "Monge",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Nos jogos da Nintendo, qual é o nome do irmão mais alto de Mario que usa roupas verdes?",
+    "option_a": "Wario",
+    "option_b": "Toad",
+    "option_c": "Luigi",
+    "option_d": "Waluigi",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Na série \"The Legend of Zelda\", qual é o nome do jovem herói de túnica verde controlado pelo jogador?",
+    "option_a": "Zelda",
+    "option_b": "Ganon",
+    "option_c": "Epona",
+    "option_d": "Link",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual é o nome do ouriço azul mascote da Sega famoso por sua velocidade?",
+    "option_a": "Knuckles",
+    "option_b": "Shadow",
+    "option_c": "Sonic",
+    "option_d": "Tails",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Minecraft\", qual criatura verde silenciosa se aproxima do jogador e explode?",
+    "option_a": "Zumbi",
+    "option_b": "Enderman",
+    "option_c": "Creeper",
+    "option_d": "Esqueleto",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual empresa japonesa criou e lançou o primeiro console PlayStation?",
+    "option_a": "Microsoft",
+    "option_b": "Sega",
+    "option_c": "Nintendo",
+    "option_d": "Sony",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Street Fighter\", qual famoso golpe de energia é lançado por Ryu e Ken com as palmas das mãos?",
+    "option_a": "Shoryuken",
+    "option_b": "Spinning Bird Kick",
+    "option_c": "Hadouken",
+    "option_d": "Sonic Boom",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Mortal Kombat\", qual ninja de traje amarelo grita \"Get over here!\" ao puxar o inimigo com sua kunai?",
+    "option_a": "Raiden",
+    "option_b": "Scorpion",
+    "option_c": "Sub-Zero",
+    "option_d": "Reptile",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual famosa franquia de jogos da Rockstar Games é conhecida pela sigla \"GTA\"?",
+    "option_a": "Gangster Town Alliance",
+    "option_b": "Grand Theft Auto",
+    "option_c": "Global Theft Arena",
+    "option_d": "Grand Tour Action",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"The Last of Us\" (2013), quem são os dois protagonistas da jornada pelos Estados Unidos pós-apocalípticos?",
+    "option_a": "Joel e Ellie",
+    "option_b": "Arthur Morgan e John Marston",
+    "option_c": "Nathan Drake e Sully",
+    "option_d": "Kratos e Atreus",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual guerreiro espartano é o protagonista da série de jogos \"God of War\"?",
+    "option_a": "Kratos",
+    "option_b": "Perseu",
+    "option_c": "Ares",
+    "option_d": "Zeus",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Pac-Man\", qual é o objetivo principal do jogador dentro do labirinto?",
+    "option_a": "Pular sobre barris lançados por um gorila",
+    "option_b": "Comer todas as pastilhas enquanto desvia dos fantasmas",
+    "option_c": "Conquistar castelos derrotando chefes com uma espada",
+    "option_d": "Empilhar blocos coloridos antes do tempo acabar",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Resident Evil\", qual corporação farmacêutica é responsável pela criação do T-Virus?",
+    "option_a": "Aperture Science",
+    "option_b": "Umbrella Corporation",
+    "option_c": "Abstergo Industries",
+    "option_d": "Shinra Electric Power",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Counter-Strike\", quais são as duas facções que se enfrentam nas partidas clássicas?",
+    "option_a": "Aliança e Horda",
+    "option_b": "Rebeldes e Império",
+    "option_c": "Corvos e Lobos",
+    "option_d": "Terroristas e Contraterroristas",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Pokémon\", qual dispositivo esférico é usado pelos treinadores para capturar e guardar Pokémon?",
+    "option_a": "Pokébola",
+    "option_b": "Triforce",
+    "option_c": "Pokédex",
+    "option_d": "Digivice",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual console portátil da Nintendo foi lançado originalmente em 1989 com tela monocromática esverdeada?",
+    "option_a": "PSP",
+    "option_b": "Game Gear",
+    "option_c": "Nintendo DS",
+    "option_d": "Game Boy",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"League of Legends\", qual é o objetivo final para vencer uma partida clássica em Summoner's Rift?",
+    "option_a": "Capturar cinco bandeiras seguidas",
+    "option_b": "Destruir o Nexus inimigo",
+    "option_c": "Alcançar o nível 50 primeiro",
+    "option_d": "Coletar 10.000 moedas de ouro",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Hollow Knight\", qual é o nome do reino subterrâneo habitado por insetos onde se passa a aventura?",
+    "option_a": "Boletaria",
+    "option_b": "Hallownest",
+    "option_c": "Hyrule",
+    "option_d": "Lordran",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Super Mario\", qual item clássico faz Mario crescer de tamanho ao ser coletado?",
+    "option_a": "Flor de Fogo",
+    "option_b": "Pena",
+    "option_c": "Super Cogumelo",
+    "option_d": "Moeda Dourada",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Portal\", qual dispositivo a protagonista Chell utiliza para abrir passagens entre superfícies e resolver enigmas?",
+    "option_a": "Gancho de Escalada",
+    "option_b": "Canhão de Plasma",
+    "option_c": "Arma de Gravidade",
+    "option_d": "Arma de Portais (Portal Gun)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual jogo de battle royale da Epic Games ficou mundialmente famoso por misturar tiroteios com construção de estruturas e emotes?",
+    "option_a": "Warzone",
+    "option_b": "Apex Legends",
+    "option_c": "Fortnite",
+    "option_d": "PUBG",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Among Us\", qual é a função dos jogadores que devem sabotar a nave e eliminar os colegas sem serem descobertos?",
+    "option_a": "Capitães",
+    "option_b": "Engenheiros",
+    "option_c": "Impostores",
+    "option_d": "Tripulantes",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual personagem rosa e redondo da Nintendo consegue sugar inimigos para copiar suas habilidades?",
+    "option_a": "Jigglypuff",
+    "option_b": "Toad",
+    "option_c": "Yoshi",
+    "option_d": "Kirby",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"The Witcher 3: Wild Hunt\", quem é o bruxo caçador de monstros protagonista do jogo?",
+    "option_a": "Vesemir",
+    "option_b": "Geralt de Rívia",
+    "option_c": "Ezio Auditore",
+    "option_d": "Dandelion",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Red Dead Redemption 2\", qual é o nome do fora da lei protagonista que integra a gangue Van der Linde?",
+    "option_a": "Tommy Vercetti",
+    "option_b": "Niko Bellic",
+    "option_c": "Arthur Morgan",
+    "option_d": "Trevor Philips",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual famosa série de jogos de futebol da EA Sports passou a se chamar \"EA Sports FC\" a partir de 2023?",
+    "option_a": "Football Manager",
+    "option_b": "Pro Evolution Soccer",
+    "option_c": "FIFA",
+    "option_d": "Winning Eleven",
+    "correct_option": "C"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Halo\", qual é o codinome do supersoldado Spartan-117 protagonista da franquia?",
+    "option_a": "Doom Slayer",
+    "option_b": "Master Chief",
+    "option_c": "Marcus Fenix",
+    "option_d": "Commander Shepard",
+    "correct_option": "B"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Tomb Raider\", qual é o nome da arqueóloga e exploradora protagonista?",
+    "option_a": "Aloy",
+    "option_b": "Samus Aran",
+    "option_c": "Jill Valentine",
+    "option_d": "Lara Croft",
+    "correct_option": "D"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Qual jogo de construção e sobrevivência feito de blocos foi criado originalmente por Markus \"Notch\" Persson?",
+    "option_a": "Minecraft",
+    "option_b": "Stardew Valley",
+    "option_c": "Roblox",
+    "option_d": "Terraria",
+    "correct_option": "A"
+  },
+  {
+    "category": "Nerd / Otaku",
+    "difficulty": 1,
+    "prompt": "Em \"Super Mario\", quem é o grande vilão com aparência de tartaruga gigante que sequestra a Princesa Peach?",
+    "option_a": "Bowser",
+    "option_b": "King Dedede",
+    "option_c": "Ganondorf",
+    "option_d": "Donkey Kong",
+    "correct_option": "A"
+  }
+]

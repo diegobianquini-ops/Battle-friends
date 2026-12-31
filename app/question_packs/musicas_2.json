@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual álbum clássico de 1973 da banda Pink Floyd traz um prisma refratando a luz na capa?",
+    "option_a": "The Dark Side of the Moon",
+    "option_b": "Wish You Were Here",
+    "option_c": "The Wall",
+    "option_d": "Animals",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual compositor brasileiro escreveu a letra de \"Chega de Saudade\", considerada marco inicial da Bossa Nova em 1958?",
+    "option_a": "Ronaldo Bôscoli",
+    "option_b": "Vinícius de Moraes",
+    "option_c": "Carlos Lyra",
+    "option_d": "Newton Mendonça",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual grupo de rap carioca foi fundado por Marcelo D2 e BNegão nos anos 1990?",
+    "option_a": "O Rappa",
+    "option_b": "Gabriel o Pensador",
+    "option_c": "Planet Hemp",
+    "option_d": "ConeCrewDiretoria",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Na teoria musical, quantas linhas paralelas formam um pentagrama (pauta musical) tradicional?",
+    "option_a": "4",
+    "option_b": "6",
+    "option_c": "7",
+    "option_d": "5",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual guitarrista foi o fundador e principal compositor da banda brasileira Engenheiros do Hawaii?",
+    "option_a": "Augusto Licks",
+    "option_b": "Humberto Gessinger",
+    "option_c": "Carlos Maltz",
+    "option_d": "Rodrigo Tavares",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor brasileiro gravou o álbum \"Clube da Esquina\" em 1972 em parceria com Lô Borges?",
+    "option_a": "Beto Guedes",
+    "option_b": "Flávio Venturini",
+    "option_c": "Toninho Horta",
+    "option_d": "Milton Nascimento",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora britânica lançou o aclamado álbum \"Back to Black\" em 2006?",
+    "option_a": "Amy Winehouse",
+    "option_b": "Duffy",
+    "option_c": "Lily Allen",
+    "option_d": "Florence Welch",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual música de 1998 do grupo Exaltasamba levou o pagode ao topo com o refrão \"Eu me apaixonei pela pessoa errada\"?",
+    "option_a": "Telegrama",
+    "option_b": "Gamei",
+    "option_c": "Me Apaixonei Pela Pessoa Errada",
+    "option_d": "Tá Vendo Aquela Lua",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual instrumento de sopro pertence à família das madeiras, apesar de ser fabricado modernamente quase sempre em metal?",
+    "option_a": "Trompete",
+    "option_b": "Trombone",
+    "option_c": "Flauta transversal",
+    "option_d": "Tuba",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual é o nome verdadeiro do cantor Freddie Mercury, vocalista do Queen?",
+    "option_a": "Farrokh Bulsara",
+    "option_b": "Frederick Smith",
+    "option_c": "Reginald Dwight",
+    "option_d": "David Robert Jones",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor sertanejo compôs \"Tocando em Frente\" em parceria com Renato Teixeira?",
+    "option_a": "Sérgio Reis",
+    "option_b": "Daniel",
+    "option_c": "Leonardo",
+    "option_d": "Almir Sater",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual DJ e produtor sueco lançou os sucessos \"Wake Me Up\" e \"Levels\"?",
+    "option_a": "Calvin Harris",
+    "option_b": "Avicii",
+    "option_c": "David Guetta",
+    "option_d": "Tiësto",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual álbum de 1967 dos Beatles é famoso pela capa colorida com dezenas de personalidades históricas e pela faixa \"Lucy in the Sky with Diamonds\"?",
+    "option_a": "Abbey Road",
+    "option_b": "Revolver",
+    "option_c": "Rubber Soul",
+    "option_d": "Sgt. Pepper's Lonely Hearts Club Band",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda brasileira de rock lançou em 1986 o disco \"Cabeça Dinossauro\"?",
+    "option_a": "Legião Urbana",
+    "option_b": "Ira!",
+    "option_c": "Titãs",
+    "option_d": "Ultraje a Rigor",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora baiana deu início à projeção nacional do Axé Music em 1992 com o hit \"O Canto da Cidade\"?",
+    "option_a": "Ivete Sangalo",
+    "option_b": "Daniela Mercury",
+    "option_c": "Margareth Menezes",
+    "option_d": "Sarajane",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual rapper paulistano lançou o álbum póstumo \"Rap é Compromisso!\" em 2001?",
+    "option_a": "Sabotage",
+    "option_b": "Mano Brown",
+    "option_c": "Rappin' Hood",
+    "option_d": "Thaíde",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda irlandesa lançou os sucessos \"With or Without You\" e \"Sunday Bloody Sunday\"?",
+    "option_a": "U2",
+    "option_b": "The Cranberries",
+    "option_c": "Snow Patrol",
+    "option_d": "Thin Lizzy",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Na teoria musical, qual símbolo altera a altura de uma nota elevando-a em meio tom (um semitom)?",
+    "option_a": "Bemol",
+    "option_b": "Sustenido",
+    "option_c": "Bequadro",
+    "option_d": "Fermata",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual compositor criou a trilha sonora épica de filmes como \"A Origem\" (Inception), \"Interestelar\" e \"Gladiador\"?",
+    "option_a": "James Horner",
+    "option_b": "Howard Shore",
+    "option_c": "Hans Zimmer",
+    "option_d": "Alan Silvestri",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual funkeiro paulista lançou o hit mundial \"Bum Bum Tam Tam\" em 2017 usando sample de flauta de Bach?",
+    "option_a": "MC Kevin o Chris",
+    "option_b": "MC Kekel",
+    "option_c": "MC Don Juan",
+    "option_d": "MC Fioti",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor sertanejo gravou o projeto ao vivo \"Cabaré\" em parceria com Leonardo em 2014?",
+    "option_a": "Gusttavo Lima",
+    "option_b": "Eduardo Costa",
+    "option_c": "Zezé Di Camargo",
+    "option_d": "Amado Batista",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do baterista da banda Nirvana que posteriormente fundou o Foo Fighters?",
+    "option_a": "Taylor Hawkins",
+    "option_b": "Chad Channing",
+    "option_c": "Pat Smear",
+    "option_d": "Dave Grohl",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual grupo de samba/pagode carioca tem como um de seus fundadores o compositor Jorge Aragão e revelou Zeca Pagodinho?",
+    "option_a": "Fundo de Quintal",
+    "option_b": "Grupo Revelação",
+    "option_c": "Molejo",
+    "option_d": "Soweto",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor brasileiro lançou em 1976 o álbum \"Alucinação\", com sucessos como \"Apenas um Rapaz Latino-Americano\"?",
+    "option_a": "Fagner",
+    "option_b": "Ednardo",
+    "option_c": "Belchior",
+    "option_d": "Walter Franco",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda norte-americana de rock lançou o álbum \"Nevermind\" em 1991?",
+    "option_a": "Soundgarden",
+    "option_b": "Alice in Chains",
+    "option_c": "Nirvana",
+    "option_d": "Stone Temple Pilots",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual movimento cultural brasileiro do final dos anos 1960 uniu Caetano Veloso, Gilberto Gil, Os Mutantes e Tom Zé?",
+    "option_a": "Tropicália",
+    "option_b": "Clube da Esquina",
+    "option_c": "Jovem Guarda",
+    "option_d": "Vanguarda Paulista",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora norte-americana ganhou o Grammy de Álbum do Ano em 2020 por \"When We All Fall Asleep, Where Do We Go?\"?",
+    "option_a": "Olivia Rodrigo",
+    "option_b": "Lorde",
+    "option_c": "Halsey",
+    "option_d": "Billie Eilish",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual instrumento de cordas friccionadas fica apoiado no chão por um espigão e é tocado entre os joelhos do músico?",
+    "option_a": "Viola de arco",
+    "option_b": "Violoncelo",
+    "option_c": "Bandolim",
+    "option_d": "Alaúde",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda pernambucana liderada por Chico Science lançou o álbum \"Da Lama ao Caos\" em 1994?",
+    "option_a": "Mundo Livre S/A",
+    "option_b": "Cordel do Fogo Encantado",
+    "option_c": "Mestre Ambrósio",
+    "option_d": "Nação Zumbi",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda britânica de heavy metal tem o mascote Eddie estampado em suas capas de discos?",
+    "option_a": "Black Sabbath",
+    "option_b": "Judas Priest",
+    "option_c": "Iron Maiden",
+    "option_d": "Motörhead",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor norte-americano gravou o clássico álbum ao vivo \"At Folsom Prison\" em 1968?",
+    "option_a": "Willie Nelson",
+    "option_b": "Johnny Cash",
+    "option_c": "Hank Williams",
+    "option_d": "Bob Dylan",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora pop brasileira ficou conhecida nacionalmente com o hit \"Baba\" em 2001?",
+    "option_a": "Kelly Key",
+    "option_b": "Wanessa Camargo",
+    "option_c": "Sandy",
+    "option_d": "Perlla",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor e compositor brasileiro lançou em 1979 o sucesso \"Frevo Mulher\" (interpretado também por Amelinha)?",
+    "option_a": "Zé Ramalho",
+    "option_b": "Alceu Valença",
+    "option_c": "Geraldo Azevedo",
+    "option_d": "Elba Ramalho",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual MC paulista lançou o sucesso de funk \"Baile de Favela\" em 2015?",
+    "option_a": "MC Brinquedo",
+    "option_b": "MC João",
+    "option_c": "MC Pikeno",
+    "option_d": "MC Lan",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Na música, qual é o nome dado à velocidade com que uma peça musical é executada (medida geralmente em BPM)?",
+    "option_a": "Timbre",
+    "option_b": "Harmonia",
+    "option_c": "Andamento",
+    "option_d": "Tessitura",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda norte-americana de rock lançou os sucessos \"Californication\" e \"Under the Bridge\"?",
+    "option_a": "Pearl Jam",
+    "option_b": "Weezer",
+    "option_c": "R.E.M.",
+    "option_d": "Red Hot Chili Peppers",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora brasileira foi a principal voz do grupo Os Mutantes entre 1966 e 1972?",
+    "option_a": "Gal Costa",
+    "option_b": "Rita Lee",
+    "option_c": "Baby do Brasil",
+    "option_d": "Nara Leão",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual música de Elton John ganhou nova versão em 1997 em homenagem à Princesa Diana, tornando-se um dos singles mais vendidos da história?",
+    "option_a": "Rocket Man",
+    "option_b": "Your Song",
+    "option_c": "Tiny Dancer",
+    "option_d": "Candle in the Wind",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual álbum do rapper Kendrick Lamar ganhou o Prêmio Pulitzer de Música em 2018?",
+    "option_a": "DAMN.",
+    "option_b": "To Pimp a Butterfly",
+    "option_c": "good kid, m.A.A.d city",
+    "option_d": "Mr. Morale & the Big Steppers",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual grupo de pagode carioca lançou em 2002 o sucesso \"Deixa Acontecer\"?",
+    "option_a": "Exaltasamba",
+    "option_b": "Jeito Moleque",
+    "option_c": "Grupo Revelação",
+    "option_d": "Sorriso Maroto",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda brasileira de rock de Brasília teve como baterista Marcelo Bonfá e guitarrista Dado Villa-Lobos?",
+    "option_a": "Plebe Rude",
+    "option_b": "Capital Inicial",
+    "option_c": "Legião Urbana",
+    "option_d": "Raimundos",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual filme de 2017 da Pixar trouxe a canção original \"Remember Me\" (\"Lembre de Mim\"), vencedora do Oscar?",
+    "option_a": "Viva: A Vida é uma Festa",
+    "option_b": "Soul",
+    "option_c": "Divertida Mente",
+    "option_d": "Encanto",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual é a propriedade do som que permite distinguir dois instrumentos tocando a mesma nota na mesma intensidade (por exemplo, um piano e um violino)?",
+    "option_a": "Altura",
+    "option_b": "Duração",
+    "option_c": "Intensidade",
+    "option_d": "Timbre",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual dupla sertaneja lançou o hit \"Flor e o Beija-Flor\" em parceria com Marília Mendonça?",
+    "option_a": "Jorge & Mateus",
+    "option_b": "Henrique & Juliano",
+    "option_c": "Zé Neto & Cristiano",
+    "option_d": "Maiara & Maraisa",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora pop britânica lançou o álbum \"Future Nostalgia\" em 2020?",
+    "option_a": "Charli XCX",
+    "option_b": "Jessie Ware",
+    "option_c": "Anne-Marie",
+    "option_d": "Dua Lipa",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual compositor brasileiro ficou famoso por sambas clássicos dos anos 1930 como \"Feitiço da Vila\" e \"Conversa de Botequim\"?",
+    "option_a": "Ataulfo Alves",
+    "option_b": "Ari Barroso",
+    "option_c": "Noel Rosa",
+    "option_d": "Lamartine Babo",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor norte-americano venceu o Prêmio Nobel de Literatura em 2016?",
+    "option_a": "Leonard Cohen",
+    "option_b": "Bob Dylan",
+    "option_c": "Paul Simon",
+    "option_d": "Bruce Springsteen",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora brasileira gravou o álbum \"Falso Brilhante\" em 1976 e morreu em 1982?",
+    "option_a": "Elis Regina",
+    "option_b": "Clara Nunes",
+    "option_c": "Dolores Duran",
+    "option_d": "Maysa",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual rapper brasileiro lançou o álbum \"Nó na Orelha\" em 2011, com faixas como \"Não Existe Amor em SP\"?",
+    "option_a": "Rashid",
+    "option_b": "Emicida",
+    "option_c": "Criolo",
+    "option_d": "Projota",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual guitarrista liderou a banda Dire Straits, famosa por \"Sultans of Swing\" e \"Money for Nothing\"?",
+    "option_a": "Eric Clapton",
+    "option_b": "Mark Knopfler",
+    "option_c": "David Gilmour",
+    "option_d": "Jeff Beck",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual dupla eletrônica francesa usava capacetes de robô e lançou o álbum \"Random Access Memories\"?",
+    "option_a": "Justice",
+    "option_b": "Air",
+    "option_c": "Daft Punk",
+    "option_d": "Disclosure",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do instrumento de percussão brasileiro cilíndrico com uma haste interna presa ao couro que produz som parecido com um gemido ou ronco ao ser friccionado?",
+    "option_a": "Tamborim",
+    "option_b": "Repinique",
+    "option_c": "Ganzá",
+    "option_d": "Cuíca",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora norte-americana foi a protagonista do musical \"Nasce Uma Estrela\" (2018) ao lado de Bradley Cooper?",
+    "option_a": "Adele",
+    "option_b": "Lady Gaga",
+    "option_c": "Pink",
+    "option_d": "Kelly Clarkson",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda britânica de rock lançou o álbum \"OK Computer\" em 1997?",
+    "option_a": "Blur",
+    "option_b": "Oasis",
+    "option_c": "Pulp",
+    "option_d": "Radiohead",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor brasileiro de funk ficou conhecido como \"Príncipe do Funk\" e lançou \"Glamurosa\" e \"Rap do Solitário\"?",
+    "option_a": "MC Marcinho",
+    "option_b": "MC Serginho",
+    "option_c": "MC Sapão",
+    "option_d": "Latino",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora brasileira ganhou o Grammy Latino de Melhor Álbum de Música Sertaneja com \"Todos os Cantos\" em 2019?",
+    "option_a": "Paula Fernandes",
+    "option_b": "Simone & Simaria",
+    "option_c": "Marília Mendonça",
+    "option_d": "Lauana Prado",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda gaúcha de rock lançou os sucessos \"Astronauta de Mármore\" e \"Camila, Camila\"?",
+    "option_a": "Cachorro Grande",
+    "option_b": "TNT",
+    "option_c": "Nenhum de Nós",
+    "option_d": "Cascavelletes",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual é o nome do acorde formado por três notas tocadas simultaneamente (fundamental, terça e quinta)?",
+    "option_a": "Tríade",
+    "option_b": "Tétrade",
+    "option_c": "Arpejo",
+    "option_d": "Sexteto",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor e pianista norte-americano lançou o álbum \"Songs in the Key of Life\" em 1976?",
+    "option_a": "Ray Charles",
+    "option_b": "Marvin Gaye",
+    "option_c": "Lionel Richie",
+    "option_d": "Stevie Wonder",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual música da banda Queen foi escrita por Brian May e começa com duas batidas no chão e uma palma?",
+    "option_a": "Another One Bites the Dust",
+    "option_b": "We Will Rock You",
+    "option_c": "I Want to Break Free",
+    "option_d": "Radio Ga Ga",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora norte-americana lançou o álbum \"Lemonade\" em 2016?",
+    "option_a": "Rihanna",
+    "option_b": "Solange",
+    "option_c": "Alicia Keys",
+    "option_d": "Beyoncé",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda brasileira teve Nasi como vocalista e Edgard Scandurra na guitarra, lançando \"Flores em Você\"?",
+    "option_a": "Barão Vermelho",
+    "option_b": "Camisa de Vênus",
+    "option_c": "Ira!",
+    "option_d": "Biquini Cavadão",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual filme de animação de 2021 da Disney trouxe o hit \"We Don't Talk About Bruno\" (\"Não Falamos do Bruno\"), composto por Lin-Manuel Miranda?",
+    "option_a": "Moana",
+    "option_b": "Encanto",
+    "option_c": "Raya e o Último Dragão",
+    "option_d": "Luca",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora brasileira gravou os discos \"A Mulher do Fim do Mundo\" e \"Deus é Mulher\" na reta final de sua carreira?",
+    "option_a": "Elza Soares",
+    "option_b": "Dona Ivone Lara",
+    "option_c": "Alaíde Costa",
+    "option_d": "Leci Brandão",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor brasileiro de reggae/pop liderou a banda O Rappa em sucessos como \"Minha Alma\" e \"Pescador de Ilusões\"?",
+    "option_a": "Marcelo Falcão",
+    "option_b": "Toni Garrido",
+    "option_c": "Alexandre Carlo",
+    "option_d": "Tico Santa Cruz",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda norte-americana de heavy metal lançou o chamado \"Black Album\" em 1991, com \"Enter Sandman\"?",
+    "option_a": "Megadeth",
+    "option_b": "Metallica",
+    "option_c": "Slayer",
+    "option_d": "Anthrax",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual músico brasileiro foi o criador do \"violão gago\" (batida característica da Bossa Nova) ao gravar \"Chega de Saudade\" em 1958?",
+    "option_a": "Baden Powell",
+    "option_b": "João Gilberto",
+    "option_c": "Luiz Bonfá",
+    "option_d": "Roberto Menescal",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual instrumento de cordas tradicional brasileiro possui 5 pares de cordas duplas (10 cordas ao todo) e é símbolo da música caipira e sertaneja raiz?",
+    "option_a": "Violão de sete cordas",
+    "option_b": "Bandolim",
+    "option_c": "Craviola",
+    "option_d": "Viola caipira",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual música foi tema de abertura da novela \"Avenida Brasil\" (2012)?",
+    "option_a": "Vem Dançar com Tudo",
+    "option_b": "Assim Você Mata o Papai",
+    "option_c": "Correndo Atrás de Mim",
+    "option_d": "Lê Lê Lê",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora norte-americana lançou o álbum \"1989\" em 2014, marcando sua transição definitiva do country para o pop?",
+    "option_a": "Kacey Musgraves",
+    "option_b": "Shania Twain",
+    "option_c": "Taylor Swift",
+    "option_d": "Carrie Underwood",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual grupo de pagode paulista dos anos 1990 era liderado por Netinho de Paula e cantava \"Cohab City\"?",
+    "option_a": "Negritude Júnior",
+    "option_b": "Katinguelê",
+    "option_c": "Art Popular",
+    "option_d": "Os Travessos",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual compositor criou a trilha sonora icônica dos primeiros filmes da franquia \"Harry Potter\" (como \"Hedwig's Theme\")?",
+    "option_a": "Alexandre Desplat",
+    "option_b": "Patrick Doyle",
+    "option_c": "Nicholas Hooper",
+    "option_d": "John Williams",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda britânica dos irmãos Liam e Noel Gallagher lançou o álbum \"(What's the Story) Morning Glory?\" em 1995?",
+    "option_a": "Blur",
+    "option_b": "Oasis",
+    "option_c": "The Verve",
+    "option_d": "Suede",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora brasileira lançou simultaneamente em 2006 os álbuns \"Infinito Particular\" e \"Universo ao Meu Redor\"?",
+    "option_a": "Maria Rita",
+    "option_b": "Céu",
+    "option_c": "Marisa Monte",
+    "option_d": "Ana Carolina",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual rapper norte-americano, nascido Curtis Jackson, ficou mundialmente famoso em 2003 com o hit \"In da Club\"?",
+    "option_a": "50 Cent",
+    "option_b": "Nelly",
+    "option_c": "Ja Rule",
+    "option_d": "Ludacris",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual é o nome da nota musical correspondente à cifra \"A\" na notação internacional?",
+    "option_a": "Dó",
+    "option_b": "Sol",
+    "option_c": "Fá",
+    "option_d": "Lá",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora de funk e pop brasileira lançou o álbum visual \"Kisses\" em 2019?",
+    "option_a": "Ludmilla",
+    "option_b": "Anitta",
+    "option_c": "Lexa",
+    "option_d": "Iza",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual grupo brasileiro lançou o clássico álbum \"Acabou Chorare\" em 1972?",
+    "option_a": "Secos & Molhados",
+    "option_b": "A Cor do Som",
+    "option_c": "Novos Baianos",
+    "option_d": "Doces Bárbaros",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda brasileira de rock de Salvador lançou o álbum \"Admirável Chip Novo\" em 2003, liderada por uma cantora de mesmo sobrenome artístico?",
+    "option_a": "Pitty",
+    "option_b": "Far From Alaska",
+    "option_c": "Emmily Barreto",
+    "option_d": "Mallu Magalhães",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual instrumento de teclado possui cordas beliscadas por plectros (em vez de marteladas como no piano) e foi muito usado no período Barroco?",
+    "option_a": "Órgão de tubos",
+    "option_b": "Celesta",
+    "option_c": "Clavicórdio",
+    "option_d": "Cravo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora norte-americana faz o refrão de \"Empire State of Mind\" ao lado de Jay-Z (2009)?",
+    "option_a": "Alicia Keys",
+    "option_b": "Beyoncé",
+    "option_c": "Mary J. Blige",
+    "option_d": "Jennifer Hudson",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual dupla sertaneja lançou o sucesso \"Medo Bobo\" em 2016?",
+    "option_a": "Simone & Simaria",
+    "option_b": "Maiara & Maraisa",
+    "option_c": "Henrique & Juliano",
+    "option_d": "Matheus & Kauan",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual álbum de Michael Jackson de 1987 incluiu hits como \"Smooth Criminal\" e \"The Way You Make Me Feel\"?",
+    "option_a": "Off the Wall",
+    "option_b": "Thriller",
+    "option_c": "Bad",
+    "option_d": "HIStory",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual sambista foi a primeira mulher a assinar um samba-enredo na história do Carnaval carioca (pelo Império Serrano)?",
+    "option_a": "Clementina de Jesus",
+    "option_b": "Tia Ciata",
+    "option_c": "Jovelina Pérola Negra",
+    "option_d": "Dona Ivone Lara",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda britânica de rock tinha Roger Waters e David Gilmour como principais compositores após a saída de Syd Barrett?",
+    "option_a": "Genesis",
+    "option_b": "Pink Floyd",
+    "option_c": "Yes",
+    "option_d": "King Crimson",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora brasileira lançou o álbum \"Numanice\" de pagode, conquistando o Grammy Latino de Melhor Álbum de Samba/Pagode?",
+    "option_a": "Iza",
+    "option_b": "Luísa Sonza",
+    "option_c": "Gloria Groove",
+    "option_d": "Ludmilla",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor brasileiro de rock e blues lançou em 1973 o álbum \"Krig-ha, Bandolo!\", que inclui \"Ouro de Tolo\"?",
+    "option_a": "Raul Seixas",
+    "option_b": "Sérgio Sampaio",
+    "option_c": "Arnaldo Baptista",
+    "option_d": "Walter Franco",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual termo musical italiano indica que uma passagem deve ser tocada ou cantada de forma suave, com baixo volume?",
+    "option_a": "Forte",
+    "option_b": "Crescendo",
+    "option_c": "Piano",
+    "option_d": "Staccato",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual grupo de rap dos EUA, formado em Compton nos anos 1980, contava com Dr. Dre, Ice Cube e Eazy-E?",
+    "option_a": "Wu-Tang Clan",
+    "option_b": "Public Enemy",
+    "option_c": "N.W.A",
+    "option_d": "Run-DMC",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual dupla de compositores criou a canção \"Vapor Barato\", imortalizada por Gal Costa?",
+    "option_a": "Jards Macalé e Waly Salomão",
+    "option_b": "Caetano Veloso e Gilberto Gil",
+    "option_c": "Tom Zé e Torquato Neto",
+    "option_d": "Chico Buarque e Edu Lobo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual música do filme \"Dirty Dancing\" (1987) ganhou o Oscar de Melhor Canção Original?",
+    "option_a": "Hungry Eyes",
+    "option_b": "(I've Had) The Time of My Life",
+    "option_c": "She's Like the Wind",
+    "option_d": "Be My Baby",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda brasileira de rock de Brasília ficou famosa no estilo \"forrócore\"/rock cômico com hits como \"Mulher de Fases\"?",
+    "option_a": "Detonautas",
+    "option_b": "CPM 22",
+    "option_c": "Matanza",
+    "option_d": "Raimundos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora norte-americana protagonizou o histórico show \"Homecoming\" no festival Coachella em 2018?",
+    "option_a": "Lady Gaga",
+    "option_b": "Beyoncé",
+    "option_c": "Ariana Grande",
+    "option_d": "Billie Eilish",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor brasileiro de MPB gravou o disco \"Tábua de Esmeralda\" em 1974?",
+    "option_a": "Tim Maia",
+    "option_b": "Gilberto Gil",
+    "option_c": "Milton Nascimento",
+    "option_d": "Jorge Ben Jor",
+    "correct_option": "D"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda norte-americana de grunge lançou o álbum \"Ten\" em 1991, com os hits \"Alive\" e \"Jeremy\"?",
+    "option_a": "Pearl Jam",
+    "option_b": "Soundgarden",
+    "option_c": "Smashing Pumpkins",
+    "option_d": "Bush",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor brasileiro de samba compôs \"Aquarela do Brasil\" em 1939?",
+    "option_a": "Pixinguinha",
+    "option_b": "Cartola",
+    "option_c": "Ari Barroso",
+    "option_d": "Dorival Caymmi",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantora brasileira formou dupla com o irmão Júnior Lima entre 1989 e 2007?",
+    "option_a": "Sandy",
+    "option_b": "Luiza Possi",
+    "option_c": "Maria Gadú",
+    "option_d": "Wanessa Camargo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual cantor e compositor brasileiro lançou em 1975 o clássico álbum duplo \"Racional\", ligado à seita Cultura Racional?",
+    "option_a": "Raul Seixas",
+    "option_b": "Tim Maia",
+    "option_c": "Cassiano",
+    "option_d": "Hyldon",
+    "correct_option": "B"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual é a letra que representa a nota \"Dó\" no sistema de cifras alfabéticas (notação anglo-saxônica)?",
+    "option_a": "A",
+    "option_b": "B",
+    "option_c": "C",
+    "option_d": "D",
+    "correct_option": "C"
+  },
+  {
+    "category": "Musicas",
+    "difficulty": 2,
+    "prompt": "Qual banda brasileira de rock lançou os sucessos \"Anna Júlia\" e \"Todo Carnaval Tem Seu Fim\"?",
+    "option_a": "Skank",
+    "option_b": "Jota Quest",
+    "option_c": "Pato Fu",
+    "option_d": "Los Hermanos",
+    "correct_option": "D"
+  }
+]

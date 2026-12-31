@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual substância natural presente nas folhas do jambu é a principal responsável pela sensação de formigamento e dormência na língua ao comer tacacá?",
+    "option_a": "Piperina",
+    "option_b": "Capsaicina",
+    "option_c": "Espilantol",
+    "option_d": "Solanina",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual composto tóxico da mandioca-brava precisa ser eliminado por prensagem, fermentação ou longo cozimento no preparo da maniçoba e do tucupi?",
+    "option_a": "Ácido oxálico",
+    "option_b": "Ácido cianídrico (cianeto)",
+    "option_c": "Alcaloide atropina",
+    "option_d": "Aflatoxina",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em dezembro de 2024, qual tradição culinária brasileira recebeu da UNESCO o título de Patrimônio Cultural Imaterial da Humanidade?",
+    "option_a": "A produção artesanal de cachaça de alambique",
+    "option_b": "O preparo do chimarrão gaúcho",
+    "option_c": "Os modos de fazer o Queijo Minas Artesanal",
+    "option_d": "A receita tradicional da feijoada carioca",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Na receita original da década de 1940, o brigadeiro ganhou esse nome em homenagem à campanha presidencial de 1945 de qual político e militar brasileiro?",
+    "option_a": "Juarez Távora",
+    "option_b": "Eurico Gaspar Dutra",
+    "option_c": "Henrique Teixeira Lott",
+    "option_d": "Eduardo Gomes",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual prato tradicional do Maranhão combina arroz cozido com um molho ácido feito de vinagreira (hibisco comestível), gergelim e camarão seco?",
+    "option_a": "Arroz de cuxá",
+    "option_b": "Maria-isabel",
+    "option_c": "Arroz de carreteiro",
+    "option_d": "Arroz de hauçá",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual doce tradicional brasileiro à base de ovos, gemas e coco ralado, assado em forminhas até ficar dourado por fora, recebeu esse nome que remete a palavras de origem africana?",
+    "option_a": "Baba de moça",
+    "option_b": "Ambrosia",
+    "option_c": "Papo de anjo",
+    "option_d": "Quindim",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual prato típico de Mato Grosso é preparado com peixe pintado cozido com pedaços de mandioca amassados no próprio caldo, dando textura cremosa?",
+    "option_a": "Mojica de pintado",
+    "option_b": "Peixe na telha",
+    "option_c": "Pirarucu de casaca",
+    "option_d": "Caldeirada paraense",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual bebida tradicional do Piauí é feita a partir do suco do caju clarificado, cozido em banho-maria sem álcool nem adição de conservantes químicos?",
+    "option_a": "Cajuína",
+    "option_b": "Cauim",
+    "option_c": "Aluá",
+    "option_d": "Tiquira",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Como é chamada a aguardente tradicional do Maranhão produzida a partir da fermentação e destilação da mandioca?",
+    "option_a": "Chicha",
+    "option_b": "Tiquira",
+    "option_c": "Garapa",
+    "option_d": "Cajuína",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em qual cidade do litoral paranaense o barreado tem seu centro histórico de preparo mais famoso desde o século XIX?",
+    "option_a": "Guaratuba",
+    "option_b": "Morretes (e Antonina)",
+    "option_c": "Matinhos",
+    "option_d": "Pontal do Paraná",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual é o nome do pão doce ou bolo salgado tradicional do Nordeste feito com milho verde ralado, leite de coco e manteiga, embrulhado na própria palha do milho?",
+    "option_a": "Pé de moleque nordestino",
+    "option_b": "Beiju de folha",
+    "option_c": "Pamonha",
+    "option_d": "Bolo de goma",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual iguaria amazônica combina camadas de pirarucu seco desfiado, banana-da-terra frita, batata palha ou farofa e leite de coco assados no forno?",
+    "option_a": "Moqueca de tucunaré",
+    "option_b": "Tacacá de forno",
+    "option_c": "Pirarucu de casaca",
+    "option_d": "Caldeirada de tambaqui",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual folclorista potiguar publicou obras fundamentais como o 'Dicionário do Folclore Brasileiro' e 'Geografia dos Mitos Brasileiros'?",
+    "option_a": "Mário de Andrade",
+    "option_b": "Luís da Câmara Cascudo",
+    "option_c": "Florestan Fernandes",
+    "option_d": "Sílvio Romero",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "No folclore de Pernambuco e da Paraíba, qual entidade feminina protetora das matas exige fumo, mel ou mingau e pune quem maltrata os animais, sendo conhecida por trançar a crina dos cavalos?",
+    "option_a": "Bernúncia",
+    "option_b": "Pisadeira",
+    "option_c": "Comadre Fulozinha",
+    "option_d": "Iara",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual criatura folclórica de Santa Catarina aparece no cortejo do boi-de-mamão com uma grande bocarra de pano que engole crianças de mentira?",
+    "option_a": "Bernúncia",
+    "option_b": "Jaraguá",
+    "option_c": "Cuca",
+    "option_d": "Babau",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Na tradição popular brasileira, qual personagem é um menino que foi amaldiçoado pela mãe após quebrar os ovos da feira ou zombar da comida, vagando eternamente sem crescer?",
+    "option_a": "Negrinho do Pastoreio",
+    "option_b": "Romãozinho",
+    "option_c": "Caboclo d'Água",
+    "option_d": "Saci-Pererê",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual figura mítica das barrancas do rio São Francisco é descrita como um ser pequeno, forte e careca que vira canoas quando os barqueiros não lhe oferecem fumo ou cachaça?",
+    "option_a": "Mapinguari",
+    "option_b": "Boitatá",
+    "option_c": "Caboclo d'Água",
+    "option_d": "Boto-cor-de-rosa",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em que ano um decreto federal oficializou o dia 22 de agosto como o Dia do Folclore no Brasil?",
+    "option_a": "1965",
+    "option_b": "1988",
+    "option_c": "1948",
+    "option_d": "1974",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "O dia 22 de agosto foi escolhido como Dia do Folclore no Brasil porque nessa data, em 1846, o arqueólogo inglês William John Thoms fez o quê?",
+    "option_a": "Publicou a primeira compilação de lendas indígenas sul-americanas",
+    "option_b": "Visitou o Rio de Janeiro a convite de Dom Pedro II",
+    "option_c": "Cunhou pela primeira vez a palavra 'folklore' em uma carta à revista The Athenaeum",
+    "option_d": "Inaugurou o primeiro museu de tradições populares em Londres",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "No folclore do Nordeste, como é conhecido o bicho-papão ou figura sinistra que perseguia crianças e se dizia comer o fígado delas para curar doenças?",
+    "option_a": "Papa-Figo",
+    "option_b": "Capelobo",
+    "option_c": "Bradador",
+    "option_d": "Arranca-Línguas",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual criatura do folclore amazônico e maranhense mistura corpo humanoide com cabeça de tamanduá-bandeira (ou patas de anta) e ataca caçadores à noite?",
+    "option_a": "Capelobo",
+    "option_b": "Porca dos Sete Leitões",
+    "option_c": "Cabra Cabriola",
+    "option_d": "Quibungo",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual personagem da lenda mineira e paulista de 'Porca dos Sete Leitões' assombra as estradas rurais à meia-noite?",
+    "option_a": "Uma porca de ouro enterrada durante a corrida do ouro",
+    "option_b": "Um espírito que protege criações de porcos contra onças",
+    "option_c": "Um javali gigante que derruba cercas de fazendas de café",
+    "option_d": "Uma mulher encantada transformada em porca acompanhada de sete leitões luminosos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual mito de origem afro-brasileira registrado na Bahia descreve um monstro peludo meio homem, meio animal, com um buraco nas costas onde guarda crianças desobedientes?",
+    "option_a": "Mapinguari",
+    "option_b": "Corpo-Seco",
+    "option_c": "Boitatá",
+    "option_d": "Quibungo",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual é a explicação etimológica mais aceita por linguistas para a expressão nordestina 'oxente'?",
+    "option_a": "Uma palavra tupi para 'relâmpago'",
+    "option_b": "Um empréstimo direto do holandês colonial",
+    "option_c": "A abreviação de 'olha o vento'",
+    "option_d": "Uma contração popular de 'ô gente'",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "No vocabulário do Maranhão e do Piauí, o que significa o adjetivo regional 'leso'?",
+    "option_a": "Muito apressado",
+    "option_b": "Elegante e vaidoso",
+    "option_c": "Tonto, bobo ou distraído",
+    "option_d": "Extremamente forte",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "No Espírito Santo, a expressão popular 'pocar' (ou 'dar um pocar') costuma ser usada com qual sentido?",
+    "option_a": "Estourar, arrebentar ou ir muito bem em algo",
+    "option_b": "Cozinhar peixe em fogo baixo",
+    "option_c": "Dormir até tarde no domingo",
+    "option_d": "Esconder um segredo de família",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Na fala popular do Ceará, o que significa dizer que alguém está 'liso' ou 'no prego'?",
+    "option_a": "Com muita pressa para viajar",
+    "option_b": "Sem dinheiro nenhum",
+    "option_c": "Vestido com roupa social nova",
+    "option_d": "Muito irritado com uma injustiça",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em várias regiões do Brasil, o que significa a expressão 'pagar o pato'?",
+    "option_a": "Trocar um objeto antigo por um novo",
+    "option_b": "Arcar sozinho com a culpa ou o prejuízo por algo que outros também fizeram ou causaram",
+    "option_c": "Ganhar uma aposta impossível",
+    "option_d": "Convidar os amigos para um jantar caro",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "A expressão 'ficar a ver navios' originou-se historicamente em Portugal ligada a quê?",
+    "option_a": "À espera frustrada no cais por embarcações ou notícias que não traziam o retorno esperado",
+    "option_b": "A pescadores que dormiam durante a maré alta no Recife",
+    "option_c": "A marinheiros que perderam a bússola no Atlântico Sul",
+    "option_d": "A comerciantes de sal no porto de Santos no século XIX",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "No Rio Grande do Sul, o que significa a expressão 'dar um laço' ou 'pegar no laço'?",
+    "option_a": "Encerrar a colheita antes da geada",
+    "option_b": "Costurar botas de couro cru",
+    "option_c": "Preparar a água quente do mate",
+    "option_d": "Capturar o gado com laço ou, figuradamente, convencer e prender a atenção de alguém",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "No linguajar de Goiás e do interior do Centro-Oeste, o que costuma significar 'arredar'?",
+    "option_a": "Colher frutos antes do tempo",
+    "option_b": "Cercar uma propriedade com arame",
+    "option_c": "Falar muito alto em público",
+    "option_d": "Afastar, mover de lugar ou dar espaço",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "O termo 'barriga-verde', usado como gentílico popular dos catarinenses, remonta historicamente ao século XVIII por causa de quê?",
+    "option_a": "Das plantações de erva-mate no vale do Itajaí",
+    "option_b": "Da faixa verde usada no uniforme do Regimento de Infantaria da Ilha de Santa Catarina",
+    "option_c": "Dos aventais usados pelos primeiros pescadores açorianos",
+    "option_d": "Da cor das algas na Lagoa da Conceição",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Na gíria militar brasileira incorporada ao cotidiano estudantil, o que é um 'bizu'?",
+    "option_a": "Uma dica valiosa, orientação precisa ou atalho útil",
+    "option_b": "Um tipo de cantil metálico antigo",
+    "option_c": "Uma punição por atraso no quartel",
+    "option_d": "Uma marcha feita sob chuva intensa",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "No vocabulário do Amazonas e do Pará, o que significa dizer que uma água ou chuva está 'banzeira' ou que há um 'banzeiro' no rio?",
+    "option_a": "Cardume de peixes subindo a cachoeira",
+    "option_b": "Trecho seco de areia exposto na vazante",
+    "option_c": "Ondulação forte formada nas águas do rio pela passagem de barcos ou ventos",
+    "option_d": "Névoa densa sobre a floresta ao amanhecer",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual agremiação fundada no bairro do Estácio, no Rio de Janeiro, em 1928, por Ismael Silva e outros sambistas é considerada a primeira escola de samba do Brasil?",
+    "option_a": "Portela",
+    "option_b": "Estação Primeira de Mangueira",
+    "option_c": "Império Serrano",
+    "option_d": "Deixa Falar",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual foi o primeiro e mais famoso boneco gigante tradicional do Carnaval de Olinda, criado em 1932?",
+    "option_a": "O Homem da Meia-Noite",
+    "option_b": "O Garoto da Madrugada",
+    "option_c": "O Menino da Tarde",
+    "option_d": "A Mulher do Dia",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em que ano o Frevo foi inscrito pela UNESCO na Lista Representativa do Patrimônio Cultural Imaterial da Humanidade?",
+    "option_a": "2008",
+    "option_b": "2004",
+    "option_c": "2012",
+    "option_d": "2018",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual instrumento musical de quatro ou cinco cordas, criado por Dodô e Osmar na década de 1940, tornou-se símbolo sonoro dos trios elétricos baianos?",
+    "option_a": "Cavaquinho de aço elétrico",
+    "option_b": "Bandolim percussivo",
+    "option_c": "Guitarra baiana (originalmente chamada de pau elétrico)",
+    "option_d": "Viola caipira amplificada",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "No primeiro desfile no recém-inaugurado Sambódromo da Marquês de Sapucaí, em 1984, qual escola conquistou o Supercampeonato?",
+    "option_a": "Mocidade Independente",
+    "option_b": "Mangueira",
+    "option_c": "Beija-Flor",
+    "option_d": "Portela",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Como se chama a parte introdutória de um maracatu-nação pernambucano que representa uma corte real africana com rei, rainha e a boneca simbólica conhecida como calunga?",
+    "option_a": "Cortejo real da nação de maracatu",
+    "option_b": "Terno de congo paulista",
+    "option_c": "Ala das baianas do frevo",
+    "option_d": "Batalhão de caboclos de pena",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em que mês é realizado tradicionalmente o Festival Folclórico de Parintins?",
+    "option_a": "Outubro",
+    "option_b": "Junho (último fim de semana)",
+    "option_c": "Fevereiro",
+    "option_d": "Agosto",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual festa religiosa e cultural de Goiás Velho acontece durante a Semana Santa com encenações noturnas iluminadas por tochas nas ruas de pedra?",
+    "option_a": "Festa do Divino de Pirenópolis",
+    "option_b": "Cavalhada de Pilar",
+    "option_c": "Procissão do Fogaréu",
+    "option_d": "Romaria de Trindade",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "De qual dança aristocrática europeia do século XIX derivou originalmente a quadrilha das festas juninas brasileiras?",
+    "option_a": "Tarantela napolitana",
+    "option_b": "Polca boêmia",
+    "option_c": "Quadrille francesa",
+    "option_d": "Valsa vienense",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Como se chama o tradicional automóvel Ford 1929 utilizado por Dodô e Osmar no Carnaval de Salvador em 1950 antes dos grandes caminhões?",
+    "option_a": "Fobica",
+    "option_b": "Calhambeque do Som",
+    "option_c": "Baratinha Elétrica",
+    "option_d": "Jardineira da Barra",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual celebração popular maranhense apresenta os grupos de Bumba meu boi divididos em estilos chamados 'sotaques', como matraca, zabumba e orquestra?",
+    "option_a": "São João do Maranhão",
+    "option_b": "Carnaval de São Luís",
+    "option_c": "Festa do Divino de Alcântara",
+    "option_d": "Tambor de Crioula de Parnaíba",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em qual estado brasileiro nasceu o 'Tambor de Crioula', manifestação afro-brasileira de matriz religiosa dedicada a São Benedito e reconhecida pelo IPHAN?",
+    "option_a": "Bahia",
+    "option_b": "Maranhão",
+    "option_c": "Alagoas",
+    "option_d": "Minas Gerais",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual é o nome científico do pau-brasil, árvore nacional declarada por lei em 1978, após revisão botânica moderna?",
+    "option_a": "Araucaria angustifolia",
+    "option_b": "Handroanthus albus",
+    "option_c": "Paubrasilia echinata",
+    "option_d": "Bertholletia excelsa",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em botânica, como se chama o fenômeno apresentado pela jabuticabeira e pelo cacaueiro de produzirem flores e frutos diretamente no tronco e nos ramos lenhosos?",
+    "option_a": "Anemocoria",
+    "option_b": "Caulifloria",
+    "option_c": "Partenocarpia",
+    "option_d": "Fototropismo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual é o principal agente polinizador das flores noturnas da vitória-régia amazônica?",
+    "option_a": "Abelhas europeias",
+    "option_b": "Beija-flores",
+    "option_c": "Morcegos frugívoros",
+    "option_d": "Besouros (escarabeídeos)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual grande roedor amazônico e pantaneiro, menor apenas que a capivara entre os roedores da região, tem pelagem marrom com manchas brancas e hábitos noturnos?",
+    "option_a": "Paca",
+    "option_b": "Cutia",
+    "option_c": "Mocó",
+    "option_d": "Preá",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual ave de rapina florestal encontrada na Amazônia e em remanescentes da Mata Atlântica possui uma das maiores garras do mundo entre as águias?",
+    "option_a": "Gavião-carijó",
+    "option_b": "Harpia (gavião-real)",
+    "option_c": "Águia-pescadora",
+    "option_d": "Carcará",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual espécie de preguiça endêmica da Mata Atlântica do Sudeste e Nordeste recebe esse nome pelo tufo de pelos escuros na nuca?",
+    "option_a": "Preguiça-bentinho",
+    "option_b": "Preguiça-comum",
+    "option_c": "Preguiça-de-coleira",
+    "option_d": "Preguiça-real",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual pequena espécie de peixe-elétrico da bacia Amazônica consegue gerar descargas elétricas de centenas de volts para defesa e caça?",
+    "option_a": "Candiru",
+    "option_b": "Matrinxã",
+    "option_c": "Poraquê",
+    "option_d": "Tucunaré",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual árvore amazônica de porte colossal é conhecida como a 'rainha da floresta' e possui raízes tabulares gigantescas na base do tronco?",
+    "option_a": "Samaúma",
+    "option_b": "Andiroba",
+    "option_c": "Castanheira",
+    "option_d": "Copaíba",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual espécie de jacaré brasileiro habita principalmente rios e riachos rápidos de florestas fechadas e possui barriga com placas ósseas espessas?",
+    "option_a": "Jacaré-do-pantanal",
+    "option_b": "Jacaré-coroa (ou jacaré-paguá)",
+    "option_c": "Jacaré-açu",
+    "option_d": "Jacaré-de-papo-amarelo",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em qual região brasileira ocorre naturalmente o muriqui-do-norte, um dos maiores primatas das Américas e espécie criticamente ameaçada?",
+    "option_a": "Serra do Cachimbo no Pará",
+    "option_b": "Manguezais do Amapá",
+    "option_c": "Campos Sulinos do Rio Grande do Sul",
+    "option_d": "Mata Atlântica (Minas Gerais, Espírito Santo e sul da Bahia)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual palmeira muito abundante no Cerrado e na Amazônia fornece um fruto alaranjado de casca escamosa usado para doces e óleos, além de dar nome a áreas alagadas chamadas veredas?",
+    "option_a": "Babaçu",
+    "option_b": "Jerivá",
+    "option_c": "Carnaúba",
+    "option_d": "Buriti",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual palmeira nativa do Nordeste brasileiro é conhecida como 'árvore da vida' por fornecer cera valiosa nas folhas, além de fibras e frutos?",
+    "option_a": "Pupunha",
+    "option_b": "Carnaúba",
+    "option_c": "Piaçava",
+    "option_d": "Tucumã",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em que dia, mês e ano Santos Dumont realizou com o 14-Bis o primeiro voo homologado pelo Aeroclube da França em Bagatelle?",
+    "option_a": "17 de dezembro de 1903",
+    "option_b": "14 de julho de 1905",
+    "option_c": "12 de novembro de 1907",
+    "option_d": "23 de outubro de 1906",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em 1861, na Exposição Nacional do Rio de Janeiro, o padre paraibano Francisco João de Azevedo recebeu medalha de ouro de D. Pedro II por inventar o protótipo de qual aparelho?",
+    "option_a": "Telegrafo óptico portátil",
+    "option_b": "Prensa rotativa a vapor",
+    "option_c": "Máquina de calcular mecânica",
+    "option_d": "Máquina de escrever (taquigráfica)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em qual cidade paulista o inventor Francisco Canhos desenvolveu o chuveiro elétrico automático na década de 1930?",
+    "option_a": "Sorocaba",
+    "option_b": "Jaú",
+    "option_c": "Campinas",
+    "option_d": "Ribeirão Preto",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "O que significa a sigla 'Bina', nome dado por Nélio José Nicolai ao identificador de chamadas telefônicas?",
+    "option_a": "B Identifica Número de A",
+    "option_b": "Brasil Inteligência em Telecomunicações",
+    "option_c": "Base Integrada Nacional de Áudio",
+    "option_d": "Bip Automático de Número de Chamada",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual palavra famosa hoje no mundo inteiro o franco-brasileiro Hércules Florence registrou em seus cadernos em Campinas na década de 1830 para batizar seu processo de fixação de imagens pela luz?",
+    "option_a": "Daguerreótipo",
+    "option_b": "Heliogravura",
+    "option_c": "Cinématographe",
+    "option_d": "Photographie",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual físico brasileiro teve papel central, em 1947-1948, na descoberta experimental do méson pi (píon), abrindo caminho para a física de partículas moderna?",
+    "option_a": "Marcelo Damy",
+    "option_b": "José Leite Lopes",
+    "option_c": "Mário Schenberg",
+    "option_d": "César Lattes",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em 1969, qual engenheiro brasileiro liderou a criação da Embraer, que lançou o avião turboélice Bandeirante?",
+    "option_a": "Alberto Santos Dumont",
+    "option_b": "Ozires Silva",
+    "option_c": "Henrique Dumont Villares",
+    "option_d": "Casimiro Montenegro Filho",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual foi a distância aproximada percorrida pelo 14-Bis em seu primeiro voo oficial homologado em 23 de outubro de 1906?",
+    "option_a": "220 metros",
+    "option_b": "12 metros",
+    "option_c": "500 metros",
+    "option_d": "60 metros",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em qual ano a votação por urna eletrônica no Brasil passou a cobrir 100% dos municípios do país pela primeira vez?",
+    "option_a": "2000",
+    "option_b": "1996",
+    "option_c": "1998",
+    "option_d": "2002",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "O médico brasileiro Carlos Chagas protagonizou um feito raro na história da medicina ao descrever sozinho em 1909 o agente causador, o vetor e o quadro clínico de qual doença?",
+    "option_a": "Leishmaniose visceral",
+    "option_b": "Doença de Chagas (tripanossomíase americana)",
+    "option_c": "Febre amarela urbana",
+    "option_d": "Esquistossomose",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual é a altitude oficial do Pico da Neblina medida pelo IBGE após a atualização cartográfica moderna?",
+    "option_a": "2.891 metros",
+    "option_b": "2.995 metros",
+    "option_c": "3.140 metros",
+    "option_d": "3.014 metros",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em qual cadeia montanhosa do estado do Amazonas está localizado o Pico da Neblina?",
+    "option_a": "Serra do Caparaó",
+    "option_b": "Serra do Imeri",
+    "option_c": "Serra do Pacaraima",
+    "option_d": "Serra da Mantiqueira",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual é a extensão total aproximada da Ponte Rio-Niterói sobre a Baía de Guanabara?",
+    "option_a": "24,5 quilômetros",
+    "option_b": "8,1 quilômetros",
+    "option_c": "5,8 quilômetros",
+    "option_d": "13,29 quilômetros",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual é a altura aproximada total do monumento do Cristo Redentor contando os 30 metros da estátua e os 8 metros do pedestal?",
+    "option_a": "25 metros",
+    "option_b": "38 metros",
+    "option_c": "64 metros",
+    "option_d": "52 metros",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em que dia, mês e ano o Cristo Redentor foi oficialmente inaugurado no alto do Corcovado?",
+    "option_a": "7 de setembro de 1922",
+    "option_b": "15 de novembro de 1930",
+    "option_c": "1º de maio de 1934",
+    "option_d": "12 de outubro de 1931",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual cidade brasileira é a única capital estadual cortada exatamente pela linha do Equador?",
+    "option_a": "Macapá",
+    "option_b": "Manaus",
+    "option_c": "Belém",
+    "option_d": "Boa Vista",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual cachoeira localizada no Parque Nacional da Chapada Diamantina (BA) possui uma das maiores quedas livres do Brasil, com cerca de 340 a 380 metros?",
+    "option_a": "Cachoeira do Tabuleiro",
+    "option_b": "Cachoeira da Fumaça",
+    "option_c": "Casca d'Anta",
+    "option_d": "Cachoeira do Caracol",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual rio do Brasil forma a maior queda-d'água em extensão longitudinal do mundo no Salto do Yucumã, na fronteira com a Argentina?",
+    "option_a": "Rio Iguaçu",
+    "option_b": "Rio Paraná",
+    "option_c": "Rio Uruguai",
+    "option_d": "Rio Jacuí",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual município brasileiro detém o título de maior território em área geográfica do país, maior que vários países europeus?",
+    "option_a": "Altamira (PA)",
+    "option_b": "Corumbá (MS)",
+    "option_c": "Barcelos (AM)",
+    "option_d": "São Félix do Xingu (PA)",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual município do Brasil possui a menor área territorial do país, com cerca de 3,5 quilômetros quadrados?",
+    "option_a": "Nilópolis (RJ)",
+    "option_b": "Águas de São Pedro (SP)",
+    "option_c": "São Caetano do Sul (SP)",
+    "option_d": "Santa Cruz de Minas (MG)",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual foi a primeira telenovela diária da televisão brasileira, exibida pela TV Excelsior em 1963 e protagonizada por Tarcísio Meira e Glória Menezes?",
+    "option_a": "2-5499 Ocupado",
+    "option_b": "Beto Rockfeller",
+    "option_c": "Selva de Pedra",
+    "option_d": "Sua Vida Me Pertence",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Na primeira telenovela brasileira, 'Sua Vida Me Pertence' (1951), quais atores protagonizaram o primeiro beijo da história da televisão do Brasil?",
+    "option_a": "Regina Duarte e Francisco Cuoco",
+    "option_b": "Glória Menezes e Tarcísio Meira",
+    "option_c": "Yoná Magalhães e Carlos Alberto",
+    "option_d": "Vida Alves e Walter Forster",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em que ano estreou na TV Tupi a novela 'Beto Rockfeller', considerada um marco por modernizar a linguagem coloquial da teledramaturgia brasileira?",
+    "option_a": "1975",
+    "option_b": "1982",
+    "option_c": "1958",
+    "option_d": "1968",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "De qual romance de Jorge Amado foi adaptada a telenovela 'Tieta' (1989), ambientada na cidade fictícia de Santana do Agreste?",
+    "option_a": "Dona Flor e Seus Dois Maridos",
+    "option_b": "Gabriela, Cravo e Canela",
+    "option_c": "Tieta do Agreste",
+    "option_d": "Tenda dos Milagres",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual ator interpretou o prefeito corrupto Odorico Paraguaçu na novela 'O Bem-Amado' (1973), a primeira novela em cores da TV Globo?",
+    "option_a": "José Wilker",
+    "option_b": "Gianfrancesco Guarnieri",
+    "option_c": "Paulo Gracindo",
+    "option_d": "Lima Duarte",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual filme brasileiro de 1998 dirigido por Walter Salles ganhou o Urso de Ouro em Berlim e projetou a atriz Fernanda Montenegro internacionalmente?",
+    "option_a": "Carandiru",
+    "option_b": "Central do Brasil",
+    "option_c": "O Auto da Compadecida",
+    "option_d": "Cidade de Deus",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual telenovela brasileira de 1976 baseada na obra de Bernardo Guimarães tornou-se um dos maiores fenômenos de exportação da TV brasileira no mundo?",
+    "option_a": "Sinhá Moça",
+    "option_b": "Pai Herói",
+    "option_c": "Dancin' Days",
+    "option_d": "Escrava Isaura",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Na novela 'O Rei do Gado' (1996), como se chamava o fazendeiro protagonista vivido por Antônio Fagundes?",
+    "option_a": "Marcos Mezenga",
+    "option_b": "Rafael Berdinazzi",
+    "option_c": "Bruno Mezenga",
+    "option_d": "Geremias Berdinazzi",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual programa humorístico de rádio e televisão criado por Max Nunes e Haroldo Barbosa consagrou personagens como o Professor Raimundo antes mesmo de ir para a TV?",
+    "option_a": "Balança Mas Não Cai",
+    "option_b": "Planeta dos Homens",
+    "option_c": "Escolinha do Professor Raimundo",
+    "option_d": "A Praça É Nossa",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual famoso artista popular pernambucano ficou conhecido como Mestre Vitalino por suas esculturas em barro retratando o cotidiano nordestino?",
+    "option_a": "Patativa do Assaré",
+    "option_b": "Ariano Suassuna",
+    "option_c": "Vitalino Pereira dos Santos",
+    "option_d": "Francisco Brennand",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual revista em quadrinhos brasileira criada por Ziraldo em 1960 foi pioneira ao trazer personagens integralmente ligados ao folclore e à cultura nacional?",
+    "option_a": "A Turma do Pererê",
+    "option_b": "Os Xeretas",
+    "option_c": "O Tico-Tico",
+    "option_d": "Revista do Gibi",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual filme brasileiro de 1962 dirigido por Anselmo Duarte conquistou a Palma de Ouro no Festival de Cannes?",
+    "option_a": "Deus e o Diabo na Terra do Sol",
+    "option_b": "Central do Brasil",
+    "option_c": "O Pagador de Promessas",
+    "option_d": "Vidas Secas",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Em que ano a Bandeira Nacional do Brasil passou a ter exatamente 27 estrelas, após a criação de novos estados na Constituição de 1988?",
+    "option_a": "1988",
+    "option_b": "1995",
+    "option_c": "1992",
+    "option_d": "1989",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Quais filósofos positivistas elaboraram a concepção da Bandeira Republicana brasileira de 1889, com desenho final de Décio Vilares?",
+    "option_a": "Quintino Bocaiúva e Aristides Lobo",
+    "option_b": "Benjamin Constant e Deodoro da Fonseca",
+    "option_c": "Rui Barbosa e Campos Sales",
+    "option_d": "Raimundo Teixeira Mendes e Miguel Lemos",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual lema positivista de Auguste Comte inspirou a inscrição 'Ordem e Progresso' na Bandeira do Brasil?",
+    "option_a": "'Liberdade, igualdade e fraternidade entre os povos'",
+    "option_b": "'O amor por princípio e a ordem por base; o progresso por fim'",
+    "option_c": "'Paz perpétua, ciência e trabalho para a nação'",
+    "option_d": "'União cívica por princípio e progresso pela lei'",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual é o nome da lei federal de 1971 que regulamenta a forma, a apresentação e o uso dos Símbolos Nacionais do Brasil?",
+    "option_a": "Lei nº 6.607",
+    "option_b": "Lei nº 4.595",
+    "option_c": "Lei nº 8.421",
+    "option_d": "Lei nº 5.700",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Como está posicionada a espada que aparece atrás do escudo redondo no Brasão de Armas da República?",
+    "option_a": "Cruzada com um cetro imperial",
+    "option_b": "Horizontal, abaixo do listel com a data",
+    "option_c": "Em posição vertical, com a ponta voltada para cima",
+    "option_d": "Inclinada a 45 graus para a direita",
+    "correct_option": "C"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual data histórica está gravada no listel azul inferior do Brasão de Armas da República Federativa do Brasil?",
+    "option_a": "15 de novembro de 1889",
+    "option_b": "7 de setembro de 1822",
+    "option_c": "19 de novembro de 1889",
+    "option_d": "5 de outubro de 1988",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual astrônomo e engenheiro brasileiro foi responsável pelos cálculos da posição das estrelas no círculo azul da Bandeira Nacional de 1889?",
+    "option_a": "Manuel Pereira Reis",
+    "option_b": "Luís Cruls",
+    "option_c": "Henrique Morize",
+    "option_d": "Lélio Gama",
+    "correct_option": "A"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Segundo a Lei nº 5.700/1971, o que está representado no interior e ao redor do Selo Nacional do Brasil?",
+    "option_a": "Apenas o mapa geográfico do Brasil com as cinco regiões",
+    "option_b": "O desenho do Pau-Brasil entre duas âncoras",
+    "option_c": "A efígie da República usada nas cédulas do Real",
+    "option_d": "A esfera celeste da Bandeira Nacional rodeada pelas palavras 'República Federativa do Brasil'",
+    "correct_option": "D"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual artista brasileiro compôs o Hino à Bandeira Nacional, com letra do poeta Olavo Bilac, em 1906?",
+    "option_a": "Alberto Nepomuceno",
+    "option_b": "Francisco Braga",
+    "option_c": "Leopoldo Miguez",
+    "option_d": "Francisco Manuel da Silva",
+    "correct_option": "B"
+  },
+  {
+    "category": "Curiosidades Brasileiras",
+    "difficulty": 3,
+    "prompt": "Qual animal aparecia estampado no verso da extinta cédula de R$ 1 do Plano Real?",
+    "option_a": "Beija-flor",
+    "option_b": "Sabiá-laranjeira",
+    "option_c": "Bem-te-vi",
+    "option_d": "Garça-branca",
+    "correct_option": "A"
+  }
+]
