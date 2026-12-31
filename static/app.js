@@ -201,6 +201,7 @@
   // Lightweight Web Audio MIDI-like quiz background loop + game-show SFX (zero external files)
   const QuizMusic = (() => {
     let ctx = null;
+    let unlocked = false;
     let intervalId = null;
     let step = 0;
     const notes = [261.63, 329.63, 392.0, 523.25, 392.0, 329.63, 293.66, 349.23, 440.0, 523.25, 440.0, 349.23];
@@ -214,10 +215,34 @@
       return ctx;
     }
 
-    function tone(freq, dur = 0.22, type = "triangle", vol = 0.045, delay = 0) {
+    function unlock() {
+      const ac = ensureCtx();
+      if (!ac) return;
+      if (ac.state === "suspended") ac.resume().catch(() => {});
+      if (!unlocked) {
+        try {
+          // Prime 1-sample silent buffer inside user gesture (required by iOS Safari / mobile Chrome)
+          const buf = ac.createBuffer(1, 1, 22050);
+          const src = ac.createBufferSource();
+          src.buffer = buf;
+          src.connect(ac.destination);
+          src.start(0);
+          unlocked = true;
+        } catch {}
+      }
+      if (state.room?.state === "ANSWERING" && !state.spinInProgress && !state.muted && !intervalId) {
+        start();
+      }
+    }
+
+    function tone(freq, dur = 0.22, type = "triangle", vol = 0.095, delay = 0) {
       if (state.muted) return;
       const ac = ensureCtx();
-      if (!ac || ac.state !== "running") return;
+      if (!ac) return;
+      if (ac.state === "suspended") {
+        ac.resume().catch(() => {});
+        return;
+      }
       const t0 = ac.currentTime + delay;
       const osc = ac.createOscillator();
       const gain = ac.createGain();
@@ -251,26 +276,31 @@
     }
 
     function sfxCorrect() {
-      tone(523.25, 0.14, "triangle", 0.08, 0);
-      tone(659.25, 0.14, "triangle", 0.08, 0.11);
-      tone(783.99, 0.26, "triangle", 0.09, 0.22);
+      tone(523.25, 0.14, "triangle", 0.14, 0);
+      tone(659.25, 0.14, "triangle", 0.14, 0.11);
+      tone(783.99, 0.26, "triangle", 0.15, 0.22);
     }
 
     function sfxWrong() {
-      tone(220, 0.18, "sawtooth", 0.06, 0);
-      tone(165, 0.32, "sawtooth", 0.06, 0.16);
+      tone(220, 0.18, "sawtooth", 0.1, 0);
+      tone(165, 0.32, "sawtooth", 0.1, 0.16);
     }
 
     function sfxTick() {
-      tone(880, 0.06, "sine", 0.05, 0);
+      tone(880, 0.06, "sine", 0.1, 0);
     }
 
     function sfxPop() {
-      tone(620, 0.07, "sine", 0.035, 0);
+      tone(620, 0.07, "sine", 0.07, 0);
     }
 
-    return { start, stop, unlock: ensureCtx, sfxCorrect, sfxWrong, sfxTick, sfxPop };
+    return { start, stop, unlock, sfxCorrect, sfxWrong, sfxTick, sfxPop };
   })();
+
+  // Unlock mobile audio on any first tap/touch anywhere on the page
+  ["touchstart", "pointerdown", "click"].forEach((evt) => {
+    window.addEventListener(evt, () => QuizMusic.unlock(), { passive: true });
+  });
 
   const REACTION_LABELS = {
     clap: "Aplauso!",
@@ -1054,8 +1084,12 @@
     $("mute-btn").classList.toggle("is-muted", state.muted);
     if (state.muted) {
       QuizMusic.stop();
-    } else if (state.room?.state === "ANSWERING" && !state.spinInProgress) {
-      QuizMusic.start();
+    } else {
+      QuizMusic.unlock();
+      QuizMusic.sfxPop();
+      if (state.room?.state === "ANSWERING" && !state.spinInProgress) {
+        QuizMusic.start();
+      }
     }
   };
 
