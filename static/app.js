@@ -116,6 +116,13 @@
     $("auth-view").classList.toggle("hidden", view !== "auth");
     $("home-view").classList.toggle("hidden", view !== "home");
     $("room-view").classList.toggle("hidden", view !== "room");
+    const inRoom = view === "room";
+    $("hero-logo-wrap").classList.toggle("hidden", inRoom);
+    $("topbar-logo").classList.toggle("hidden", !inRoom);
+    if (!inRoom) {
+      document.body.classList.remove("mode-game");
+      document.body.classList.add("mode-lobby");
+    }
   }
 
   function renderUserBar() {
@@ -290,11 +297,7 @@
       timerWrap.innerHTML = `
         <div class="timer-header">
           <span class="timer-label">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="13" r="8"></circle>
-              <path d="M12 9v4l2 2"></path>
-              <path d="M9 2h6"></path>
-            </svg>
+            <img src="/static/assets/icon-timer.png" alt="" class="ui-icon ui-icon-sm" />
             Tempo restante
           </span>
           <span id="timer-seconds" class="timer-seconds">25s</span>
@@ -446,6 +449,12 @@
     const responder = playerById(r.responder_id);
     const spinner = playerById(r.spinner_id);
 
+    const activeMatch = r.state !== "LOBBY";
+    document.body.classList.toggle("mode-game", activeMatch);
+    document.body.classList.toggle("mode-lobby", !activeMatch);
+    stage.classList.toggle("stage-question", r.state === "ANSWERING" || r.state === "RESULT_CORRECT");
+    stage.classList.toggle("stage-dare", r.state === "DARE_INPUT" || r.state === "DARE_DISPLAY");
+
     if (r.state !== "ANSWERING") {
       stopAnimations();
     }
@@ -461,6 +470,7 @@
       stage.append(h, p);
       if (isHost) {
         const btn = document.createElement("button");
+        btn.className = "btn-arcade-accent";
         btn.textContent = "Sortear Ordem e Iniciar Partida";
         btn.disabled = r.players.length < 2;
         btn.onclick = () => sendWS({ action: "start" });
@@ -500,7 +510,12 @@
         b.className = "banner warn";
         b.textContent = "SUA VEZ DE GIRAR A ROLETA!";
         const btn = document.createElement("button");
-        btn.textContent = "Girar Roleta de Categorias";
+        btn.className = "btn-arcade-accent";
+        const ic = document.createElement("img");
+        ic.src = "/static/assets/icon-roulette.png";
+        ic.alt = "";
+        ic.className = "ui-icon ui-icon-sm";
+        btn.append(ic, document.createTextNode("Girar Roleta de Categorias"));
         btn.onclick = () => sendWS({ action: "spin" });
         stage.append(b, btn);
       } else {
@@ -582,11 +597,17 @@
 
       if (meId === r.spinner_id) {
         const h = document.createElement("h3");
-        h.textContent = `Escolha a prenda para ${responder?.username}:`;
+        h.className = "section-title";
+        const ic = document.createElement("img");
+        ic.src = "/static/assets/icon-dare.png";
+        ic.alt = "";
+        ic.className = "ui-icon";
+        h.append(ic, document.createTextNode(`Escolha a prenda para ${responder?.username}:`));
         const ta = document.createElement("textarea");
         ta.maxLength = 280;
         ta.placeholder = "Digite a prenda aqui (até 280 caracteres)...";
         const btn = document.createElement("button");
+        btn.className = "btn-arcade-primary";
         btn.textContent = "Enviar Prenda para Todos";
         btn.onclick = () => sendWS({ action: "dare", text: ta.value });
         stage.append(h, ta, btn);
@@ -601,6 +622,12 @@
 
     if (r.state === "DARE_DISPLAY") {
       stage.innerHTML = "";
+      const hero = document.createElement("div");
+      hero.className = "dare-hero";
+      const ic = document.createElement("img");
+      ic.src = "/static/assets/icon-dare.png";
+      ic.alt = "";
+      ic.className = "ui-icon ui-icon-lg";
       const h = document.createElement("h2");
       h.textContent = `PRENDA PARA ${responder?.username?.toUpperCase() || ""}`;
       const sub = document.createElement("p");
@@ -609,7 +636,8 @@
       const box = document.createElement("div");
       box.className = "dare-box";
       box.textContent = r.current_dare || "";
-      stage.append(h, sub, box);
+      hero.append(ic, h, sub, box);
+      stage.appendChild(hero);
 
       if (meId === r.spinner_id || isHost) {
         const btn = document.createElement("button");
@@ -629,7 +657,12 @@
     if (r.state === "FINISHED") {
       stage.innerHTML = "";
       const h = document.createElement("h2");
-      h.textContent = "Ranking Final";
+      h.className = "section-title";
+      const ic = document.createElement("img");
+      ic.src = "/static/assets/icon-trophy.png";
+      ic.alt = "";
+      ic.className = "ui-icon";
+      h.append(ic, document.createTextNode("Ranking Final"));
       stage.appendChild(h);
 
       r.placements.forEach((uid, idx) => {
@@ -647,6 +680,7 @@
 
       if (isHost) {
         const btn = document.createElement("button");
+        btn.className = "btn-arcade-accent";
         btn.style.marginTop = "14px";
         btn.textContent = "Jogar Novamente";
         btn.onclick = () => sendWS({ action: "restart" });
@@ -658,8 +692,7 @@
   // Sound toggle
   $("mute-btn").onclick = () => {
     state.muted = !state.muted;
-    $("icon-sound-on").classList.toggle("hidden", state.muted);
-    $("icon-sound-off").classList.toggle("hidden", !state.muted);
+    $("mute-btn").classList.toggle("is-muted", state.muted);
     if (state.muted) {
       QuizMusic.stop();
     } else if (state.room?.state === "ANSWERING" && !state.spinInProgress) {
