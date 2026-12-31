@@ -49,7 +49,7 @@
       const img = document.createElement("img");
       img.src = `/static/avatar/${part}-${cfg[part]}.png`;
       img.alt = "";
-      img.className = `funko-layer layer-${part}`;
+      img.className = `funko-layer layer-${part} layer-${part}-${cfg[part]}`;
       wrap.appendChild(img);
     });
     return wrap;

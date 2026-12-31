@@ -597,11 +597,36 @@ button.link-btn {
   pointer-events: none;
   user-select: none;
 }
-.funko-layer.layer-base   { z-index: 1; transform: scale(1.0); }
-.funko-layer.layer-outfit { z-index: 2; transform: translateY(9%) scale(0.95); }
-.funko-layer.layer-eyes   { z-index: 3; transform: translateY(-4%) scale(0.56); }
-.funko-layer.layer-mouth  { z-index: 4; transform: translateY(-8%) scale(0.76); }
-.funko-layer.layer-hair   { z-index: 5; transform: translateY(-6%) scale(1.03); }
+.funko-layer.layer-base   { z-index: 1; }
+.funko-layer.layer-base-3 { transform-origin: 50% 91.9%; transform: scale(1.145); }
+
+.funko-layer.layer-outfit   { z-index: 2; transform-origin: 50% 92%; }
+.funko-layer.layer-outfit-1 { transform: scale(0.80); }
+.funko-layer.layer-outfit-2 { transform: translateY(-4.5%) scale(0.82); }
+.funko-layer.layer-outfit-3 { transform: translateY(0.8%) scale(0.82); }
+.funko-layer.layer-outfit-4 { transform: scale(0.92); }
+.funko-layer.layer-outfit-5 { transform: scale(0.76); }
+
+.funko-layer.layer-eyes   { z-index: 3; }
+.funko-layer.layer-eyes-1 { transform: translateY(-8.8%) scale(0.50); }
+.funko-layer.layer-eyes-2 { transform: translateY(-7.4%) scale(0.50); }
+.funko-layer.layer-eyes-3 { transform: translateY(-8.5%) scale(0.58); }
+.funko-layer.layer-eyes-4 { transform: translateY(-12.9%) scale(0.60); }
+.funko-layer.layer-eyes-5 { transform: translateY(-12.3%) scale(0.64); }
+
+.funko-layer.layer-mouth   { z-index: 4; }
+.funko-layer.layer-mouth-1 { transform: translateY(-5.1%) scale(0.66); }
+.funko-layer.layer-mouth-2 { transform: translateY(-2.1%) scale(0.40); }
+.funko-layer.layer-mouth-3 { transform: translateY(-5.8%) scale(0.43); }
+.funko-layer.layer-mouth-4 { transform: translateY(-9.2%) scale(0.90); }
+.funko-layer.layer-mouth-5 { transform: translateY(-5.5%) scale(0.46); }
+
+.funko-layer.layer-hair   { z-index: 5; }
+.funko-layer.layer-hair-1 { transform: translateY(-4.5%) scale(1.12); }
+.funko-layer.layer-hair-2 { transform: translateY(-2%) scale(0.96); }
+.funko-layer.layer-hair-3 { transform: translateY(-6%) scale(0.94); }
+.funko-layer.layer-hair-4 { transform: translateY(-8%) scale(0.95); }
+.funko-layer.layer-hair-5 { transform: translateY(-11%) scale(0.96); }
 
 .avatar-builder {
   display: flex;
