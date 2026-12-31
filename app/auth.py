@@ -13,26 +13,36 @@ from app.db import get_conn
 
 COOKIE_NAME = "bf_session"
 SESSION_MAX_AGE = 60 * 60 * 24 * 30  # 30 days
-AVATAR_PARTS = ("base", "eyes", "mouth", "hair", "outfit")
+AVATAR_PART_LIMITS = {
+    "base": 5,
+    "eyes": 8,
+    "mouth": 8,
+    "hair": 10,
+    "outfit": 10,
+}
 MAX_AVATAR_EDITS = 1
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
 
 
-def normalize_avatar_config(raw: dict[str, Any] | None) -> dict[str, int]:
+def normalize_avatar_config(raw: dict[str, Any] | None) -> dict[str, Any]:
     if not raw:
-        return {k: 1 for k in AVATAR_PARTS}
+        return {"gender": "male", "base": 1, "eyes": 1, "mouth": 1, "hair": 1, "outfit": 1}
     if not isinstance(raw, dict):
         raise HTTPException(status_code=400, detail="Configuração de avatar inválida")
-    clean: dict[str, int] = {}
-    for part in AVATAR_PARTS:
+    clean: dict[str, Any] = {}
+    gender = str(raw.get("gender", "male")).strip().lower()
+    if gender not in ("male", "female"):
+        raise HTTPException(status_code=400, detail="Gênero de avatar inválido")
+    clean["gender"] = gender
+    for part, max_val in AVATAR_PART_LIMITS.items():
         val = raw.get(part, 1)
         try:
             num = int(val)
         except (TypeError, ValueError):
             raise HTTPException(status_code=400, detail=f"Opção inválida para {part}")
-        if num < 1 or num > 5:
-            raise HTTPException(status_code=400, detail=f"Opção para {part} deve estar entre 1 e 5")
+        if num < 1 or num > max_val:
+            raise HTTPException(status_code=400, detail=f"Opção para {part} deve estar entre 1 e {max_val}")
         clean[part] = num
     return clean
 

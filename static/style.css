@@ -606,6 +606,11 @@ button.link-btn {
 .funko-layer.layer-outfit-3 { transform: translateY(0.8%) scale(0.82); }
 .funko-layer.layer-outfit-4 { transform: scale(0.92); }
 .funko-layer.layer-outfit-5 { transform: scale(0.76); }
+.funko-layer.layer-outfit-6 { transform: scale(0.58); }
+.funko-layer.layer-outfit-7 { transform: scale(0.47); }
+.funko-layer.layer-outfit-8 { transform: scale(0.61); }
+.funko-layer.layer-outfit-9 { transform: scale(0.54); }
+.funko-layer.layer-outfit-10 { transform: translateX(2.5%) scale(0.70); }
 
 .funko-layer.layer-eyes   { z-index: 3; }
 .funko-layer.layer-eyes-1 { transform: translateY(-8.8%) scale(0.50); }
@@ -613,6 +618,9 @@ button.link-btn {
 .funko-layer.layer-eyes-3 { transform: translateY(-8.5%) scale(0.58); }
 .funko-layer.layer-eyes-4 { transform: translateY(-12.9%) scale(0.60); }
 .funko-layer.layer-eyes-5 { transform: translateY(-12.3%) scale(0.64); }
+.funko-layer.layer-eyes-6 { transform: translateY(-11.8%) scale(0.66); }
+.funko-layer.layer-eyes-7 { transform: translateY(-11.1%) scale(0.66); }
+.funko-layer.layer-eyes-8 { transform: translateY(-12.9%) scale(0.65); }
 
 .funko-layer.layer-mouth   { z-index: 4; }
 .funko-layer.layer-mouth-1 { transform: translateY(-5.1%) scale(0.66); }
@@ -620,6 +628,9 @@ button.link-btn {
 .funko-layer.layer-mouth-3 { transform: translateY(-5.8%) scale(0.43); }
 .funko-layer.layer-mouth-4 { transform: translateY(-9.2%) scale(0.90); }
 .funko-layer.layer-mouth-5 { transform: translateY(-5.5%) scale(0.46); }
+.funko-layer.layer-mouth-6 { transform: translateY(-2.3%) scale(0.38); }
+.funko-layer.layer-mouth-7 { transform: translateY(-2.3%) scale(0.40); }
+.funko-layer.layer-mouth-8 { transform: translateY(-1.7%) scale(0.52); }
 
 .funko-layer.layer-hair   { z-index: 5; }
 .funko-layer.layer-hair-1 { transform: translateY(-4.5%) scale(1.12); }
@@ -627,6 +638,37 @@ button.link-btn {
 .funko-layer.layer-hair-3 { transform: translateY(-6%) scale(0.94); }
 .funko-layer.layer-hair-4 { transform: translateY(-8%) scale(0.95); }
 .funko-layer.layer-hair-5 { transform: translateY(-11%) scale(0.96); }
+.funko-layer.layer-hair-6 { transform: translateY(-2%) scale(0.95); }
+.funko-layer.layer-hair-7 { transform: translate(-4%, -2%) scale(0.95); }
+.funko-layer.layer-hair-8 { transform: translateY(-8%) scale(0.95); }
+.funko-layer.layer-hair-9 { transform: translateY(-7%) scale(0.94); }
+.funko-layer.layer-hair-10 { transform: translateY(-5%) scale(0.97); }
+
+.gender-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: 100%;
+}
+.gender-btn {
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 0.94rem;
+  border: 2px solid transparent;
+}
+.gender-btn.active.male {
+  background: rgba(56, 189, 248, 0.2);
+  border-color: var(--primary);
+  color: #e0f2fe;
+}
+.gender-btn.active.female {
+  background: rgba(236, 72, 153, 0.22);
+  border-color: #ec4899;
+  color: #fce7f3;
+}
 
 .avatar-builder {
   display: flex;

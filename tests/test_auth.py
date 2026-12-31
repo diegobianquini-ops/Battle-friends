@@ -90,13 +90,13 @@ def test_register_login_me_and_duplicate_conflict():
     assert login.json()["username"] == username
     assert login.json()["avatar_edits_remaining"] == 1
 
-    # Avatar update allowed exactly once
-    bad_av = client.put("/api/auth/avatar", json={"avatar_config": {"base": 9, "eyes": 1, "mouth": 1, "hair": 1, "outfit": 1}})
+    # Avatar update allowed exactly once (supports feminine piece ranges up to 8/10)
+    bad_av = client.put("/api/auth/avatar", json={"avatar_config": {"gender": "female", "base": 1, "eyes": 9, "mouth": 6, "hair": 6, "outfit": 6}})
     assert bad_av.status_code == 400
 
-    ok_av = client.put("/api/auth/avatar", json={"avatar_config": {"base": 3, "eyes": 4, "mouth": 2, "hair": 5, "outfit": 4}})
+    ok_av = client.put("/api/auth/avatar", json={"avatar_config": {"gender": "female", "base": 3, "eyes": 8, "mouth": 7, "hair": 10, "outfit": 9}})
     assert ok_av.status_code == 200
-    assert ok_av.json()["avatar_config"] == {"base": 3, "eyes": 4, "mouth": 2, "hair": 5, "outfit": 4}
+    assert ok_av.json()["avatar_config"] == {"gender": "female", "base": 3, "eyes": 8, "mouth": 7, "hair": 10, "outfit": 9}
     assert ok_av.json()["avatar_edits_remaining"] == 0
 
     # Second avatar update rejected with 403

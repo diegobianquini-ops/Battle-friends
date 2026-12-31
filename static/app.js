@@ -18,8 +18,8 @@
     lastStateKey: "",
     lastTickSec: -1,
     lastReactAt: 0,
-    regAvatar: { base: 1, eyes: 1, mouth: 1, hair: 1, outfit: 1 },
-    editAvatar: { base: 1, eyes: 1, mouth: 1, hair: 1, outfit: 1 },
+    regAvatar: { gender: "male", base: 1, eyes: 1, mouth: 1, hair: 1, outfit: 1 },
+    editAvatar: { gender: "male", base: 1, eyes: 1, mouth: 1, hair: 1, outfit: 1 },
   };
 
   const AVATAR_TABS = [
@@ -30,14 +30,38 @@
     ["outfit", "Roupa"],
   ];
 
+  const AVATAR_POOLS = {
+    male: {
+      base: [1, 2, 3, 4, 5],
+      eyes: [1, 2, 3, 4, 5],
+      mouth: [1, 2, 3, 4, 5],
+      hair: [1, 2, 3, 4, 5],
+      outfit: [1, 2, 3, 4, 5],
+    },
+    female: {
+      base: [1, 2, 3, 4, 5],
+      eyes: [6, 7, 8],
+      mouth: [6, 7, 8],
+      hair: [6, 7, 8, 9, 10],
+      outfit: [6, 7, 8, 9, 10],
+    },
+  };
+
+  const GENDER_ICONS = {
+    male: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="14" r="5"></circle><path d="M19 5l-5.4 5.4"></path><path d="M15 5h4v4"></path></svg>`,
+    female: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"></circle><path d="M12 14v7"></path><path d="M9 18h6"></path></svg>`,
+  };
+
   function normalizeAvatar(cfg) {
     const c = cfg && typeof cfg === "object" ? cfg : {};
+    const gender = c.gender === "female" ? "female" : "male";
     return {
+      gender,
       base: Math.min(5, Math.max(1, Number(c.base) || 1)),
-      eyes: Math.min(5, Math.max(1, Number(c.eyes) || 1)),
-      mouth: Math.min(5, Math.max(1, Number(c.mouth) || 1)),
-      hair: Math.min(5, Math.max(1, Number(c.hair) || 1)),
-      outfit: Math.min(5, Math.max(1, Number(c.outfit) || 1)),
+      eyes: Math.min(8, Math.max(1, Number(c.eyes) || (gender === "female" ? 6 : 1))),
+      mouth: Math.min(8, Math.max(1, Number(c.mouth) || (gender === "female" ? 6 : 1))),
+      hair: Math.min(10, Math.max(1, Number(c.hair) || (gender === "female" ? 6 : 1))),
+      outfit: Math.min(10, Math.max(1, Number(c.outfit) || (gender === "female" ? 6 : 1))),
     };
   }
 
@@ -57,22 +81,54 @@
 
   function mountAvatarBuilder(container, cfgObj, { readOnly = false } = {}) {
     let activeTab = "base";
+    if (!cfgObj.gender) cfgObj.gender = "male";
+
+    function switchGender(g) {
+      cfgObj.gender = g;
+      const pool = AVATAR_POOLS[g];
+      ["eyes", "mouth", "hair", "outfit"].forEach((part) => {
+        if (!pool[part].includes(cfgObj[part])) {
+          cfgObj[part] = pool[part][0];
+        }
+      });
+      render();
+    }
 
     function render() {
       container.innerHTML = "";
       const box = document.createElement("div");
       box.className = "avatar-builder";
 
+      if (!readOnly) {
+        const gRow = document.createElement("div");
+        gRow.className = "gender-toggle";
+        [
+          ["male", "Masculino"],
+          ["female", "Feminino"],
+        ].forEach(([g, label]) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = `gender-btn ${g}` + (cfgObj.gender === g ? " active" : "");
+          btn.innerHTML = `${GENDER_ICONS[g]} <span>${label}</span>`;
+          btn.onclick = () => switchGender(g);
+          gRow.appendChild(btn);
+        });
+        box.appendChild(gRow);
+      }
+
       box.appendChild(makeFunkoAvatarEl(cfgObj, "funko-lg"));
 
       if (!readOnly) {
+        const pool = AVATAR_POOLS[cfgObj.gender || "male"];
+
         const randBtn = document.createElement("button");
         randBtn.type = "button";
         randBtn.className = "secondary sm";
         randBtn.textContent = "Sortear Avatar Aleatório";
         randBtn.onclick = () => {
           ["base", "eyes", "mouth", "hair", "outfit"].forEach((k) => {
-            cfgObj[k] = 1 + Math.floor(Math.random() * 5);
+            const arr = pool[k];
+            cfgObj[k] = arr[Math.floor(Math.random() * arr.length)];
           });
           render();
         };
@@ -93,22 +149,24 @@
         });
         box.appendChild(tabs);
 
+        const options = pool[activeTab];
         const grid = document.createElement("div");
         grid.className = "avatar-grid";
-        for (let i = 1; i <= 5; i++) {
+        grid.style.gridTemplateColumns = `repeat(${options.length}, 1fr)`;
+        options.forEach((idNum) => {
           const opt = document.createElement("button");
           opt.type = "button";
-          opt.className = "avatar-opt" + (cfgObj[activeTab] === i ? " selected" : "");
+          opt.className = "avatar-opt" + (cfgObj[activeTab] === idNum ? " selected" : "");
           const img = document.createElement("img");
-          img.src = `/static/avatar/${activeTab}-${i}.png`;
-          img.alt = `${activeTab} ${i}`;
+          img.src = `/static/avatar/${activeTab}-${idNum}.png`;
+          img.alt = `${activeTab} ${idNum}`;
           opt.appendChild(img);
           opt.onclick = () => {
-            cfgObj[activeTab] = i;
+            cfgObj[activeTab] = idNum;
             render();
           };
           grid.appendChild(opt);
-        }
+        });
         box.appendChild(grid);
       }
 
