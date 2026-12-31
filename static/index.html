@@ -28,6 +28,17 @@
       </div>
     </header>
 
+    <div id="room-topbar" class="room-topbar hidden">
+      <div class="room-topbar-meta tabular">
+        <span id="room-code-display" class="room-code-sm"></span>
+        <span class="muted">• Meta <strong id="room-target">5</strong> • <strong id="room-max-players">12</strong> jog.</span>
+      </div>
+      <div class="room-topbar-actions">
+        <button id="copy-link-btn" type="button" class="secondary sm">Copiar link</button>
+        <button id="leave-room-btn" type="button" class="secondary sm">Sair sala</button>
+      </div>
+    </div>
+
     <div id="hero-logo-wrap" class="hero-logo-wrap">
       <img src="/static/assets/logo.png" alt="Battle Friends" class="hero-logo" />
     </div>
@@ -109,22 +120,6 @@
 
     <!-- ROOM SCREEN -->
     <section id="room-view" class="hidden">
-      <div class="card">
-        <div class="row" style="justify-content:space-between;">
-          <div>
-            <span class="muted">Código da Sala</span>
-            <div id="room-code-display" class="room-code"></div>
-          </div>
-          <div style="text-align:right; flex:0;">
-            <button id="copy-link-btn" type="button" class="secondary sm">Copiar link</button>
-            <button id="leave-room-btn" type="button" class="secondary sm" style="margin-top:6px;">Sair</button>
-          </div>
-        </div>
-        <p class="muted tabular" style="margin-top:8px; margin-bottom:0;">
-          Meta: <strong id="room-target">5</strong> pontos • Limite: <strong id="room-max-players">12</strong> jogadores
-        </p>
-      </div>
-
       <div id="stage-card" class="card" aria-live="polite"></div>
 
       <div id="reaction-bar" class="reaction-bar hidden" aria-label="Reações rápidas">

@@ -138,8 +138,42 @@ p { margin: 0 0 12px; }
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin-bottom: 14px;
+  margin-bottom: 10px;
   padding: 4px 0;
+}
+
+.room-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: rgba(21, 31, 54, 0.92);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+}
+
+.room-topbar-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+}
+
+.room-code-sm {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+
+.room-topbar-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .brand {
@@ -396,19 +430,57 @@ button.link-btn {
 .timer-fill.warn { background: var(--accent); }
 .timer-fill.urgent { background: var(--danger); }
 
-/* Roulette Wheel with golden rim matching icon-roulette.png */
+/* Roulette Wheel with duel avatars on both sides */
 .wheel-stage {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 10px 0 18px;
+  margin: 8px 0 16px;
+}
+.wheel-duel-row {
+  display: grid;
+  grid-template-columns: minmax(68px, 86px) auto minmax(68px, 86px);
+  align-items: center;
+  justify-items: center;
+  gap: 8px;
+  width: 100%;
+}
+.duel-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  max-width: 86px;
+}
+.duel-name {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink);
+  max-width: 84px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.duel-role {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.2);
+  color: #bae6fd;
+}
+.duel-role.spinner {
+  background: rgba(245, 158, 11, 0.24);
+  color: #fde68a;
 }
 .wheel-container {
   position: relative;
-  width: 274px;
-  height: 274px;
-  margin-top: 12px;
-  padding: 9px;
+  width: clamp(174px, 47vw, 232px);
+  height: clamp(174px, 47vw, 232px);
+  margin-top: 10px;
+  padding: 7px;
   border-radius: 50%;
   background: linear-gradient(145deg, #fde047, #d97706 55%, #92400e);
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.6);

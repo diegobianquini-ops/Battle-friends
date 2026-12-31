@@ -390,6 +390,7 @@
     $("room-view").classList.toggle("hidden", view !== "room");
     $("settings-view").classList.toggle("hidden", view !== "settings");
     const inRoom = view === "room";
+    $("room-topbar").classList.toggle("hidden", !inRoom);
     $("hero-logo-wrap").classList.toggle("hidden", inRoom || view === "settings");
     $("topbar-logo").classList.toggle("hidden", !inRoom && view !== "settings");
     if (!inRoom) {
@@ -528,23 +529,46 @@
     return svg;
   }
 
-  function makeWheelStage(categories) {
+  function makeDuelSide(player, roleText, isSpinner = false) {
+    const col = document.createElement("div");
+    col.className = "duel-side";
+    col.appendChild(makeFunkoAvatarEl(player?.avatar_config, "funko-md"));
+    const nm = document.createElement("div");
+    nm.className = "duel-name";
+    nm.textContent = player?.username || "-";
+    const tag = document.createElement("span");
+    tag.className = "duel-role" + (isSpinner ? " spinner" : "");
+    tag.textContent = roleText;
+    col.append(nm, tag);
+    return col;
+  }
+
+  function makeWheelStage(categories, responder, spinner) {
     const wrap = document.createElement("div");
     wrap.className = "wheel-stage";
+
+    const duelRow = document.createElement("div");
+    duelRow.className = "wheel-duel-row";
 
     const container = document.createElement("div");
     container.className = "wheel-container";
 
     const pointer = document.createElement("div");
     pointer.className = "wheel-pointer";
-    pointer.innerHTML = `<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><polygon points="14,26 2,4 26,4" fill="#f8fafc" stroke="#0c1222" stroke-width="2"/></svg>`;
+    pointer.innerHTML = `<svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><polygon points="14,26 2,4 26,4" fill="#f8fafc" stroke="#0c1222" stroke-width="2"/></svg>`;
 
     const svg = buildWheelSVG(categories);
     container.append(pointer, svg);
 
+    duelRow.append(
+      makeDuelSide(responder, "Responde", false),
+      container,
+      makeDuelSide(spinner, "Gira", true),
+    );
+
     const resLabel = document.createElement("div");
     resLabel.className = "wheel-result";
-    wrap.append(container, resLabel);
+    wrap.append(duelRow, resLabel);
     return { wrap, svg, resLabel };
   }
 
@@ -871,7 +895,7 @@
       info.textContent = `Responde: ${responder?.username || "-"} • Gira a roleta: ${spinner?.username || "-"}`;
       stage.append(title, info);
 
-      const { wrap } = makeWheelStage(r.categories || []);
+      const { wrap } = makeWheelStage(r.categories || [], responder, spinner);
       stage.appendChild(wrap);
 
       if (meId === r.spinner_id) {
@@ -914,7 +938,7 @@
         stage.appendChild(h);
 
         const cats = r.categories || [];
-        const { wrap, svg, resLabel } = makeWheelStage(cats);
+        const { wrap, svg, resLabel } = makeWheelStage(cats, responder, spinner);
         stage.appendChild(wrap);
 
         const idx = Math.max(0, cats.findIndex((c) => c.id === r.current_category?.id));
