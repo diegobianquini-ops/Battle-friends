@@ -560,12 +560,9 @@
     return col;
   }
 
-  function makeWheelStage(categories, responder, spinner) {
+  function makeWheelStage(categories, responder, spinner, soloMode = false) {
     const wrap = document.createElement("div");
     wrap.className = "wheel-stage";
-
-    const duelRow = document.createElement("div");
-    duelRow.className = "wheel-duel-row";
 
     const container = document.createElement("div");
     container.className = "wheel-container";
@@ -577,15 +574,22 @@
     const svg = buildWheelSVG(categories);
     container.append(pointer, svg);
 
-    duelRow.append(
-      makeDuelSide(responder, "Responde", false),
-      container,
-      makeDuelSide(spinner, "Gira", true),
-    );
+    if (soloMode) {
+      wrap.appendChild(container);
+    } else {
+      const duelRow = document.createElement("div");
+      duelRow.className = "wheel-duel-row";
+      duelRow.append(
+        makeDuelSide(responder, "Responde", false),
+        container,
+        makeDuelSide(spinner, "Gira", true),
+      );
+      wrap.appendChild(duelRow);
+    }
 
     const resLabel = document.createElement("div");
     resLabel.className = "wheel-result";
-    wrap.append(duelRow, resLabel);
+    wrap.appendChild(resLabel);
     return { wrap, svg, resLabel };
   }
 
@@ -610,46 +614,49 @@
     stage.appendChild(meta);
 
     if (r.state === "ANSWERING") {
-      const timerWrap = document.createElement("div");
-      timerWrap.className = "timer-wrap";
-      timerWrap.innerHTML = `
-        <div class="timer-header">
-          <span class="timer-label">
-            <img src="/static/assets/icon-timer.png" alt="" class="ui-icon ui-icon-sm" />
-            Tempo restante
-          </span>
-          <span id="timer-seconds" class="timer-seconds">25s</span>
-        </div>
-        <div class="timer-track"><div id="timer-fill" class="timer-fill"></div></div>
-      `;
-      stage.appendChild(timerWrap);
+      if ((r.question_duration || 0) > 0 && r.question_deadline_ts) {
+        const durationSec = r.question_duration;
+        const timerWrap = document.createElement("div");
+        timerWrap.className = "timer-wrap";
+        timerWrap.innerHTML = `
+          <div class="timer-header">
+            <span class="timer-label">
+              <img src="/static/assets/icon-timer.png" alt="" class="ui-icon ui-icon-sm" />
+              Tempo restante
+            </span>
+            <span id="timer-seconds" class="timer-seconds">${durationSec}s</span>
+          </div>
+          <div class="timer-track"><div id="timer-fill" class="timer-fill"></div></div>
+        `;
+        stage.appendChild(timerWrap);
 
-      const durationMs = (r.question_duration || 25) * 1000;
-      const deadlineMs = (r.question_deadline_ts || (Date.now() / 1000 + 25)) * 1000;
+        const durationMs = durationSec * 1000;
+        const deadlineMs = r.question_deadline_ts * 1000;
 
-      const tick = () => {
-        const nowServer = Date.now() + state.clockOffsetMs;
-        const remaining = Math.max(0, Math.min(durationMs, deadlineMs - nowServer));
-        const pct = remaining / durationMs;
-        const sec = Math.ceil(remaining / 1000);
-        const fill = $("timer-fill");
-        const secEl = $("timer-seconds");
-        if (!fill || !secEl) return;
-        fill.style.transform = `scaleX(${pct.toFixed(4)})`;
-        secEl.textContent = `${sec}s`;
-        fill.classList.toggle("warn", sec <= 12 && sec > 7);
-        fill.classList.toggle("urgent", sec <= 7);
-        if (sec <= 5 && sec >= 1 && sec !== state.lastTickSec) {
-          state.lastTickSec = sec;
-          QuizMusic.sfxTick();
-        }
-        if (remaining > 0 && state.room?.state === "ANSWERING") {
-          state.timerRaf = requestAnimationFrame(tick);
-        }
-      };
-      state.lastTickSec = -1;
-      if (state.timerRaf) cancelAnimationFrame(state.timerRaf);
-      state.timerRaf = requestAnimationFrame(tick);
+        const tick = () => {
+          const nowServer = Date.now() + state.clockOffsetMs;
+          const remaining = Math.max(0, Math.min(durationMs, deadlineMs - nowServer));
+          const pct = remaining / durationMs;
+          const sec = Math.ceil(remaining / 1000);
+          const fill = $("timer-fill");
+          const secEl = $("timer-seconds");
+          if (!fill || !secEl) return;
+          fill.style.transform = `scaleX(${pct.toFixed(4)})`;
+          secEl.textContent = `${sec}s`;
+          fill.classList.toggle("warn", sec <= 12 && sec > 7);
+          fill.classList.toggle("urgent", sec <= 7);
+          if (sec <= 5 && sec >= 1 && sec !== state.lastTickSec) {
+            state.lastTickSec = sec;
+            QuizMusic.sfxTick();
+          }
+          if (remaining > 0 && state.room?.state === "ANSWERING") {
+            state.timerRaf = requestAnimationFrame(tick);
+          }
+        };
+        state.lastTickSec = -1;
+        if (state.timerRaf) cancelAnimationFrame(state.timerRaf);
+        state.timerRaf = requestAnimationFrame(tick);
+      }
       QuizMusic.start();
     } else {
       QuizMusic.stop();
@@ -660,6 +667,9 @@
       banner.className = "banner success";
       const streakTxt = (responder?.streak || 0) >= 2 ? ` • Em chamas (${responder.streak}x)!` : "";
       banner.textContent = `${responder?.username} ACERTOU! (+1 ponto)${streakTxt}`;
+    } else if (r.solo_mode) {
+      banner.className = "banner warn";
+      banner.textContent = "MODO SOLO — Escolha a alternativa correta:";
     } else if (r.local_mode) {
       banner.className = "banner warn";
       banner.textContent = `Passe o celular para ${responder?.username} responder!`;
@@ -878,16 +888,18 @@
       state.animatedRound = 0;
       stage.innerHTML = "";
       const h = document.createElement("h2");
-      h.textContent = "Aguardando jogadores...";
+      h.textContent = r.solo_mode ? "Modo Solo pronto!" : "Aguardando jogadores...";
       const p = document.createElement("p");
       p.className = "muted";
-      p.textContent = `Compartilhe o código ou link da sala. Mínimo 2 e máximo ${r.max_players || 12} jogadores.`;
+      p.textContent = r.solo_mode
+        ? `Meta de ${r.target_score} pontos • ${r.question_duration ? `${r.question_duration}s por pergunta` : "Sem tempo"}.`
+        : `Compartilhe o código ou link da sala. Mínimo 2 e máximo ${r.max_players || 12} jogadores.`;
       stage.append(h, p);
       if (isHost) {
         const btn = document.createElement("button");
         btn.className = "btn-arcade-accent";
-        btn.textContent = "Sortear Ordem e Iniciar Partida";
-        btn.disabled = r.players.length < 2;
+        btn.textContent = r.solo_mode ? "Iniciar Partida Solo" : "Sortear Ordem e Iniciar Partida";
+        btn.disabled = !r.solo_mode && r.players.length < 2;
         btn.onclick = () => sendWS({ action: "start" });
         stage.appendChild(btn);
       } else {
@@ -914,19 +926,23 @@
       title.textContent = `Rodada ${r.round_number}`;
       const info = document.createElement("p");
       info.className = "muted";
-      info.textContent = `Responde: ${responder?.username || "-"} • Gira a roleta: ${spinner?.username || "-"}`;
+      info.textContent = r.solo_mode
+        ? `Modo Solo • Jogador: ${responder?.username || "-"}`
+        : `Responde: ${responder?.username || "-"} • Gira a roleta: ${spinner?.username || "-"}`;
       stage.append(title, info);
 
-      const { wrap } = makeWheelStage(r.categories || [], responder, spinner);
+      const { wrap } = makeWheelStage(r.categories || [], responder, spinner, Boolean(r.solo_mode));
       stage.appendChild(wrap);
 
       const canSpin = meId === r.spinner_id || (r.local_mode && isHost);
       if (canSpin) {
         const b = document.createElement("div");
         b.className = "banner warn";
-        b.textContent = r.local_mode
-          ? `Passe o celular para ${spinner?.username} girar a roleta!`
-          : "SUA VEZ DE GIRAR A ROLETA!";
+        b.textContent = r.solo_mode
+          ? "SUA VEZ DE GIRAR A ROLETA!"
+          : r.local_mode
+            ? `Passe o celular para ${spinner?.username} girar a roleta!`
+            : "SUA VEZ DE GIRAR A ROLETA!";
         const btn = document.createElement("button");
         btn.className = "btn-arcade-accent";
         const ic = document.createElement("img");
@@ -952,7 +968,7 @@
         state.animatedRound !== r.round_number &&
         (r.categories || []).length > 1 &&
         (r.spin_duration || 0) > 0 &&
-        remainingTotalSec > (r.question_duration || 25) - 0.5;
+        (!r.question_deadline_ts || remainingTotalSec > (r.question_duration || 25) - 0.5);
 
       if (shouldSpin) {
         state.animatedRound = r.round_number;
@@ -964,7 +980,7 @@
         stage.appendChild(h);
 
         const cats = r.categories || [];
-        const { wrap, svg, resLabel } = makeWheelStage(cats, responder, spinner);
+        const { wrap, svg, resLabel } = makeWheelStage(cats, responder, spinner, Boolean(r.solo_mode));
         stage.appendChild(wrap);
 
         const idx = Math.max(0, cats.findIndex((c) => c.id === r.current_category?.id));
@@ -1066,6 +1082,15 @@
           : `${responder?.username} ERROU! Gabarito: ${q.correct_option}`;
         stage.appendChild(errB);
       }
+      if (r.solo_mode) {
+        const btn = document.createElement("button");
+        btn.className = "success";
+        btn.textContent = "Próxima Pergunta";
+        btn.onclick = () => sendWS({ action: "confirm_dare" });
+        stage.appendChild(btn);
+        return;
+      }
+
       const hero = document.createElement("div");
       hero.className = "dare-hero";
       const ic = document.createElement("img");
@@ -1274,9 +1299,7 @@
     rm.type = "button";
     rm.className = "danger sm";
     rm.textContent = "X";
-    rm.onclick = () => {
-      if (list.children.length > 1) row.remove();
-    };
+    rm.onclick = () => row.remove();
     row.append(inp, rm);
     list.appendChild(row);
   }
@@ -1318,8 +1341,10 @@
     $("mode-online-btn").classList.remove("active");
     $("max-players-wrap").classList.add("hidden");
     $("local-players-wrap").classList.remove("hidden");
-    $("local-host-row").textContent = `1º jogador: ${state.user?.username || "Você"} (com seu Avatar Funko POP)`;
-    if ($("local-players-list").children.length === 0) addLocalPlayerInput();
+    $("local-host-row").textContent = `1º jogador: ${state.user?.username || "Você"} (Avatar Funko POP) — deixe sem outros nomes para jogar Solo.`;
+  };
+  $("no-timer-btn").onclick = () => {
+    $("local-timer").value = "0";
   };
   $("add-local-player-btn").onclick = () => addLocalPlayerInput();
 
@@ -1352,9 +1377,8 @@
             .map((i) => i.value.trim())
             .filter(Boolean)
         : [];
-      if (state.createLocalMode && localPlayers.length < 1) {
-        return showToast("Informe o nome de pelo menos mais 1 jogador");
-      }
+      const rawTimer = parseInt($("local-timer").value, 10);
+      const questionTime = state.createLocalMode ? (Number.isNaN(rawTimer) ? 25 : rawTimer) : 25;
       const res = await api("/api/rooms", {
         method: "POST",
         body: JSON.stringify({
@@ -1364,6 +1388,7 @@
           category_ids: categoryIds,
           local_mode: state.createLocalMode,
           local_players: localPlayers,
+          question_time: questionTime,
         }),
       });
       connectRoom(res.code);

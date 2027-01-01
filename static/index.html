@@ -124,7 +124,12 @@
         </div>
 
         <div id="local-players-wrap" class="hidden" style="margin-bottom:12px;">
-          <label>Jogadores nesta tela (2 a 12)</label>
+          <label for="local-timer">Tempo por pergunta (seg — 0 = sem tempo)</label>
+          <div class="row" style="margin-bottom:12px;">
+            <input id="local-timer" type="number" min="0" max="120" value="25" style="margin-bottom:0;" />
+            <button id="no-timer-btn" type="button" class="secondary sm" style="flex:0 0 auto;">Sem tempo</button>
+          </div>
+          <label>Jogadores nesta tela (1 = Modo Solo, ou até 12)</label>
           <div id="local-host-row" class="muted" style="margin-bottom:8px;"></div>
           <div id="local-players-list"></div>
           <button id="add-local-player-btn" type="button" class="secondary sm" style="margin-top:4px;">+ Adicionar jogador</button>

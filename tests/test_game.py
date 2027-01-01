@@ -359,3 +359,44 @@ def test_challenge_room_and_local_pass_and_play_mode():
     # Confirming spoken dare advances to next turn
     room.confirm_dare(1)
     assert room.state == "SPINNING_CATEGORY"
+
+
+def test_solo_mode_and_custom_or_no_timer():
+    mgr = RoomManager()
+    # Invalid timer rejected
+    with pytest.raises(GameError):
+        mgr.create_room(_user(1, "Diego"), target_score=3, local_mode=True, local_player_names=[], question_time=3)
+
+    # Solo mode (0 extra players) with question_time=0 (no timer)
+    room = mgr.create_room(_user(1, "Diego"), target_score=2, local_mode=True, local_player_names=[], question_time=0)
+    assert room.solo_mode is True
+    assert len(room.players) == 1
+    assert room.snapshot()["question_duration"] == 0
+
+    rng = random.Random(11)
+    room.start_match(actor_id=1, rng=rng)
+    room.begin_turn()
+    assert room.state == "SPINNING_CATEGORY"
+    assert room.responder_id == 1 and room.spinner_id == 1
+
+    # Spin -> no deadline when question_time=0
+    q1 = room.spin_category(1, CATEGORIES, _make_picker(QUESTIONS), rng=rng)
+    assert room.snapshot()["question_deadline_ts"] is None
+
+    # Wrong answer in solo mode does not end game
+    wrong = "B" if q1["correct_option"] != "B" else "A"
+    room.submit_answer(1, wrong)
+    assert room.state == "DARE_DISPLAY"
+    room.confirm_dare(1)
+    assert room.state == "SPINNING_CATEGORY"
+
+    # Two correct answers finish solo mode
+    q2 = room.spin_category(1, CATEGORIES, _make_picker(QUESTIONS), rng=rng)
+    room.submit_answer(1, q2["correct_option"])
+    assert room.state == "RESULT_CORRECT"
+    room.advance_after_correct(1)
+
+    q3 = room.spin_category(1, CATEGORIES, _make_picker(QUESTIONS), rng=rng)
+    room.submit_answer(1, q3["correct_option"])
+    assert room.state == "FINISHED"
+    assert room.snapshot()["placements"] == [1]

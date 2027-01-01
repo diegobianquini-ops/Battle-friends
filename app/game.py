@@ -52,17 +52,21 @@ class Room:
         category_ids: list[int] | None = None,
         local_mode: bool = False,
         local_player_names: list[str] | None = None,
+        question_time: int = QUESTION_TIME_SECONDS,
     ):
         if target_score < MIN_TARGET or target_score > MAX_TARGET:
             raise GameError(f"Pontuação-alvo deve estar entre {MIN_TARGET} e {MAX_TARGET}")
         if max_players < MIN_PLAYERS or max_players > MAX_PLAYERS:
             raise GameError(f"Quantidade de jogadores deve estar entre {MIN_PLAYERS} e {MAX_PLAYERS}")
+        if question_time != 0 and (question_time < 5 or question_time > 120):
+            raise GameError("Tempo por pergunta deve ser 0 (sem tempo) ou entre 5 e 120 segundos")
         self.code = code
         self.target_score = target_score
         self.max_players = max_players
         self.host_id: int = host_user["id"]
         self.category_ids: list[int] = [int(cid) for cid in (category_ids or [])]
         self.local_mode: bool = bool(local_mode)
+        self.question_time: int = int(question_time)
         self.state: str = "LOBBY"
         self.players: list[Player] = [
             Player(
@@ -74,8 +78,6 @@ class Room:
         ]
         if self.local_mode:
             extras = [n.strip() for n in (local_player_names or []) if n and n.strip()]
-            if len(extras) < 1:
-                raise GameError("Adicione pelo menos mais 1 jogador para o modo 1 Celular")
             if 1 + len(extras) > MAX_PLAYERS:
                 raise GameError(f"Máximo de {MAX_PLAYERS} jogadores por sala")
             for idx, name in enumerate(extras, start=1):
@@ -89,6 +91,7 @@ class Room:
                     )
                 )
             self.max_players = len(self.players)
+        self.solo_mode: bool = self.local_mode and len(self.players) == 1
         self.placements: list[int] = []
         self.used_question_ids: set[int] = set()
         self.responder_id: int | None = None
@@ -128,8 +131,11 @@ class Room:
 
     def _setup_turn_for(self, responder: Player) -> None:
         self.responder_id = responder.id
-        spinner = self._next_eligible_after(responder.id)
-        self.spinner_id = spinner.id if spinner and spinner.id != responder.id else None
+        if self.solo_mode:
+            self.spinner_id = responder.id
+        else:
+            spinner = self._next_eligible_after(responder.id)
+            self.spinner_id = spinner.id if spinner and spinner.id != responder.id else None
         self.current_category = None
         self.current_question = None
         self.last_selected_option = None
@@ -143,6 +149,13 @@ class Room:
 
     def _check_finish(self) -> bool:
         remaining = self._eligible_players()
+        if self.solo_mode:
+            if len(remaining) == 0:
+                self.responder_id = None
+                self.spinner_id = None
+                self.state = "FINISHED"
+                return True
+            return False
         if len(remaining) <= 1:
             for p in remaining:
                 p.finished = True
@@ -199,8 +212,9 @@ class Room:
             raise GameError("Apenas o criador da sala pode iniciar a partida")
         if self.state != "LOBBY":
             raise GameError("A partida já foi iniciada")
-        if len(self.players) < MIN_PLAYERS:
-            raise GameError(f"É necessário pelo menos {MIN_PLAYERS} jogadores")
+        min_players = 1 if self.local_mode else MIN_PLAYERS
+        if len(self.players) < min_players:
+            raise GameError(f"É necessário pelo menos {min_players} jogadores")
 
         r = rng or random
         r.shuffle(self.players)
@@ -258,7 +272,9 @@ class Room:
         self.eliminated_options = []
         self.audience_bets = {}
         spin_delay = 0.0 if len(pool) <= 1 else SPIN_ANIMATION_SECONDS
-        self.question_deadline_ts = time.time() + spin_delay + QUESTION_TIME_SECONDS
+        self.question_deadline_ts = (
+            time.time() + spin_delay + self.question_time if self.question_time > 0 else None
+        )
         self.state = "ANSWERING"
         return self.current_question
 
@@ -456,6 +472,7 @@ class Room:
             "target_score": self.target_score,
             "max_players": self.max_players,
             "local_mode": self.local_mode,
+            "solo_mode": self.solo_mode,
             "challenge_mode": bool(self.category_ids),
             "round_number": self.round_number,
             "responder_id": self.responder_id,
@@ -467,7 +484,7 @@ class Room:
             "eliminated_options": list(self.eliminated_options),
             "audience_bets": {str(uid): ch for uid, ch in self.audience_bets.items()},
             "timed_out": self.timed_out,
-            "question_duration": QUESTION_TIME_SECONDS,
+            "question_duration": self.question_time,
             "spin_duration": 0.0 if len(self.categories) <= 1 else SPIN_ANIMATION_SECONDS,
             "question_deadline_ts": self.question_deadline_ts,
             "server_now": time.time(),
@@ -510,6 +527,7 @@ class RoomManager:
         category_ids: list[int] | None = None,
         local_mode: bool = False,
         local_player_names: list[str] | None = None,
+        question_time: int = QUESTION_TIME_SECONDS,
     ) -> Room:
         code = self._new_code()
         room = Room(
@@ -520,6 +538,7 @@ class RoomManager:
             category_ids=category_ids,
             local_mode=local_mode,
             local_player_names=local_player_names,
+            question_time=question_time,
         )
         self._rooms[code] = room
         return room

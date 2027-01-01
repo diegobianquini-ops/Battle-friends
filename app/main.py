@@ -56,6 +56,7 @@ class CreateRoomPayload(BaseModel):
     category_ids: list[int] = []
     local_mode: bool = False
     local_players: list[str] = []
+    question_time: int = QUESTION_TIME_SECONDS
 
 
 @app.get("/api/categories")
@@ -73,6 +74,7 @@ def create_room(payload: CreateRoomPayload, user: dict[str, Any] = Depends(get_c
         if not chosen_ids:
             raise HTTPException(status_code=400, detail="Escolha pelo menos 1 categoria para a Sala Desafio")
     try:
+        q_time = payload.question_time if payload.local_mode else QUESTION_TIME_SECONDS
         room = rooms.create_room(
             host_user=user,
             target_score=payload.target_score,
@@ -80,6 +82,7 @@ def create_room(payload: CreateRoomPayload, user: dict[str, Any] = Depends(get_c
             category_ids=chosen_ids,
             local_mode=payload.local_mode,
             local_player_names=payload.local_players,
+            question_time=q_time,
         )
         room.categories = [c for c in all_cats if not chosen_ids or c["id"] in chosen_ids]
     except GameError as exc:
@@ -173,8 +176,11 @@ async def room_ws(websocket: WebSocket, code: str) -> None:
                 elif action == "spin":
                     cats = list_active_categories()
                     room.spin_category(user["id"], cats, pick_question_from_db)
-                    delay = QUESTION_TIME_SECONDS + (0.0 if len(room.categories) <= 1 else SPIN_ANIMATION_SECONDS)
-                    _schedule_question_timeout(norm_code, room.round_number, delay)
+                    if room.question_time > 0:
+                        delay = room.question_time + (0.0 if len(room.categories) <= 1 else SPIN_ANIMATION_SECONDS)
+                        _schedule_question_timeout(norm_code, room.round_number, delay)
+                    else:
+                        _cancel_room_timer(norm_code)
                     await _broadcast_snapshot(norm_code)
                 elif action == "answer":
                     _cancel_room_timer(norm_code)
