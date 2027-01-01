@@ -5,12 +5,15 @@
     "#9333ea", "#0891b2",
   ];
 
+  const IDLE_LOGOUT_MS = 30 * 60 * 1000; // 30 min idle auto-logout
+
   const state = {
     user: null,
     ws: null,
     roomCode: null,
     room: null,
     reconnectTimer: null,
+    idleTimer: null,
     manualLeave: false,
     // Wheel spin & timer animation state
     animatedRound: 0,
@@ -378,13 +381,60 @@
     t._timer = setTimeout(() => t.classList.add("hidden"), 3500);
   }
 
+  function clearRoomParam() {
+    const url = new URL(location.href);
+    if (url.searchParams.has("room")) {
+      url.searchParams.delete("room");
+      history.replaceState(null, "", url);
+    }
+  }
+
+  async function forceLogout(reason = "") {
+    state.manualLeave = true;
+    clearTimeout(state.reconnectTimer);
+    clearTimeout(state.idleTimer);
+    stopAnimations();
+    if (state.ws) {
+      state.ws.onclose = null;
+      state.ws.close();
+      state.ws = null;
+    }
+    await fetch("/api/auth/logout", { method: "POST" }).catch(() => {});
+    state.user = null;
+    state.roomCode = null;
+    state.room = null;
+    clearRoomParam();
+    renderUserBar();
+    showView("auth");
+    if (reason) showToast(reason);
+  }
+
+  function resetIdleTimer() {
+    clearTimeout(state.idleTimer);
+    if (!state.user) return;
+    state.idleTimer = setTimeout(() => {
+      if (state.user) {
+        forceLogout("Sessão encerrada por inatividade. Entre novamente.");
+      }
+    }, IDLE_LOGOUT_MS);
+  }
+
+  ["touchstart", "pointerdown", "click", "keydown"].forEach((evt) => {
+    window.addEventListener(evt, () => resetIdleTimer(), { passive: true });
+  });
+
   async function api(url, opts = {}) {
     const res = await fetch(url, {
       headers: { "Content-Type": "application/json" },
       ...opts,
     });
     const data = await res.json().catch(() => ({}));
+    if (res.status === 401 && state.user && !url.startsWith("/api/auth/")) {
+      forceLogout("Sua sessão expirou. Entre novamente.");
+      throw new Error("Sessão expirada");
+    }
     if (!res.ok) throw new Error(data.detail || "Erro na requisição");
+    resetIdleTimer();
     return data;
   }
 
@@ -451,6 +501,7 @@
     state.ws = ws;
 
     ws.onmessage = (ev) => {
+      resetIdleTimer();
       const msg = JSON.parse(ev.data);
       if (msg.type === "error") {
         showToast(msg.message);
@@ -469,7 +520,18 @@
       }
     };
 
-    ws.onclose = () => {
+    ws.onclose = (ev) => {
+      if (ev.code === 1008) {
+        // Policy violation: invalid/closed room or expired session — do not loop forever
+        state.roomCode = null;
+        state.room = null;
+        clearRoomParam();
+        if (state.user) {
+          showView("home");
+          showToast("Essa sala não existe mais ou foi encerrada.");
+        }
+        return;
+      }
       if (!state.manualLeave && state.roomCode && state.user) {
         state.reconnectTimer = setTimeout(() => connectRoom(state.roomCode), 1500);
       }
@@ -1273,17 +1335,7 @@
     }
   };
 
-  $("logout-btn").onclick = async () => {
-    state.manualLeave = true;
-    stopAnimations();
-    if (state.ws) state.ws.close();
-    await api("/api/auth/logout", { method: "POST" }).catch(() => {});
-    state.user = null;
-    state.roomCode = null;
-    state.room = null;
-    renderUserBar();
-    showView("auth");
-  };
+  $("logout-btn").onclick = () => forceLogout();
 
   function addLocalPlayerInput(initial = "") {
     const list = $("local-players-list");
@@ -1431,15 +1483,22 @@
     showView("home");
   };
 
-  function afterLogin() {
+  async function afterLogin() {
     renderUserBar();
+    resetIdleTimer();
+    showView("home");
     loadPublicCategories();
     const roomParam = new URLSearchParams(location.search).get("room");
     if (roomParam) {
-      $("join-code").value = roomParam.toUpperCase();
-      connectRoom(roomParam);
-    } else {
-      showView("home");
+      const code = roomParam.trim().toUpperCase();
+      $("join-code").value = code;
+      try {
+        await api(`/api/rooms/${encodeURIComponent(code)}`);
+        connectRoom(code);
+      } catch {
+        clearRoomParam();
+        showToast("Essa sala não existe mais ou já foi encerrada.");
+      }
     }
   }
 

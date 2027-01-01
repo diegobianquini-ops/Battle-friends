@@ -3,6 +3,7 @@ import hmac
 import json
 import os
 import secrets
+import time
 from typing import Any
 
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
@@ -12,7 +13,7 @@ from pydantic import BaseModel
 from app.db import get_conn
 
 COOKIE_NAME = "bf_session"
-SESSION_MAX_AGE = 60 * 60 * 24 * 30  # 30 days
+IDLE_TIMEOUT_SECONDS = int(os.environ.get("SESSION_IDLE_SECONDS", 30 * 60))  # 30 min idle timeout
 AVATAR_PART_LIMITS = {
     "base": 5,
     "eyes": 8,
@@ -68,22 +69,30 @@ def verify_password(password: str, stored: str) -> bool:
     return hmac.compare_digest(actual, expected)
 
 
-def sign_session(user_id: int) -> str:
-    payload = str(user_id)
+def sign_session(user_id: int, now: int | None = None) -> str:
+    ts = int(time.time()) if now is None else int(now)
+    payload = f"{user_id}.{ts}"
     sig = hmac.new(_secret_key(), payload.encode("utf-8"), hashlib.sha256).hexdigest()
     return f"{payload}.{sig}"
 
 
-def verify_session(token: str | None) -> int | None:
-    if not token or "." not in token:
+def verify_session(token: str | None, now: int | None = None) -> int | None:
+    if not token:
         return None
-    payload, sig = token.rsplit(".", 1)
-    if not payload.isdigit():
+    parts = token.split(".")
+    if len(parts) != 3:
         return None
+    uid_str, ts_str, sig = parts
+    if not uid_str.isdigit() or not ts_str.isdigit():
+        return None
+    payload = f"{uid_str}.{ts_str}"
     expected = hmac.new(_secret_key(), payload.encode("utf-8"), hashlib.sha256).hexdigest()
     if not hmac.compare_digest(sig, expected):
         return None
-    return int(payload)
+    cur = int(time.time()) if now is None else int(now)
+    if cur - int(ts_str) > IDLE_TIMEOUT_SECONDS:
+        return None
+    return int(uid_str)
 
 
 def _public_user(row: dict[str, Any]) -> dict[str, Any]:
@@ -104,7 +113,7 @@ def _set_session_cookie(response: Response, user_id: int) -> None:
         value=sign_session(user_id),
         httponly=True,
         samesite="lax",
-        max_age=SESSION_MAX_AGE,
+        max_age=IDLE_TIMEOUT_SECONDS,
         path="/",
     )
 
@@ -121,10 +130,12 @@ def get_user_from_cookie(cookie_value: str | None) -> dict[str, Any] | None:
     return _public_user(row) if row else None
 
 
-def get_current_user(request: Request) -> dict[str, Any]:
+def get_current_user(request: Request, response: Response) -> dict[str, Any]:
     user = get_user_from_cookie(request.cookies.get(COOKIE_NAME))
     if not user:
         raise HTTPException(status_code=401, detail="Não autenticado")
+    # Sliding session refresh on active API calls
+    _set_session_cookie(response, user["id"])
     return user
 
 

@@ -31,6 +31,10 @@ def test_session_sign_and_tamper_rejected():
     assert verify_session(token + "x") is None
     assert verify_session("42.deadbeef") is None
     assert verify_session("") is None
+    # Expired idle session token rejected
+    old_token = sign_session(42, now=1000)
+    assert verify_session(old_token, now=1000 + 3600) is None
+    assert verify_session(old_token, now=1000 + 60) == 42
 
 
 def test_register_login_me_and_duplicate_conflict():
