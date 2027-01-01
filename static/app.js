@@ -489,6 +489,7 @@
 
   function connectRoom(code) {
     state.manualLeave = false;
+    state.animatedRound = 0;
     state.roomCode = code.trim().toUpperCase();
     clearTimeout(state.reconnectTimer);
     if (state.ws) {
@@ -1050,9 +1051,14 @@
         const targetDeg = 360 * 5 + (360 - (idx * sliceDeg + sliceDeg / 2));
         const spinMs = Math.round(((r.spin_duration || 2.8) - 0.4) * 1000);
 
+        // Commit initial 0deg transform before starting transition so freshly mounted SVG always spins
+        svg.style.transform = "rotate(0deg)";
+        void svg.getBoundingClientRect();
         requestAnimationFrame(() => {
-          svg.style.transition = `transform ${spinMs}ms cubic-bezier(0.12, 0.88, 0.22, 1)`;
-          svg.style.transform = `rotate(${targetDeg.toFixed(1)}deg)`;
+          requestAnimationFrame(() => {
+            svg.style.transition = `transform ${spinMs}ms cubic-bezier(0.12, 0.88, 0.22, 1)`;
+            svg.style.transform = `rotate(${targetDeg.toFixed(1)}deg)`;
+          });
         });
 
         clearTimeout(state.spinTimer);
