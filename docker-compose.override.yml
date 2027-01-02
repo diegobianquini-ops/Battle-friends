@@ -1,0 +1,6 @@
+# Rede do túnel, só deste site (criada por /opt/entrada).
+services:
+  app:
+    networks: [battlefriends_net, entrada]
+networks:
+  entrada: { external: true, name: rede-battlefriends }
